@@ -74,6 +74,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+   },
+   {
+    "date": "2026-11-06",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
    }
   ],
   "deepseek_v32": [
@@ -1227,6 +1233,19 @@
    ]
   },
   {
+   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "cli",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
+    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process"
+   ]
+  },
+  {
    "checkpoint": "allenai/Molmo2-4B",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1300,18 +1319,6 @@
    "tests": [
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_dynamic",
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_static"
-   ]
-  },
-  {
-   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "cli",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format"
    ]
   },
   {

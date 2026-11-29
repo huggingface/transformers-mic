@@ -543,6 +543,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "47773": {
+  "blocked": [],
+  "head": "af99f7dc088c6e233709bdffdf856a7fefd76d65",
+  "labels": [],
+  "merge_commit": "bd0c6c990ab6cc46f4eab009f3fef2f7998ae7cd",
+  "merged_at": "2026-11-28T12:08:41Z",
+  "pr": "47773",
+  "red": [],
+  "run_id": 46053291538,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/46053291538",
+  "source": "gate",
+  "title": ":rotating_light: Kernels=True ?!",
+  "verdict": "clear",
+  "version": 1
+ },
  "47840": {
   "blocked": [],
   "head": "d5868e29778f9399d3c42ea264d94fbc3c587d22",
@@ -14221,6 +14236,38 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/46037287078",
   "source": "gate",
   "title": "Merge kwargs with `_merge_kwargs` in HY-V4-VL's `_get_num_multimodal_tokens`",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51414": {
+  "blocked": [],
+  "head": "681a4e96566a03eb0161569320d0681ba65aae99",
+  "labels": [],
+  "merge_commit": "518453161921c2e908a64913949dbaaafba64e3e",
+  "merged_at": "2026-11-28T13:30:55Z",
+  "pr": "51414",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 46148312663,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/46148312663",
+  "source": "not-run",
+  "title": "Install the read-only HF cache fallback in run_distributed workers too",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51436": {
+  "blocked": [],
+  "head": "fc4f8e79f9b5af054b3da31d8ab01fed8db71f96",
+  "labels": [],
+  "merge_commit": "539b6c4e16c3dc36a4cb26509269a22a96163029",
+  "merged_at": "2026-11-29T08:25:08Z",
+  "pr": "51436",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 46242450764,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/46242450764",
+  "source": "not-run",
+  "title": "Make SSH runner \"Install utilities\" step resilient to apt mirror failures",
   "verdict": "clear",
   "version": 1
  }

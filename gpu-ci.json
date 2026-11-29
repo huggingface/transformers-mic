@@ -5956,6 +5956,18 @@
    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format"
   ]
  },
+ "sticky#cli#2026-11-28": {
+  "date": "2026-11-28",
+  "day": 20785,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "cli",
+  "run_id": "46215772256",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process"
+  ]
+ },
  "sticky#clipseg#2026-11-07": {
   "date": "2026-11-07",
   "day": 20764,
@@ -6227,6 +6239,18 @@
    "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
   ]
  },
+ "sticky#deepseek_v3#2026-11-06": {
+  "date": "2026-11-06",
+  "day": 20763,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "deepseek_v3",
+  "run_id": "45928276795",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+  ]
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "date": "2026-11-08",
   "day": 20765,
@@ -6467,6 +6491,18 @@
   "mic": "green-on-main",
   "model": "ernie4_5_moe",
   "run_id": "44855640337",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/ernie4_5_moe/test_modeling_ernie4_5_moe.py::Ernie4_5_MoeModelTest::test_flash_attn_2_equivalence"
+  ]
+ },
+ "sticky#ernie4_5_moe#2026-11-07": {
+  "date": "2026-11-07",
+  "day": 20764,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "ernie4_5_moe",
+  "run_id": "46215772256",
   "signal": "AssertionError",
   "tests": [
    "tests/models/ernie4_5_moe/test_modeling_ernie4_5_moe.py::Ernie4_5_MoeModelTest::test_flash_attn_2_equivalence"

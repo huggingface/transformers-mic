@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 328,
+ "awaiting_verdict": 331,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,19 +15,19 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 288,
-  "false_positive_prs": 11,
+  "false_positive_cases": 291,
+  "false_positive_prs": 13,
   "prs_not_their_fault": 253,
   "prs_with_failure": 315
  },
  "merged_gate": {
-  "blocked": 10,
+  "blocked": 9,
   "flags": {
    "false-positive": 0,
-   "real": 10,
+   "real": 9,
    "to-review": 0
   },
-  "merged": 560,
+  "merged": 546,
   "pending": 0,
   "rows": [
    {
@@ -169,33 +169,19 @@
     "still_broken": "no",
     "title": "Fix PaddleOCR-VL vision position interpolation alignment",
     "why": "intended change: re-recorded on 2026-11-05"
-   },
-   {
-    "cases": [
-     "mic-qwen2_5_omni/mic-qwen2_5_omni-slim [bfloat16]"
-    ],
-    "failure": "_backend/run.py\", line 349, in execute_inline",
-    "flag": "real",
-    "merged": "2026-10-29",
-    "pr": "50037",
-    "run": "https://github.com/huggingface/transformers/actions/runs/40904826020",
-    "source": "replay",
-    "still_broken": "yes",
-    "title": "Remove expired deprecation cycles",
-    "why": "red on main after the merge"
    }
   ],
   "unmeasured": 1,
   "window": [
-   "2026-10-29",
-   "2026-11-28"
+   "2026-10-30",
+   "2026-11-29"
   ],
-  "with_red": 140
+  "with_red": 138
  },
  "missed": {
-  "awaiting_verdict": 41,
+  "awaiting_verdict": 42,
   "not_covered": 39,
-  "real_checkpoint": 43
+  "real_checkpoint": 44
  },
  "next": [
   {
@@ -1143,6 +1129,17 @@
    "detail": "",
    "integration": false,
    "job": "",
+   "model": "ernie4_5_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-07",
+   "detail": "",
+   "integration": false,
+   "job": "",
    "model": "clipseg",
    "pr": null,
    "run": "",
@@ -1188,6 +1185,17 @@
    "integration": false,
    "job": "",
    "model": "hy_v3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v3",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -3735,14 +3743,14 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 272,
+  "not-covered": 273,
   "not-reproduced": 11,
-  "out-of-scope": 217,
+  "out-of-scope": 219,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-11-28"
+  "2026-11-29"
  ]
 }

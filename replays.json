@@ -1519,6 +1519,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#cli#2026-11-28": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#clipseg#2026-11-07": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1607,6 +1611,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v3#2026-11-06": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1684,6 +1692,10 @@
   "version": 9
  },
  "sticky#ernie4_5_moe#2026-10-31": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#ernie4_5_moe#2026-11-07": {
   "verdict": "out-of-scope",
   "version": 9
  },
