@@ -246,6 +246,20 @@
     "test": "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_sdpa_can_dispatch_on_flash"
    }
   ],
+  "glm_ocr": [
+   {
+    "date": "2026-11-29",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/glm_ocr/test_modeling_glm_ocr.py::GlmOcrIntegrationTest::test_small_model_integration_test_batch_flashatt2"
+   },
+   {
+    "date": "2026-11-29",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/glm_ocr/test_modeling_glm_ocr.py::GlmOcrIntegrationTest::test_small_model_integration_test_batch_wo_image_flashatt2"
+   }
+  ],
   "got_ocr2": [
    {
     "date": "2026-11-02",
@@ -502,10 +516,22 @@
   ],
   "mistral": [
    {
+    "date": "2026-11-29",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/mistral/test_modeling_mistral.py::MistralIntegrationTest::test_generation_beyond_sliding_window_dynamic_1_sdpa"
+   },
+   {
     "date": "2026-11-27",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/mistral/test_modeling_mistral.py::MistralIntegrationTest::test_speculative_generation"
+   },
+   {
+    "date": "2026-11-29",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/mistral/test_modeling_mistral.py::MistralIntegrationTest::test_generation_beyond_sliding_window_dynamic_0_flash_attention_2"
    }
   ],
   "mistral3": [
@@ -580,6 +606,12 @@
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
    },
    {
+    "date": "2026-11-03",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
+   },
+   {
     "date": "2026-10-20",
     "gpu_only": false,
     "integration": true,
@@ -602,6 +634,20 @@
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+   },
+   {
+    "date": "2026-11-03",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+   }
+  ],
+  "perceiver": [
+   {
+    "date": "2026-11-29",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/perceiver/test_modeling_perceiver.py::PerceiverModelTest::test_kernels_can_run_without_crashing_inference"
    }
   ],
   "phi4_multimodal": [
@@ -801,6 +847,17 @@
    ]
   },
   {
+   "checkpoint": "zai-org/GLM-4.5V",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "glm4v_moe",
+   "other": 0,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2"
+   ]
+  },
+  {
    "checkpoint": "kmhf/hf-moshika",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -858,6 +915,17 @@
    "shrinkable": true,
    "tests": [
     "tests/models/bridgetower/test_image_processing_bridgetower.py::BridgeTowerImageProcessingTest::test_backends_equivalence_batched"
+   ]
+  },
+  {
+   "checkpoint": "CohereLabs/command-a-plus-05-2026",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "cohere2_moe",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/cohere2_moe/test_modeling_cohere2_moe.py::Cohere2MoeModelTest::test_fsdp2_expert_parallel_bf16_grads_1_experts_not_sharded"
    ]
   },
   {
@@ -929,6 +997,28 @@
    ]
   },
   {
+   "checkpoint": "allenai/Olmo-Hybrid-7B",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "olmo_hybrid",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism"
+   ]
+  },
+  {
+   "checkpoint": "facebook/sapiens2-pretrain-0.4b",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "sapiens2",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/sapiens2/test_modeling_sapiens2.py::Sapiens2ModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "google/shieldgemma-2-4b-it",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -954,6 +1044,18 @@
    ]
   },
   {
+   "checkpoint": "mistralai/Mamba-Codestral-7B-v0.1",
+   "checkpoint_source": "failing test",
+   "integration": 3,
+   "model": "mamba2",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "facebook/cwm",
    "checkpoint_source": "failing test",
    "integration": 3,
@@ -964,17 +1066,6 @@
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_generation_20_tokens",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_sliding_window_long_sequence",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_integration"
-   ]
-  },
-  {
-   "checkpoint": "mistralai/Mamba-Codestral-7B-v0.1",
-   "checkpoint_source": "failing test",
-   "integration": 3,
-   "model": "mamba2",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence"
    ]
   },
   {
@@ -1055,6 +1146,31 @@
    ]
   },
   {
+   "checkpoint": "sshleifer/bart-tiny-random",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "generation",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it"
+   ]
+  },
+  {
+   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "minicpmv4_7",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "swiss-ai/Apertus-v1.5-8B",
    "checkpoint_source": "failing test",
    "integration": 1,
@@ -1075,18 +1191,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/eomt/test_modeling_eomt.py::EomtForUniversalSegmentationIntegrationTest::test_segmentation_pipeline"
-   ]
-  },
-  {
-   "checkpoint": "sshleifer/bart-tiny-random",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "generation",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting"
    ]
   },
   {
@@ -1114,14 +1218,16 @@
    ]
   },
   {
-   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
+   "checkpoint": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
    "checkpoint_source": "failing test",
    "integration": 1,
-   "model": "minicpmv4_7",
+   "model": "nemotron_h_omni",
    "other": 0,
    "shrinkable": false,
    "tests": [
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed"
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_audio_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_image_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation"
    ]
   },
   {
@@ -1246,6 +1352,19 @@
    ]
   },
   {
+   "checkpoint": "LiquidAI/LFM3-1.7B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lfm3",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "allenai/Molmo2-4B",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1284,6 +1403,19 @@
    ]
   },
   {
+   "checkpoint": "trl-internal-testing/tiny-Qwen3ForCausalLM",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "tensor_parallel",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_0_equal",
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_1_different",
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelLayer::test_norm_grad_with_and_without_kernels"
+   ]
+  },
+  {
    "checkpoint": "microsoft/udop-large",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1293,6 +1425,17 @@
    "tests": [
     "tests/models/udop/test_modeling_udop.py::UdopModelTest::test_flex_attention_with_grads",
     "tests/models/udop/test_modeling_udop.py::UdopEncoderOnlyModelTest::test_flex_attention_with_grads"
+   ]
+  },
+  {
+   "checkpoint": "inclusionAI/Ling-3.1-flash",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bailing_hybrid",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1380,6 +1523,17 @@
    ]
   },
   {
+   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "kimi_linear",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "kyutai/stt-2.6b-en-trfs",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1391,6 +1545,17 @@
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_from_config",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence_right_padding"
+   ]
+  },
+  {
+   "checkpoint": "translated/Lara-4-Mini-Base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lara_mini",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1486,15 +1651,14 @@
    ]
   },
   {
-   "checkpoint": null,
-   "checkpoint_source": null,
+   "checkpoint": "microsoft/xclip-base-patch32",
+   "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "tensor_parallel",
+   "model": "x_clip",
    "other": 1,
    "shrinkable": false,
    "tests": [
-    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_0_equal",
-    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_1_different"
+    "tests/models/x_clip/test_modeling_x_clip.py::XCLIPVisionModelTest::test_flash_attn_kernels_inference_equivalence"
    ]
   },
   {
@@ -1597,6 +1761,22 @@
    "owlv2",
    "owlvit"
   ],
+  "test_fsdp2_expert_parallel_bf16_grads_1_experts_not_sharded": [
+   "ernie4_5_moe",
+   "mixtral",
+   "qwen3_moe"
+  ],
+  "test_model_parallelism": [
+   "glm5_next",
+   "hunyuan_vl",
+   "minicpm_ocr",
+   "minicpmv4_6",
+   "openai_privacy_filter",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "qwen4_exp"
+  ],
   "test_sdpa_padding_matches_padding_free_with_position_ids": [
    "bert",
    "electra",
@@ -1639,6 +1819,7 @@
    "bart",
    "blenderbot",
    "florence2",
+   "idefics2",
    "longt5",
    "m2m_100",
    "marian",

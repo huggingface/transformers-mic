@@ -11225,8 +11225,9 @@
   "key": "50927#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20782,
+  "main_after_merge": "ok",
   "merged_at": "2026-11-27T11:56:26Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "50927",
   "pr_state": "merged",
   "pr_title": "[serve] Refactor server and engine architecture",
@@ -12485,6 +12486,46 @@
   "pr_state": "open",
   "pr_title": "Processor accepts dtype and device [wip]",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=45996612508%3A1&var-pr=51372&var-gh_run_id=45996612508",
+  "weights": "random"
+ },
+ "51482#huggingface-mic/MOSS-Transcribe-Diarize-HF-mic|MOSS-Transcribe-Diarize-HF-mic|bfloat16|": {
+  "case": "huggingface-mic/MOSS-Transcribe-Diarize-HF-mic|MOSS-Transcribe-Diarize-HF-mic|bfloat16|",
+  "commits": [
+   "286dfb9351ffd2224a632280dc7679c70582f3e8"
+  ],
+  "failure": " func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/deprecation.py\", line 178, in wrapped_func\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/mod",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796025650.686064,
+  "first_seen": "2026-11-30",
+  "key": "51482#huggingface-mic/MOSS-Transcribe-Diarize-HF-mic|MOSS-Transcribe-Diarize-HF-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20787,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51482",
+  "pr_state": "open",
+  "pr_title": "Multimodal output in audio models [TRF069]",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46377848704%3A1&var-pr=51482&var-gh_run_id=46377848704",
+  "weights": "random"
+ },
+ "51482#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|",
+  "commits": [
+   "286dfb9351ffd2224a632280dc7679c70582f3e8"
+  ],
+  "failure": "t call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 349, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--VibeVoice-1.5B-hf-mic/snapshots/d0f76d99adb82af47276590846a826e71722a63f",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796025650.686064,
+  "first_seen": "2026-11-30",
+  "key": "51482#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20787,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51482",
+  "pr_state": "open",
+  "pr_title": "Multimodal output in audio models [TRF069]",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46377848704%3A1&var-pr=51482&var-gh_run_id=46377848704",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

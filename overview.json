@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 331,
+ "awaiting_verdict": 332,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,10 +15,10 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 291,
-  "false_positive_prs": 13,
+  "false_positive_cases": 292,
+  "false_positive_prs": 14,
   "prs_not_their_fault": 253,
-  "prs_with_failure": 315
+  "prs_with_failure": 316
  },
  "merged_gate": {
   "blocked": 9,
@@ -27,7 +27,7 @@
    "real": 9,
    "to-review": 0
   },
-  "merged": 546,
+  "merged": 520,
   "pending": 0,
   "rows": [
    {
@@ -171,17 +171,17 @@
     "why": "intended change: re-recorded on 2026-11-05"
    }
   ],
-  "unmeasured": 1,
+  "unmeasured": 0,
   "window": [
-   "2026-10-30",
-   "2026-11-29"
+   "2026-10-31",
+   "2026-11-30"
   ],
-  "with_red": 138
+  "with_red": 132
  },
  "missed": {
-  "awaiting_verdict": 42,
-  "not_covered": 39,
-  "real_checkpoint": 44
+  "awaiting_verdict": 45,
+  "not_covered": 41,
+  "real_checkpoint": 47
  },
  "next": [
   {
@@ -205,6 +205,18 @@
    "real_checkpoint": 1,
    "regressions": 2,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42192485403",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "zai-org/GLM-4.5V",
+   "draft": "queued",
+   "model": "glm4v_moe",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
    "shrink": "",
    "shrinkable": true
   },
@@ -265,6 +277,18 @@
    "real_checkpoint": 0,
    "regressions": 1,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/41626675456",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "CohereLabs/command-a-plus-05-2026",
+   "draft": "queued",
+   "model": "cohere2_moe",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "",
    "shrink": "",
    "shrinkable": true
   },
@@ -341,6 +365,30 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "allenai/Olmo-Hybrid-7B",
+   "draft": "",
+   "model": "olmo_hybrid",
+   "next_batch": true,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "facebook/sapiens2-pretrain-0.4b",
+   "draft": "",
+   "model": "sapiens2",
+   "next_batch": true,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "google/shieldgemma-2-4b-it",
    "draft": "failure",
    "model": "shieldgemma2",
@@ -365,21 +413,21 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "facebook/cwm",
+   "checkpoint": "mistralai/Mamba-Codestral-7B-v0.1",
    "draft": "not draftable",
-   "model": "cwm",
+   "model": "mamba2",
    "next_batch": false,
-   "other": 0,
+   "other": 1,
    "real_checkpoint": 3,
-   "regressions": 3,
+   "regressions": 4,
    "run": "",
    "shrink": "",
    "shrinkable": false
   },
   {
-   "checkpoint": "mistralai/Mamba-Codestral-7B-v0.1",
+   "checkpoint": "facebook/cwm",
    "draft": "not draftable",
-   "model": "mamba2",
+   "model": "cwm",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 3,
@@ -435,57 +483,196 @@
    "run": "",
    "shrink": "",
    "shrinkable": false
-  },
-  {
-   "checkpoint": "meituan-longcat/LongCat-Flash-Chat",
-   "draft": "not draftable",
-   "model": "longcat_flash",
-   "next_batch": false,
-   "other": 0,
-   "real_checkpoint": 2,
-   "regressions": 2,
-   "run": "",
-   "shrink": "",
-   "shrinkable": false
-  },
-  {
-   "checkpoint": "Qwen/Qwen3-4B",
-   "draft": "not draftable",
-   "model": "utils",
-   "next_batch": false,
-   "other": 7,
-   "real_checkpoint": 1,
-   "regressions": 8,
-   "run": "",
-   "shrink": "",
-   "shrinkable": false
-  },
-  {
-   "checkpoint": "swiss-ai/Apertus-v1.5-8B",
-   "draft": "not draftable",
-   "model": "apertus1p5",
-   "next_batch": false,
-   "other": 0,
-   "real_checkpoint": 1,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": false
-  },
-  {
-   "checkpoint": "tue-mps/coco_panoptic_eomt_large_640",
-   "draft": "not draftable",
-   "model": "eomt",
-   "next_batch": false,
-   "other": 0,
-   "real_checkpoint": 1,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": false
   }
  ],
  "regressions": [
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen4_exp",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_next",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_5_moe",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_5",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "perceiver",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "openai_privacy_filter",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "mixtral",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "upstream's bisect saw its tests pass and fail on the same commit",
+   "integration": true,
+   "job": "",
+   "model": "mistral",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "flaky"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "minicpmv4_6",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "minicpm_ocr",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "idefics2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "hunyuan_vl",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "glm_ocr",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "glm5_next",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "ernie4_5_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/46215772256/job/141199728593",
+   "model": "perceiver",
+   "pr": "47773",
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-11-27",
    "detail": "",
@@ -1239,6 +1426,17 @@
    "detail": "",
    "integration": false,
    "job": "",
+   "model": "glm4",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-05",
+   "detail": "",
+   "integration": false,
+   "job": "",
    "model": "flex_olmo",
    "pr": null,
    "run": "",
@@ -1288,6 +1486,17 @@
    "run": "",
    "tests": 1,
    "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-03",
+   "detail": "the daily CI failed it the day before too",
+   "integration": true,
+   "job": "",
+   "model": "oneformer",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "already-failing"
   },
   {
    "date": "2026-11-03",
@@ -3733,24 +3942,24 @@
   }
  ],
  "replay": {
-  "already-failing": 8,
+  "already-failing": 9,
   "already-red": 10,
   "broken": 0,
   "caught": 12,
   "duplicate": 5,
-  "flaky": 0,
+  "flaky": 1,
   "missed": 1,
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 273,
+  "not-covered": 288,
   "not-reproduced": 11,
-  "out-of-scope": 219,
+  "out-of-scope": 236,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-11-29"
+  "2026-11-30"
  ]
 }
