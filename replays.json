@@ -1462,6 +1462,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#axk1#2026-11-05": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#axk1#2026-11-21": {
   "reason": "same regression as 50975#axk1",
   "verdict": "duplicate",
@@ -1640,6 +1644,10 @@
   "version": 9
  },
  "sticky#distilbert#2026-11-11": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#distilbert#2026-11-19": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -1980,6 +1988,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#hunyuan_v1_moe#2026-11-04": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#hunyuan_vl#2026-10-20": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2264,6 +2276,11 @@
   "verdict": "not-reproduced",
   "version": 9
  },
+ "sticky#mistral3#2026-11-08": {
+  "reason": "upstream's bisect saw its tests pass and fail on the same commit",
+  "verdict": "flaky",
+  "version": 9
+ },
  "sticky#mistral3#2026-11-13": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2340,6 +2357,10 @@
   "version": 9
  },
  "sticky#moshi#2026-11-02": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#moshi#2026-11-19": {
   "verdict": "not-covered",
   "version": 9
  },

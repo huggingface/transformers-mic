@@ -3224,8 +3224,9 @@
   "key": "47773#huggingface-mic/bert-mic|bert-mic|bfloat16|",
   "kind": "fixture",
   "last_seen": 20760,
+  "main_after_merge": "ok",
   "merged_at": "2026-11-28T12:08:41Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "47773",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 Kernels=True ?!",
@@ -3635,8 +3636,9 @@
   "key": "47773#huggingface-mic/clip-mic|clip-mic|bfloat16|",
   "kind": "fixture",
   "last_seen": 20760,
+  "main_after_merge": "ok",
   "merged_at": "2026-11-28T12:08:41Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "47773",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 Kernels=True ?!",
@@ -7772,8 +7774,9 @@
   "key": "47773#huggingface-mic/t5-mic|t5-mic|bfloat16|",
   "kind": "fixture",
   "last_seen": 20760,
+  "main_after_merge": "ok",
   "merged_at": "2026-11-28T12:08:41Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "47773",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 Kernels=True ?!",
@@ -8383,8 +8386,9 @@
   "key": "47773#huggingface-mic/wav2vec2-mic|mic-wav2vec2-slim|bfloat16|",
   "kind": "fixture",
   "last_seen": 20760,
+  "main_after_merge": "ok",
   "merged_at": "2026-11-28T12:08:41Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "47773",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 Kernels=True ?!",
@@ -8685,9 +8689,9 @@
   "kind": "fixture",
   "last_seen": 20764,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "48918",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Use unique request IDs for continuous batching",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39961916235%3A2&var-pr=48918&var-gh_run_id=39961916235",
   "weights": "random"
@@ -8705,9 +8709,9 @@
   "kind": "fixture",
   "last_seen": 20764,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "48918",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Use unique request IDs for continuous batching",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39961916235%3A2&var-pr=48918&var-gh_run_id=39961916235",
   "weights": "random"
@@ -8809,9 +8813,9 @@
   "kind": "fixture",
   "last_seen": 20764,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "48918",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Use unique request IDs for continuous batching",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39961916235%3A2&var-pr=48918&var-gh_run_id=39961916235",
   "weights": "random"
@@ -9792,6 +9796,26 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44415217936%3A1&var-pr=50251&var-gh_run_id=44415217936",
   "weights": "random"
  },
+ "50251#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796033993.234515,
+  "first_seen": "2026-12-01",
+  "key": "50251#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50251",
+  "pr_state": "open",
+  "pr_title": "Exporters: run multimodal exports (`ExportedMultimodalModel`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398227826%3A1&var-pr=50251&var-gh_run_id=46398227826",
+  "weights": "random"
+ },
  "50251#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
@@ -9812,6 +9836,66 @@
   "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=43757093859%3A1&var-pr=50251&var-gh_run_id=43757093859",
   "weights": "random"
+ },
+ "50251#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796033993.234515,
+  "first_seen": "2026-12-01",
+  "key": "50251#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50251",
+  "pr_state": "open",
+  "pr_title": "Exporters: run multimodal exports (`ExportedMultimodalModel`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398227826%3A1&var-pr=50251&var-gh_run_id=46398227826",
+  "weights": "random"
+ },
+ "50251#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796033993.234515,
+  "first_seen": "2026-12-01",
+  "key": "50251#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50251",
+  "pr_state": "open",
+  "pr_title": "Exporters: run multimodal exports (`ExportedMultimodalModel`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398227826%3A1&var-pr=50251&var-gh_run_id=46398227826",
+  "weights": "random"
+ },
+ "50251#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796033993.234515,
+  "first_seen": "2026-12-01",
+  "key": "50251#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50251",
+  "pr_state": "open",
+  "pr_title": "Exporters: run multimodal exports (`ExportedMultimodalModel`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398227826%3A1&var-pr=50251&var-gh_run_id=46398227826",
+  "weights": "overfit"
  },
  "50251#huggingface-mic/wav2vec2-base-960h-mic|mic-wav2vec2-base-960h-slim|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/wav2vec2-base-960h-mic|mic-wav2vec2-base-960h-slim|bfloat16|cpu-x86_64-bf16",
@@ -9875,6 +9959,86 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44415224458%3A1&var-pr=50252&var-gh_run_id=44415224458",
   "weights": "random"
  },
+ "50252#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034501.346884,
+  "first_seen": "2026-12-01",
+  "key": "50252#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50252",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: decompose generative models into one decode graph",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398238239%3A1&var-pr=50252&var-gh_run_id=46398238239",
+  "weights": "random"
+ },
+ "50252#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034501.346884,
+  "first_seen": "2026-12-01",
+  "key": "50252#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50252",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: decompose generative models into one decode graph",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398238239%3A1&var-pr=50252&var-gh_run_id=46398238239",
+  "weights": "random"
+ },
+ "50252#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796034501.346884,
+  "first_seen": "2026-12-01",
+  "key": "50252#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50252",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: decompose generative models into one decode graph",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398238239%3A1&var-pr=50252&var-gh_run_id=46398238239",
+  "weights": "random"
+ },
+ "50252#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034501.346884,
+  "first_seen": "2026-12-01",
+  "key": "50252#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50252",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: decompose generative models into one decode graph",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398238239%3A1&var-pr=50252&var-gh_run_id=46398238239",
+  "weights": "overfit"
+ },
  "50254#huggingface-mic/Llama-4-Scout-17B-16E-Instruct-mic|Llama-4-Scout-17B-16E-Instruct-mic|bfloat16|": {
   "case": "huggingface-mic/Llama-4-Scout-17B-16E-Instruct-mic|Llama-4-Scout-17B-16E-Instruct-mic|bfloat16|",
   "commits": [
@@ -9895,6 +10059,86 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44415231743%3A1&var-pr=50254&var-gh_run_id=44415231743",
   "weights": "random"
  },
+ "50254#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034231.309717,
+  "first_seen": "2026-12-01",
+  "key": "50254#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50254",
+  "pr_state": "open",
+  "pr_title": "Exporters: run generation exports through `generate` (`ExportedModelForCausalLM`, `ExportedMultimodalModelForCausalLM`, `ExportedModelForSeq2SeqLM`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398249926%3A1&var-pr=50254&var-gh_run_id=46398249926",
+  "weights": "random"
+ },
+ "50254#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034231.309717,
+  "first_seen": "2026-12-01",
+  "key": "50254#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50254",
+  "pr_state": "open",
+  "pr_title": "Exporters: run generation exports through `generate` (`ExportedModelForCausalLM`, `ExportedMultimodalModelForCausalLM`, `ExportedModelForSeq2SeqLM`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398249926%3A1&var-pr=50254&var-gh_run_id=46398249926",
+  "weights": "random"
+ },
+ "50254#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796034231.309717,
+  "first_seen": "2026-12-01",
+  "key": "50254#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50254",
+  "pr_state": "open",
+  "pr_title": "Exporters: run generation exports through `generate` (`ExportedModelForCausalLM`, `ExportedMultimodalModelForCausalLM`, `ExportedModelForSeq2SeqLM`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398249926%3A1&var-pr=50254&var-gh_run_id=46398249926",
+  "weights": "random"
+ },
+ "50254#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034231.309717,
+  "first_seen": "2026-12-01",
+  "key": "50254#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50254",
+  "pr_state": "open",
+  "pr_title": "Exporters: run generation exports through `generate` (`ExportedModelForCausalLM`, `ExportedMultimodalModelForCausalLM`, `ExportedModelForSeq2SeqLM`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46398249926%3A1&var-pr=50254&var-gh_run_id=46398249926",
+  "weights": "overfit"
+ },
  "50269#huggingface-mic/Llama-4-Scout-17B-16E-Instruct-mic|Llama-4-Scout-17B-16E-Instruct-mic|bfloat16|": {
   "case": "huggingface-mic/Llama-4-Scout-17B-16E-Instruct-mic|Llama-4-Scout-17B-16E-Instruct-mic|bfloat16|",
   "commits": [
@@ -9914,6 +10158,86 @@
   "pr_title": "Exporters: load optimum-intel, optimum-onnx and optimum-executorch exports",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44415237312%3A1&var-pr=50269&var-gh_run_id=44415237312",
   "weights": "random"
+ },
+ "50269#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "fb4fdd854fada4135dd0c5de2fb958d9547e12e3"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034756.27321,
+  "first_seen": "2026-12-01",
+  "key": "50269#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50269",
+  "pr_state": "open",
+  "pr_title": "Exporters: load optimum-intel, optimum-onnx and optimum-executorch exports",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399021883%3A1&var-pr=50269&var-gh_run_id=46399021883",
+  "weights": "random"
+ },
+ "50269#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "fb4fdd854fada4135dd0c5de2fb958d9547e12e3"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034756.27321,
+  "first_seen": "2026-12-01",
+  "key": "50269#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50269",
+  "pr_state": "open",
+  "pr_title": "Exporters: load optimum-intel, optimum-onnx and optimum-executorch exports",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399021883%3A1&var-pr=50269&var-gh_run_id=46399021883",
+  "weights": "random"
+ },
+ "50269#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "fb4fdd854fada4135dd0c5de2fb958d9547e12e3"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796034756.27321,
+  "first_seen": "2026-12-01",
+  "key": "50269#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50269",
+  "pr_state": "open",
+  "pr_title": "Exporters: load optimum-intel, optimum-onnx and optimum-executorch exports",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399021883%3A1&var-pr=50269&var-gh_run_id=46399021883",
+  "weights": "random"
+ },
+ "50269#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "fb4fdd854fada4135dd0c5de2fb958d9547e12e3"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034756.27321,
+  "first_seen": "2026-12-01",
+  "key": "50269#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50269",
+  "pr_state": "open",
+  "pr_title": "Exporters: load optimum-intel, optimum-onnx and optimum-executorch exports",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399021883%3A1&var-pr=50269&var-gh_run_id=46399021883",
+  "weights": "overfit"
  },
  "50274#huggingface-mic/Florence-2-base-mic|Florence-2-base-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/Florence-2-base-mic|Florence-2-base-mic|bfloat16|cpu-x86_64-bf16",
@@ -12448,6 +12772,86 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=45923257118%3A1&var-pr=51346&var-gh_run_id=45923257118",
   "weights": "random"
  },
+ "51346#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034736.245183,
+  "first_seen": "2026-12-01",
+  "key": "51346#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51346",
+  "pr_state": "open",
+  "pr_title": "Exporters: every Transformers model on MLX, straight from the torch.export program",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399016075%3A1&var-pr=51346&var-gh_run_id=46399016075",
+  "weights": "random"
+ },
+ "51346#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034736.245183,
+  "first_seen": "2026-12-01",
+  "key": "51346#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51346",
+  "pr_state": "open",
+  "pr_title": "Exporters: every Transformers model on MLX, straight from the torch.export program",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399016075%3A1&var-pr=51346&var-gh_run_id=46399016075",
+  "weights": "random"
+ },
+ "51346#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796034736.245183,
+  "first_seen": "2026-12-01",
+  "key": "51346#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51346",
+  "pr_state": "open",
+  "pr_title": "Exporters: every Transformers model on MLX, straight from the torch.export program",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399016075%3A1&var-pr=51346&var-gh_run_id=46399016075",
+  "weights": "random"
+ },
+ "51346#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796034736.245183,
+  "first_seen": "2026-12-01",
+  "key": "51346#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51346",
+  "pr_state": "open",
+  "pr_title": "Exporters: every Transformers model on MLX, straight from the torch.export program",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46399016075%3A1&var-pr=51346&var-gh_run_id=46399016075",
+  "weights": "overfit"
+ },
  "51357#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
@@ -12466,6 +12870,26 @@
   "pr_state": "closed",
   "pr_title": "[Tokenizers] Remove WhitespaceSplit from T5Tokenizer pre_tokenizer to preserve newlines",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=45907327992%3A2&var-pr=51357&var-gh_run_id=45907327992",
+  "weights": "random"
+ },
+ "51358#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "d1c29c6f798155f0a38c51ecce2d459cfb049149"
+  ],
+  "failure": "training.gradients: ['backbone_model.layers.0.self_attn.q_proj.weight', 'backbone_model.layers.0.mlp.down_proj.weight'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796076120.272408,
+  "first_seen": "2026-12-01",
+  "key": "51358#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51358",
+  "pr_state": "open",
+  "pr_title": "Continuous batching: fill the host block table through numpy",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46522033975%3A1&var-pr=51358&var-gh_run_id=46522033975",
   "weights": "random"
  },
  "51372#huggingface-mic/clap-htsat-fused-mic|clap-htsat-fused-mic|bfloat16|": {
@@ -12499,19 +12923,21 @@
   "first_seen": "2026-11-30",
   "key": "51482#huggingface-mic/MOSS-Transcribe-Diarize-HF-mic|MOSS-Transcribe-Diarize-HF-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20787,
+  "last_seen": 20788,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "fixed-by-push",
   "pr": "51482",
   "pr_state": "open",
   "pr_title": "Multimodal output in audio models [TRF069]",
+  "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46377848704%3A1&var-pr=51482&var-gh_run_id=46377848704",
   "weights": "random"
  },
  "51482#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|": {
   "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|",
   "commits": [
-   "286dfb9351ffd2224a632280dc7679c70582f3e8"
+   "286dfb9351ffd2224a632280dc7679c70582f3e8",
+   "6fffac31ed167514b4573d5e437c5bbbcc75616f"
   ],
   "failure": "t call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 349, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--VibeVoice-1.5B-hf-mic/snapshots/d0f76d99adb82af47276590846a826e71722a63f",
   "failure_kind": "Runtime traceback",
@@ -12519,13 +12945,174 @@
   "first_seen": "2026-11-30",
   "key": "51482#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20787,
+  "last_seen": 20788,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "fixed-by-push",
   "pr": "51482",
   "pr_state": "open",
   "pr_title": "Multimodal output in audio models [TRF069]",
+  "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46377848704%3A1&var-pr=51482&var-gh_run_id=46377848704",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "image_embeddings: max delta 2.84 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "next_token_logits: max delta 0.0193 over tolerance\ntraining.loss: max delta 0.00154 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "logits_probe: max delta 0.0686 over tolerance\ntraining.loss: max delta 0.016 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "probe_logits: max delta 0.399 over tolerance\ntraining.loss: max delta 0.00276 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64": {
+  "case": "huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "checks: ['image_logits_close'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64": {
+  "case": "huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "checks: ['image_logits_close'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51501#huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+  ],
+  "failure": "inference.selected_logits: max delta 0.0234 over tolerance\ntraining.loss: max delta 0.00167 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796057750.124655,
+  "first_seen": "2026-12-01",
+  "key": "51501#huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51501",
+  "pr_state": "open",
+  "pr_title": "Simplify weight transform scoping",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46467205929%3A1&var-pr=51501&var-gh_run_id=46467205929",
+  "weights": "random"
+ },
+ "51518#huggingface-mic/Inkling-mic|Inkling-mic|bfloat16|": {
+  "case": "huggingface-mic/Inkling-mic|Inkling-mic|bfloat16|",
+  "commits": [
+   "ee380bd8728bf726309f1f90d1001a8058555108"
+  ],
+  "failure": " ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 179",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796056248.18966,
+  "first_seen": "2026-12-01",
+  "key": "51518#huggingface-mic/Inkling-mic|Inkling-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20788,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51518",
+  "pr_state": "open",
+  "pr_title": "Linear-attention only models can now restart from existing Cache",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46461445326%3A1&var-pr=51518&var-gh_run_id=46461445326",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

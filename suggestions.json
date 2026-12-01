@@ -90,6 +90,14 @@
     "test": "tests/models/deepseek_v32/test_modeling_deepseek_v32.py::DeepseekV32ModelTest::test_static_cache_no_recompile_with_smaller_length"
    }
   ],
+  "distilbert": [
+   {
+    "date": "2026-11-19",
+    "gpu_only": true,
+    "integration": false,
+    "test": "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
+   }
+  ],
   "gemma2": [
    {
     "date": "2026-10-22",
@@ -554,6 +562,12 @@
     "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate"
    },
    {
+    "date": "2026-11-08",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate"
+   },
+   {
     "date": "2026-11-24",
     "gpu_only": false,
     "integration": true,
@@ -862,7 +876,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "moshi",
-   "other": 6,
+   "other": 7,
    "shrinkable": true,
    "tests": [
     "tests/models/moshi/test_modeling_moshi.py::MoshiDecoderTest::test_flash_attention_2_padding_matches_padding_free_with_position_ids",
@@ -1257,7 +1271,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "hunyuan_v1_moe",
-   "other": 7,
+   "other": 8,
    "shrinkable": false,
    "tests": [
     "tests/models/hunyuan_v1_moe/test_modeling_hunyuan_v1_moe.py::HunYuanMoEV1ModelTest::test_flash_attn_2_equivalence"

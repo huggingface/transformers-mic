@@ -44,9 +44,11 @@
  },
  "cohere2_moe": {
   "checkpoint": "CohereLabs/command-a-plus-05-2026",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-11-30T09:07:04Z",
-  "status": "queued"
+  "run_id": 46387547089,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46387547089"
  },
  "cohere_compass": {
   "checkpoint": "CohereLabs/North-Micro-Vision-Instruct",
@@ -118,9 +120,11 @@
  },
  "glm4v_moe": {
   "checkpoint": "zai-org/GLM-4.5V",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-11-30T09:07:04Z",
-  "status": "queued"
+  "run_id": 46387543377,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46387543377"
  },
  "gradium_phonon_tts": {
   "checkpoint": "gradium/phonon-voices",
@@ -223,6 +227,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42992084030"
  },
+ "olmo_hybrid": {
+  "checkpoint": "allenai/Olmo-Hybrid-7B",
+  "conclusion": null,
+  "dispatched_at": "2026-12-01T09:06:13Z",
+  "status": "queued"
+ },
  "oneformer": {
   "checkpoint": "shi-labs/oneformer_ade20k_swin_tiny",
   "conclusion": "failure",
@@ -292,6 +302,12 @@
   "shrink": "shrink/41626641849/shrink-Qwen3.5-0.8B-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41626641849"
+ },
+ "sapiens2": {
+  "checkpoint": "facebook/sapiens2-pretrain-0.4b",
+  "conclusion": null,
+  "dispatched_at": "2026-12-01T09:06:13Z",
+  "status": "queued"
  },
  "seamless_m4t": {
   "checkpoint": "facebook/hf-seamless-m4t-medium",
