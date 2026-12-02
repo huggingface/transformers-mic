@@ -1475,6 +1475,14 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#bailing_hybrid#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#bamba#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#bart#2026-10-30": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1528,6 +1536,10 @@
   "version": 9
  },
  "sticky#canary#2026-10-30": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#chmv2#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1588,6 +1600,10 @@
   "version": 9
  },
  "sticky#cwm#2026-11-02": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#dac#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1659,6 +1675,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#edgetam#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#electra#2026-10-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1725,6 +1745,14 @@
  },
  "sticky#ernie4_5_moe#2026-11-29": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#falcon_h1#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#falcon_mamba#2026-12-01": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#flex_olmo#2026-10-14": {
@@ -1833,6 +1861,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#gemma4#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#gemma4_unified#2026-11-07": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1878,6 +1910,10 @@
   "version": 9
  },
  "sticky#glm4v_moe#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#glm4v_moe#2026-12-02": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1934,6 +1970,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#granitemoehybrid#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#granitemoeshared#2026-10-21": {
   "verdict": "not-covered",
   "version": 9
@@ -1954,6 +1994,10 @@
  "sticky#grounding_dino#2026-10-18": {
   "reason": "the daily CI failed it the day before too",
   "verdict": "already-failing",
+  "version": 9
+ },
+ "sticky#grounding_dino#2026-12-01": {
+  "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#higgs_audio_v2#2026-11-11": {
@@ -2036,6 +2080,14 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#idefics#2026-11-19": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#idefics#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#idefics2#2026-11-21": {
   "verdict": "not-covered",
   "version": 9
@@ -2054,6 +2106,10 @@
   "version": 9
  },
  "sticky#internvl#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#jamba#2026-12-01": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2092,6 +2148,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#kimi_linear#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#kolibri1#2026-10-14": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2100,11 +2160,19 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#kolibri1#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#kyutai_speech_to_text#2026-10-18": {
   "verdict": "not-covered",
   "version": 9
  },
  "sticky#lara_mini#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#lara_mini#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2169,6 +2237,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#longt5#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#m2m_100#2026-10-12": {
   "bad": "d203390173fc074638e2268c6becd140fca5d92b",
   "commits": 386,
@@ -2185,6 +2257,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#mamba#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#mamba2#2026-10-06": {
   "verdict": "not-covered",
   "version": 9
@@ -2198,6 +2274,10 @@
   "version": 9
  },
  "sticky#mamba2#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#mamba2#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2229,7 +2309,15 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#minicpm_ocr#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#minicpmv4_6#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#minicpmv4_6#2026-12-01": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2238,6 +2326,10 @@
   "version": 9
  },
  "sticky#minicpmv4_7#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#minicpmv4_7#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2332,7 +2424,15 @@
   "verdict": "already-failing",
   "version": 9
  },
+ "sticky#mm_grounding_dino#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#molmo2#2026-11-17": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#moonshine_streaming#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2384,7 +2484,19 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#nemotron3_5_asr#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#nemotron3_5_transcribe#2026-10-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#nemotron3_5_transcribe#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#nemotron_asr_streaming#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2392,11 +2504,23 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#nemotron_h#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#nemotron_h_omni#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#nemotron_h_omni#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#olmo_hybrid#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#olmo_hybrid#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2441,6 +2565,11 @@
   "verdict": "already-failing",
   "version": 9
  },
+ "sticky#oneformer#2026-11-14": {
+  "reason": "the daily CI failed it the day before too",
+  "verdict": "already-failing",
+  "version": 9
+ },
  "sticky#openai_privacy_filter#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2465,6 +2594,26 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#parakeet#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#patchtsmixer#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#patchtst#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#pe_audio#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#pe_video#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#peft_integration#2026-11-20": {
   "verdict": "not-covered",
   "version": 9
@@ -2481,7 +2630,15 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#pi0#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#pi05#2026-11-25": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#pi05#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2551,7 +2708,15 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen3_5#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#qwen3_5_moe#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen3_5_moe#2026-12-01": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2568,6 +2733,10 @@
   "version": 9
  },
  "sticky#qwen3_next#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen3_next#2026-12-01": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2599,6 +2768,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#sam3_tracker#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#sapiens2#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -2612,6 +2785,10 @@
   "version": 9
  },
  "sticky#seamless_m4t#2026-10-22": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#seggpt#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2684,6 +2861,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#t5gemma2#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#tensor_parallel#2026-11-07": {
   "verdict": "not-covered",
   "version": 9
@@ -2698,6 +2879,10 @@
  },
  "sticky#umt5#2026-10-30": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#unispeech#2026-12-01": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#unlimited_ocr#2026-11-08": {
@@ -2744,6 +2929,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#wav2vec2#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#wav2vec2_bert#2026-10-07": {
   "verdict": "not-covered",
   "version": 9
@@ -2768,6 +2957,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#wav2vec2_conformer#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#whisper#2026-10-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2786,6 +2979,10 @@
   "version": 9
  },
  "sticky#x_clip#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#xlnet#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2810,6 +3007,14 @@
   "version": 9
  },
  "sticky#xmod#2026-11-19": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#zamba2#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#zoedepth#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  }

@@ -11568,7 +11568,8 @@
    "db5a9e728b3cf3830f6cee725180a0f7a056c508",
    "5db45c40284b95f105d1a1fec1e37b7930f7524a",
    "7eccf0f3d13879c8eddfd597f81b8a0162ae2753",
-   "0be80c6c04d1dbafb3e69e8b79dc15c61010d0a4"
+   "0be80c6c04d1dbafb3e69e8b79dc15c61010d0a4",
+   "92c8cee7111c03563fdf54bd049ab6f606d94316"
   ],
   "failure": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 323, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--vip-llava-7b-hf-mic/snapshots/2c201806b2666d6748446",
   "failure_kind": "Runtime traceback",
@@ -11576,7 +11577,7 @@
   "first_seen": "2026-11-19",
   "key": "50947#huggingface-mic/vip-llava-7b-hf-mic|vip-llava-7b-hf-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20784,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "50947",
@@ -12958,7 +12959,8 @@
  "51501#huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "image_embeddings: max delta 2.84 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -12966,7 +12968,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/LCO-Embedding-Omni-3B-mic|LCO-Embedding-Omni-3B-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -12978,7 +12980,8 @@
  "51501#huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "next_token_logits: max delta 0.0193 over tolerance\ntraining.loss: max delta 0.00154 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -12986,7 +12989,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/Laguna-XS.2-mic|Laguna-XS.2-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -12998,7 +13001,8 @@
  "51501#huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "logits_probe: max delta 0.0686 over tolerance\ntraining.loss: max delta 0.016 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13006,7 +13010,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/Qwen2-VL-2B-Instruct-mic|Qwen2-VL-2B-Instruct-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -13018,7 +13022,8 @@
  "51501#huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "probe_logits: max delta 0.399 over tolerance\ntraining.loss: max delta 0.00276 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13026,7 +13031,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/Unlimited-OCR-mic|Unlimited-OCR-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -13038,7 +13043,8 @@
  "51501#huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64": {
   "case": "huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "checks: ['image_logits_close'] false",
   "failure_kind": "Baseline assertion",
@@ -13046,7 +13052,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/qwen2-vl-vllm-mic|qwen2-vl-vllm-mic|default|cpu-x86_64",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -13058,7 +13064,8 @@
  "51501#huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64": {
   "case": "huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "checks: ['image_logits_close'] false",
   "failure_kind": "Baseline assertion",
@@ -13066,7 +13073,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/qwen2.5-vl-vllm-mic|qwen2.5-vl-vllm-mic|default|cpu-x86_64",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -13078,7 +13085,8 @@
  "51501#huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "89102e436ae2403b0f60cb7de16e99ae9160564f"
+   "89102e436ae2403b0f60cb7de16e99ae9160564f",
+   "907781e68701f50c89c349e2997ae4338e09615b"
   ],
   "failure": "inference.selected_logits: max delta 0.0234 over tolerance\ntraining.loss: max delta 0.00167 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13086,7 +13094,7 @@
   "first_seen": "2026-12-01",
   "key": "51501#huggingface-mic/qwen2_5_vl-mic|qwen2_5_vl-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20789,
   "merged_at": null,
   "outcome": "open",
   "pr": "51501",
@@ -13107,12 +13115,32 @@
   "key": "51518#huggingface-mic/Inkling-mic|Inkling-mic|bfloat16|",
   "kind": "fixture",
   "last_seen": 20788,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-01T16:34:21Z",
+  "outcome": "merged-watching",
   "pr": "51518",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "Linear-attention only models can now restart from existing Cache",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46461445326%3A1&var-pr=51518&var-gh_run_id=46461445326",
+  "weights": "random"
+ },
+ "51609#huggingface-mic/granite-4.0-1b-speech-mic|granite-4.0-1b-speech-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/granite-4.0-1b-speech-mic|granite-4.0-1b-speech-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "cf3f05d99ae3591df493c6c4d70fbbda70108e57"
+  ],
+  "failure": "probe_logits: max delta 0.234 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796195202.989412,
+  "first_seen": "2026-12-02",
+  "key": "51609#huggingface-mic/granite-4.0-1b-speech-mic|granite-4.0-1b-speech-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20789,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51609",
+  "pr_state": "open",
+  "pr_title": "fix scaling once and forever",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46829420576%3A1&var-pr=51609&var-gh_run_id=46829420576",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

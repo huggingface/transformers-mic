@@ -5806,6 +5806,34 @@
    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
   ]
  },
+ "sticky#bailing_hybrid#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "bailing_hybrid",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_dynamic",
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#bamba#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "bamba",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
  "sticky#bart#2026-10-30": {
   "date": "2026-10-30",
   "day": 20756,
@@ -5992,6 +6020,19 @@
    "tests/models/canary/test_modeling_canary.py::CanaryModelTest::test_torch_export_generate_dynamic_static_cache",
    "tests/models/canary/test_modeling_canary.py::CanaryModelTest::test_torch_export_generate_static",
    "tests/models/canary/test_modeling_canary.py::CanaryModelTest::test_torch_export_generate_static_static_cache"
+  ]
+ },
+ "sticky#chmv2#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "chmv2",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/chmv2/test_modeling_chmv2.py::CHMv2ModelTest::test_openvino_export_dynamic",
+   "tests/models/chmv2/test_modeling_chmv2.py::CHMv2ModelTest::test_openvino_export_static"
   ]
  },
  "sticky#cli#2026-11-10": {
@@ -6181,6 +6222,19 @@
   "signal": "torch.OutOfMemoryError",
   "tests": [
    "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_integration"
+  ]
+ },
+ "sticky#dac#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "dac",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_dynamic",
+   "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_static"
   ]
  },
  "sticky#data2vec#2026-10-06": {
@@ -6392,6 +6446,18 @@
    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
   ]
  },
+ "sticky#edgetam#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "edgetam",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/edgetam/test_modeling_edgetam.py::EdgeTamModelTest::test_openvino_export_dynamic"
+  ]
+ },
  "sticky#electra#2026-10-09": {
   "date": "2026-10-09",
   "day": 20735,
@@ -6593,6 +6659,32 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/ernie4_5_moe/test_modeling_ernie4_5_moe.py::Ernie4_5_MoeModelTest::test_fsdp2_expert_parallel_bf16_grads_1_experts_not_sharded"
+  ]
+ },
+ "sticky#falcon_h1#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "falcon_h1",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/falcon_h1/test_modeling_falcon_h1.py::FalconH1ModelTest::test_openvino_export_dynamic",
+   "tests/models/falcon_h1/test_modeling_falcon_h1.py::FalconH1ModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
+ "sticky#falcon_mamba#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "falcon_mamba",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/falcon_mamba/test_modeling_falcon_mamba.py::FalconMambaModelTest::test_openvino_export_dynamic",
+   "tests/models/falcon_mamba/test_modeling_falcon_mamba.py::FalconMambaModelTest::test_openvino_export_generate_dynamic"
   ]
  },
  "sticky#flex_olmo#2026-10-14": {
@@ -6892,6 +6984,23 @@
    "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Vision2TextModelTest::test_flash_attn_2_can_dispatch_composite_models"
   ]
  },
+ "sticky#gemma4#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma4",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_dynamic",
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_static",
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#gemma4_unified#2026-11-07": {
   "date": "2026-11-07",
   "day": 20764,
@@ -7035,6 +7144,18 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2"
+  ]
+ },
+ "sticky#glm4v_moe#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "glm4v_moe",
+  "run_id": "46796070703",
+  "signal": "AttributeError",
+  "tests": [
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_model_parallelism"
   ]
  },
  "sticky#glm5_next#2026-11-29": {
@@ -7205,6 +7326,20 @@
    "tests/models/granitemoe/test_modeling_granitemoe.py::GraniteMoeModelTest::test_flash_attn_2_equivalence"
   ]
  },
+ "sticky#granitemoehybrid#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "granitemoehybrid",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_dynamic",
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
  "sticky#granitemoeshared#2026-10-21": {
   "date": "2026-10-21",
   "day": 20747,
@@ -7269,6 +7404,18 @@
    "tests/models/grounding_dino/test_modeling_grounding_dino.py::GroundingDinoModelIntegrationTests::test_grounding_dino_loss",
    "tests/models/grounding_dino/test_modeling_grounding_dino.py::GroundingDinoModelIntegrationTests::test_inference_object_detection_head",
    "tests/models/grounding_dino/test_modeling_grounding_dino.py::GroundingDinoModelIntegrationTests::test_inference_object_detection_head_equivalence_cpu_accelerator"
+  ]
+ },
+ "sticky#grounding_dino#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "grounding_dino",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/grounding_dino/test_modeling_grounding_dino.py::GroundingDinoModelTest::test_openvino_export_static"
   ]
  },
  "sticky#higgs_audio_v2#2026-11-11": {
@@ -7514,6 +7661,31 @@
    "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds"
   ]
  },
+ "sticky#idefics#2026-11-19": {
+  "date": "2026-11-19",
+  "day": 20776,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "idefics",
+  "run_id": "46215772256",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds"
+  ]
+ },
+ "sticky#idefics#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "idefics",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_openvino_export_static",
+   "tests/models/idefics/test_modeling_idefics.py::IdeficsModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#idefics2#2026-11-21": {
   "date": "2026-11-21",
   "day": 20778,
@@ -7575,6 +7747,20 @@
   "tests": [
    "tests/models/internvl/test_modeling_internvl.py::InternVLModelTest::test_bc_cache_name_forward",
    "tests/models/internvl/test_modeling_internvl.py::InternVLModelTest::test_bc_cache_name_generate"
+  ]
+ },
+ "sticky#jamba#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "jamba",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_dynamic",
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#janus#2026-11-08": {
@@ -7675,6 +7861,20 @@
    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
   ]
  },
+ "sticky#kimi_linear#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "kimi_linear",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
  "sticky#kolibri1#2026-10-14": {
   "date": "2026-10-14",
   "day": 20740,
@@ -7694,6 +7894,18 @@
   "mic": "green-on-main",
   "model": "kolibri1",
   "run_id": "42945457057",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/kolibri1/test_modeling_kolibri1.py::Kolibri1ModelTest::test_flash_attn_2_equivalence"
+  ]
+ },
+ "sticky#kolibri1#2026-11-13": {
+  "date": "2026-11-13",
+  "day": 20770,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "kolibri1",
+  "run_id": "46340988102",
   "signal": "AssertionError",
   "tests": [
    "tests/models/kolibri1/test_modeling_kolibri1.py::Kolibri1ModelTest::test_flash_attn_2_equivalence"
@@ -7724,6 +7936,20 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#lara_mini#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "lara_mini",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_dynamic",
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#layoutlmv3#2026-10-13": {
@@ -7897,6 +8123,19 @@
    "tests/models/longt5/test_modeling_longt5.py::LongT5TGlobalModelTest::test_torch_export_generate_static"
   ]
  },
+ "sticky#longt5#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "longt5",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/longt5/test_modeling_longt5.py::LongT5ModelTest::test_openvino_export_generate_static",
+   "tests/models/longt5/test_modeling_longt5.py::LongT5TGlobalModelTest::test_openvino_export_generate_static"
+  ]
+ },
  "sticky#m2m_100#2026-10-12": {
   "date": "2026-10-12",
   "day": 20738,
@@ -7922,6 +8161,19 @@
    "tests/models/m2m_100/test_modeling_m2m_100.py::M2M100ModelTest::test_torch_export_generate_dynamic_static_cache",
    "tests/models/m2m_100/test_modeling_m2m_100.py::M2M100ModelTest::test_torch_export_generate_static",
    "tests/models/m2m_100/test_modeling_m2m_100.py::M2M100ModelTest::test_torch_export_generate_static_static_cache"
+  ]
+ },
+ "sticky#mamba#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "mamba",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/mamba/test_modeling_mamba.py::MambaModelTest::test_openvino_export_dynamic",
+   "tests/models/mamba/test_modeling_mamba.py::MambaModelTest::test_openvino_export_generate_dynamic"
   ]
  },
  "sticky#mamba2#2026-10-06": {
@@ -7969,6 +8221,20 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#mamba2#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "mamba2",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_dynamic",
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#marian#2026-10-30": {
@@ -8062,6 +8328,19 @@
    "tests/models/minicpm_ocr/test_modeling_minicpm_ocr.py::MiniCPMOcrModelTest::test_model_parallelism"
   ]
  },
+ "sticky#minicpm_ocr#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "minicpm_ocr",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/minicpm_ocr/test_modeling_minicpm_ocr.py::MiniCPMOcrModelTest::test_openvino_export_dynamic",
+   "tests/models/minicpm_ocr/test_modeling_minicpm_ocr.py::MiniCPMOcrModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
  "sticky#minicpmv4_6#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8072,6 +8351,19 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/minicpmv4_6/test_modeling_minicpmv4_6.py::MiniCPMV4_6ModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#minicpmv4_6#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "minicpmv4_6",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/minicpmv4_6/test_modeling_minicpmv4_6.py::MiniCPMV4_6ModelTest::test_openvino_export_dynamic",
+   "tests/models/minicpmv4_6/test_modeling_minicpmv4_6.py::MiniCPMV4_6ModelTest::test_openvino_export_generate_dynamic"
   ]
  },
  "sticky#minicpmv4_7#2026-10-20": {
@@ -8096,6 +8388,19 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#minicpmv4_7#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "minicpmv4_7",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
+   "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
   ]
  },
  "sticky#minimax_m2#2026-10-10": {
@@ -8331,6 +8636,18 @@
    "tests/models/mm_grounding_dino/test_modeling_mm_grounding_dino.py::MMGroundingDinoModelIntegrationTests::test_mm_grounding_dino_loss"
   ]
  },
+ "sticky#mm_grounding_dino#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "mm_grounding_dino",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/mm_grounding_dino/test_modeling_mm_grounding_dino.py::MMGroundingDinoModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#molmo2#2026-11-17": {
   "date": "2026-11-17",
   "day": 20774,
@@ -8341,6 +8658,19 @@
   "signal": "ValueError",
   "tests": [
    "tests/models/molmo2/test_modeling_molmo2.py::Molmo2ModelTest::test_flash_attn_2_can_dispatch_composite_models"
+  ]
+ },
+ "sticky#moonshine_streaming#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "moonshine_streaming",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
+   "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static"
   ]
  },
  "sticky#moshi#2026-10-06": {
@@ -8490,6 +8820,19 @@
    "tests/models/nemotron/test_modeling_nemotron.py::NemotronModelTest::test_flash_attn_2_equivalence"
   ]
  },
+ "sticky#nemotron3_5_asr#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "nemotron3_5_asr",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/nemotron3_5_asr/test_modeling_nemotron3_5_asr.py::Nemotron3_5AsrForRNNTModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron3_5_asr/test_modeling_nemotron3_5_asr.py::Nemotron3_5AsrForRNNTModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#nemotron3_5_transcribe#2026-10-29": {
   "date": "2026-10-29",
   "day": 20755,
@@ -8503,6 +8846,35 @@
    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence",
    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence_right_padding",
    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_sdpa_can_dispatch_on_flash"
+  ]
+ },
+ "sticky#nemotron3_5_transcribe#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "nemotron3_5_transcribe",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
+ "sticky#nemotron_asr_streaming#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "nemotron_asr_streaming",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingEncoderModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingEncoderModelTest::test_openvino_export_static",
+   "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingForRNNTModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingForRNNTModelTest::test_openvino_export_static",
+   "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::ParakeetForRNNTModelTest::test_openvino_export_static"
   ]
  },
  "sticky#nemotron_h#2026-10-30": {
@@ -8520,6 +8892,20 @@
    "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_torch_export_generate_static_static_cache"
   ]
  },
+ "sticky#nemotron_h#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "nemotron_h",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
  "sticky#nemotron_h_omni#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8534,6 +8920,19 @@
    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation"
   ]
  },
+ "sticky#nemotron_h_omni#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "nemotron_h_omni",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_dynamic",
+   "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
  "sticky#olmo_hybrid#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8544,6 +8943,20 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#olmo_hybrid#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "olmo_hybrid",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#omdet_turbo#2026-10-25": {
@@ -8660,6 +9073,19 @@
    "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
   ]
  },
+ "sticky#oneformer#2026-11-14": {
+  "date": "2026-11-14",
+  "day": 20771,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "oneformer",
+  "run_id": "46796070703",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head",
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+  ]
+ },
  "sticky#openai_privacy_filter#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8732,6 +9158,75 @@
    "tests/models/paligemma2/test_modeling_paligemma2.py::PaliGemma2ForConditionalGenerationModelTest::test_model_parallel_beam_search"
   ]
  },
+ "sticky#parakeet#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "parakeet",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/parakeet/test_modeling_parakeet.py::ParakeetForRNNTModelTest::test_openvino_export_static",
+   "tests/models/parakeet/test_modeling_parakeet.py::ParakeetForTDTModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#patchtsmixer#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "patchtsmixer",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/patchtsmixer/test_modeling_patchtsmixer.py::PatchTSMixerModelTest::test_openvino_export_dynamic",
+   "tests/models/patchtsmixer/test_modeling_patchtsmixer.py::PatchTSMixerModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#patchtst#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "patchtst",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/patchtst/test_modeling_patchtst.py::PatchTSTModelTest::test_openvino_export_dynamic",
+   "tests/models/patchtst/test_modeling_patchtst.py::PatchTSTModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#pe_audio#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "pe_audio",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioEncoderTest::test_openvino_export_dynamic",
+   "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioEncoderTest::test_openvino_export_static",
+   "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioModelTest::test_openvino_export_dynamic",
+   "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#pe_video#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "pe_video",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/pe_video/test_modeling_pe_video.py::PeVideoEncoderTest::test_openvino_export_dynamic",
+   "tests/models/pe_video/test_modeling_pe_video.py::PeVideoEncoderTest::test_openvino_export_static",
+   "tests/models/pe_video/test_modeling_pe_video.py::PeVideoModelTest::test_openvino_export_dynamic",
+   "tests/models/pe_video/test_modeling_pe_video.py::PeVideoModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#peft_integration#2026-11-20": {
   "date": "2026-11-20",
   "day": 20777,
@@ -8786,6 +9281,19 @@
    "tests/models/perceiver/test_modeling_perceiver.py::PerceiverModelTest::test_kernels_can_run_without_crashing_inference"
   ]
  },
+ "sticky#pi0#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "pi0",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/pi0/test_modeling_pi0.py::PI0ForConditionalGenerationModelTest::test_openvino_export_dynamic",
+   "tests/models/pi0/test_modeling_pi0.py::PI0ForConditionalGenerationModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#pi05#2026-11-25": {
   "date": "2026-11-25",
   "day": 20782,
@@ -8796,6 +9304,19 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#pi05#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "pi05",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_openvino_export_dynamic",
+   "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_openvino_export_static"
   ]
  },
  "sticky#plbart#2026-10-30": {
@@ -8990,6 +9511,23 @@
    "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_model_parallelism"
   ]
  },
+ "sticky#qwen3_5#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_5",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_openvino_export_dynamic",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_openvino_export_dynamic",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
  "sticky#qwen3_5_moe#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -9001,6 +9539,23 @@
   "tests": [
    "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_model_parallelism",
    "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#qwen3_5_moe#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_5_moe",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_openvino_export_dynamic",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_dynamic",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#qwen3_asr#2026-10-15": {
@@ -9052,6 +9607,20 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#qwen3_next#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_next",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_openvino_export_dynamic",
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
  "sticky#qwen3_omni_moe#2026-10-15": {
@@ -9137,6 +9706,18 @@
    "tests/models/roberta_prelayernorm/test_modeling_roberta_prelayernorm.py::RobertaPreLayerNormModelTest::test_eager_padding_matches_padding_free_with_position_ids"
   ]
  },
+ "sticky#sam3_tracker#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "sam3_tracker",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/sam3_tracker/test_modeling_sam3_tracker.py::Sam3TrackerModelTest::test_openvino_export_dynamic"
+  ]
+ },
  "sticky#sapiens2#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -9183,6 +9764,18 @@
   "signal": "AttributeError",
   "tests": [
    "tests/models/seamless_m4t/test_modeling_seamless_m4t.py::SeamlessM4TModelWithSpeechInputTest::test_model_parallelism"
+  ]
+ },
+ "sticky#seggpt#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "seggpt",
+  "run_id": "46796070703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/seggpt/test_modeling_seggpt.py::SegGptModelTest::test_openvino_export_dynamic"
   ]
  },
  "sticky#shieldgemma2#2026-10-07": {
@@ -9401,6 +9994,19 @@
    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static_static_cache"
   ]
  },
+ "sticky#t5gemma2#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "t5gemma2",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_openvino_export_dynamic",
+   "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#tensor_parallel#2026-11-07": {
   "date": "2026-11-07",
   "day": 20764,
@@ -9452,6 +10058,19 @@
    "tests/models/umt5/test_modeling_umt5.py::UMT5ModelTest::test_torch_export_generate_dynamic_static_cache",
    "tests/models/umt5/test_modeling_umt5.py::UMT5ModelTest::test_torch_export_generate_static",
    "tests/models/umt5/test_modeling_umt5.py::UMT5ModelTest::test_torch_export_generate_static_static_cache"
+  ]
+ },
+ "sticky#unispeech#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "unispeech",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/unispeech/test_modeling_unispeech.py::UniSpeechRobustModelTest::test_openvino_export_dynamic",
+   "tests/models/unispeech/test_modeling_unispeech.py::UniSpeechRobustModelTest::test_openvino_export_static"
   ]
  },
  "sticky#unlimited_ocr#2026-11-08": {
@@ -9589,6 +10208,21 @@
    "tests/models/vipllava/test_modeling_vipllava.py::VipLlavaForConditionalGenerationIntegrationTest::test_small_model_integration_test"
   ]
  },
+ "sticky#wav2vec2#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "wav2vec2",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/wav2vec2/test_modeling_wav2vec2.py::Wav2Vec2ModelTest::test_openvino_export_dynamic",
+   "tests/models/wav2vec2/test_modeling_wav2vec2.py::Wav2Vec2ModelTest::test_openvino_export_static",
+   "tests/models/wav2vec2/test_modeling_wav2vec2.py::Wav2Vec2RobustModelTest::test_openvino_export_dynamic",
+   "tests/models/wav2vec2/test_modeling_wav2vec2.py::Wav2Vec2RobustModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#wav2vec2_bert#2026-10-07": {
   "date": "2026-10-07",
   "day": 20733,
@@ -9660,6 +10294,19 @@
    "tests/models/wav2vec2_conformer/test_modeling_wav2vec2_conformer.py::Wav2Vec2ConformerModelTest::test_onnx_export_static"
   ]
  },
+ "sticky#wav2vec2_conformer#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "wav2vec2_conformer",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/wav2vec2_conformer/test_modeling_wav2vec2_conformer.py::Wav2Vec2ConformerModelTest::test_openvino_export_dynamic",
+   "tests/models/wav2vec2_conformer/test_modeling_wav2vec2_conformer.py::Wav2Vec2ConformerModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#whisper#2026-10-29": {
   "date": "2026-10-29",
   "day": 20755,
@@ -9724,6 +10371,19 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/models/x_clip/test_modeling_x_clip.py::XCLIPVisionModelTest::test_flash_attn_kernels_inference_equivalence"
+  ]
+ },
+ "sticky#xlnet#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "xlnet",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/xlnet/test_modeling_xlnet.py::XLNetModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/xlnet/test_modeling_xlnet.py::XLNetModelTest::test_openvino_export_generate_static"
   ]
  },
  "sticky#xlstm#2026-11-14": {
@@ -9797,6 +10457,31 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/xmod/test_modeling_xmod.py::XmodModelTest::test_sdpa_padding_matches_padding_free_with_position_ids"
+  ]
+ },
+ "sticky#zamba2#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "zamba2",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
+   "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
+ "sticky#zoedepth#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "zoedepth",
+  "run_id": "46796070703",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/zoedepth/test_modeling_zoedepth.py::ZoeDepthModelTest::test_openvino_export_dynamic"
   ]
  }
 }

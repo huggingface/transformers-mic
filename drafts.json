@@ -7,6 +7,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41626667719"
  },
+ "bamba": {
+  "checkpoint": "ibm-fms/Bamba-9B",
+  "conclusion": null,
+  "dispatched_at": "2026-12-02T09:05:32Z",
+  "status": "queued"
+ },
  "beam": {
   "checkpoint": "reflection/Beam-1.0-501B-A23B",
   "conclusion": "success",
@@ -73,6 +79,12 @@
   "run_id": 41964667193,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41964667193"
+ },
+ "dac": {
+  "checkpoint": "descript/dac_16khz",
+  "conclusion": null,
+  "dispatched_at": "2026-12-02T09:05:32Z",
+  "status": "queued"
  },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
@@ -229,9 +241,11 @@
  },
  "olmo_hybrid": {
   "checkpoint": "allenai/Olmo-Hybrid-7B",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-01T09:06:13Z",
-  "status": "queued"
+  "run_id": 46613170489,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46613170489"
  },
  "oneformer": {
   "checkpoint": "shi-labs/oneformer_ade20k_swin_tiny",
@@ -305,9 +319,11 @@
  },
  "sapiens2": {
   "checkpoint": "facebook/sapiens2-pretrain-0.4b",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-01T09:06:13Z",
-  "status": "queued"
+  "run_id": 46613174042,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46613174042"
  },
  "seamless_m4t": {
   "checkpoint": "facebook/hf-seamless-m4t-medium",

@@ -196,6 +196,18 @@
     "test": "tests/models/gemma4/test_modeling_gemma4.py::Gemma4IntegrationTest::test_generation_beyond_sliding_window_1_eager"
    },
    {
+    "date": "2026-12-01",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_static"
+   },
+   {
+    "date": "2026-12-01",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/gemma4/test_modeling_gemma4.py::Gemma4Audio2TextModelTest::test_openvino_export_generate_static_static_cache"
+   },
+   {
     "date": "2026-11-07",
     "gpu_only": false,
     "integration": false,
@@ -514,6 +526,20 @@
     "test": "tests/models/llava/test_modeling_llava.py::LlavaForConditionalGenerationIntegrationTest::test_pixtral_4bit"
    }
   ],
+  "longt5": [
+   {
+    "date": "2026-12-01",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/longt5/test_modeling_longt5.py::LongT5ModelTest::test_openvino_export_generate_static"
+   },
+   {
+    "date": "2026-12-01",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/longt5/test_modeling_longt5.py::LongT5TGlobalModelTest::test_openvino_export_generate_static"
+   }
+  ],
   "m2m_100": [
    {
     "date": "2026-10-12",
@@ -626,6 +652,12 @@
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
    },
    {
+    "date": "2026-11-14",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
+   },
+   {
     "date": "2026-10-20",
     "gpu_only": false,
     "integration": true,
@@ -651,6 +683,12 @@
    },
    {
     "date": "2026-11-03",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+   },
+   {
+    "date": "2026-11-14",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
@@ -790,18 +828,6 @@
   ],
   "unlimited_ocr": [
    {
-    "date": "2026-11-11",
-    "gpu_only": false,
-    "integration": false,
-    "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_openvino_export_dynamic"
-   },
-   {
-    "date": "2026-11-11",
-    "gpu_only": false,
-    "integration": false,
-    "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_openvino_export_static"
-   },
-   {
     "date": "2026-11-08",
     "gpu_only": true,
     "integration": false,
@@ -846,6 +872,18 @@
    ]
   },
   {
+   "checkpoint": "zai-org/GLM-4.5V",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "glm4v_moe",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2",
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "gradium/phonon-voices",
    "checkpoint_source": "failing test",
    "integration": 1,
@@ -858,17 +896,6 @@
     "tests/models/gradium_phonon_tts/test_modeling_gradium_phonon_tts.py::GradiumPhononTTSModelTest::test_torch_export_generate_dynamic",
     "tests/models/gradium_phonon_tts/test_modeling_gradium_phonon_tts.py::GradiumPhononTTSModelTest::test_torch_export_generate_dynamic_static_cache",
     "tests/models/gradium_phonon_tts/test_modeling_gradium_phonon_tts.py::GradiumPhononTTSIntegrationTest::test_batch"
-   ]
-  },
-  {
-   "checkpoint": "zai-org/GLM-4.5V",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "glm4v_moe",
-   "other": 0,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2"
    ]
   },
   {
@@ -921,6 +948,48 @@
    ]
   },
   {
+   "checkpoint": "allenai/Olmo-Hybrid-7B",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "olmo_hybrid",
+   "other": 2,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+   ]
+  },
+  {
+   "checkpoint": "google/t5gemma-2-270m-270m",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "t5gemma2",
+   "other": 2,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic",
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic_static_cache",
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static",
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static_static_cache",
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_openvino_export_dynamic"
+   ]
+  },
+  {
+   "checkpoint": "ibm-fms/Bamba-9B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bamba",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache"
+   ]
+  },
+  {
    "checkpoint": "regisss/bridgetower-newyorker-a100-8x",
    "checkpoint_source": "shrink sweep",
    "integration": 0,
@@ -965,6 +1034,30 @@
    ]
   },
   {
+   "checkpoint": "descript/dac_16khz",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "dac",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_dynamic",
+    "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "tiiuae/falcon-mamba-7b",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "falcon_mamba",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/falcon_mamba/test_modeling_falcon_mamba.py::FalconMambaModelTest::test_openvino_export_dynamic",
+    "tests/models/falcon_mamba/test_modeling_falcon_mamba.py::FalconMambaModelTest::test_openvino_export_generate_dynamic"
+   ]
+  },
+  {
    "checkpoint": "facebook/wmt19-en-ru",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -985,6 +1078,18 @@
    "shrinkable": true,
    "tests": [
     "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length"
+   ]
+  },
+  {
+   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "moonshine_streaming",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
+    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1011,14 +1116,30 @@
    ]
   },
   {
-   "checkpoint": "allenai/Olmo-Hybrid-7B",
-   "checkpoint_source": "shrink sweep",
+   "checkpoint": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+   "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "olmo_hybrid",
+   "model": "nemotron3_5_asr",
    "other": 1,
    "shrinkable": true,
    "tests": [
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism"
+    "tests/models/nemotron3_5_asr/test_modeling_nemotron3_5_asr.py::Nemotron3_5AsrForRNNTModelTest::test_openvino_export_dynamic",
+    "tests/models/nemotron3_5_asr/test_modeling_nemotron3_5_asr.py::Nemotron3_5AsrForRNNTModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "nvidia/nemotron-speech-streaming-en-0.6b",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "nemotron_asr_streaming",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingEncoderModelTest::test_openvino_export_dynamic",
+    "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingEncoderModelTest::test_openvino_export_static",
+    "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingForRNNTModelTest::test_openvino_export_dynamic",
+    "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::NemotronAsrStreamingForRNNTModelTest::test_openvino_export_static",
+    "tests/models/nemotron_asr_streaming/test_modeling_nemotron_asr_streaming.py::ParakeetForRNNTModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1044,17 +1165,38 @@
    ]
   },
   {
-   "checkpoint": "google/t5gemma-2-270m-270m",
+   "checkpoint": "microsoft/unispeech-large-1500h-cv",
    "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "t5gemma2",
+   "model": "unispeech",
    "other": 1,
    "shrinkable": true,
    "tests": [
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static_static_cache"
+    "tests/models/unispeech/test_modeling_unispeech.py::UniSpeechRobustModelTest::test_openvino_export_dynamic",
+    "tests/models/unispeech/test_modeling_unispeech.py::UniSpeechRobustModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "xlnet/xlnet-large-cased",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "xlnet",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/xlnet/test_modeling_xlnet.py::XLNetModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/xlnet/test_modeling_xlnet.py::XLNetModelTest::test_openvino_export_generate_static"
+   ]
+  },
+  {
+   "checkpoint": "Intel/zoedepth-nyu-kitti",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "zoedepth",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/zoedepth/test_modeling_zoedepth.py::ZoeDepthModelTest::test_openvino_export_dynamic"
    ]
   },
   {
@@ -1062,11 +1204,14 @@
    "checkpoint_source": "failing test",
    "integration": 3,
    "model": "mamba2",
-   "other": 1,
+   "other": 2,
    "shrinkable": false,
    "tests": [
     "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence",
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_model_parallelism"
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_model_parallelism",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_dynamic",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic_static_cache"
    ]
   },
   {
@@ -1160,6 +1305,20 @@
    ]
   },
   {
+   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "minicpmv4_7",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
+   ]
+  },
+  {
    "checkpoint": "sshleifer/bart-tiny-random",
    "checkpoint_source": "failing test",
    "integration": 1,
@@ -1173,15 +1332,18 @@
    ]
   },
   {
-   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
+   "checkpoint": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
    "checkpoint_source": "failing test",
    "integration": 1,
-   "model": "minicpmv4_7",
+   "model": "nemotron_h_omni",
    "other": 1,
    "shrinkable": false,
    "tests": [
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed",
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism"
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_audio_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_image_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_dynamic",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -1232,19 +1394,6 @@
    ]
   },
   {
-   "checkpoint": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "nemotron_h_omni",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_audio_generation",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_image_generation",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation"
-   ]
-  },
-  {
    "checkpoint": "trl-internal-testing/tiny-Qwen2_5_VLForConditionalGeneration",
    "checkpoint_source": "failing test",
    "integration": 1,
@@ -1278,6 +1427,19 @@
    ]
   },
   {
+   "checkpoint": "HuggingFaceM4/idefics-9b",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "idefics",
+   "other": 6,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds",
+    "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_openvino_export_static",
+    "tests/models/idefics/test_modeling_idefics.py::IdeficsModelTest::test_openvino_export_static"
+   ]
+  },
+  {
    "checkpoint": "facebook/xmod-base",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1306,17 +1468,6 @@
    ]
   },
   {
-   "checkpoint": "HuggingFaceM4/idefics-9b",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "idefics",
-   "other": 4,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds"
-   ]
-  },
-  {
    "checkpoint": "facebook/w2v-bert-2.0",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1340,6 +1491,21 @@
    ]
   },
   {
+   "checkpoint": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "nemotron3_5_transcribe",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_sdpa_can_dispatch_on_flash",
+    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_eager_matches_fa2_generate",
+    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence",
+    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence_right_padding",
+    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_openvino_export_dynamic"
+   ]
+  },
+  {
    "checkpoint": "andreasmadsen/efficient_mlm_m0.40",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1353,6 +1519,20 @@
    ]
   },
   {
+   "checkpoint": "inclusionAI/Ling-3.1-flash",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bailing_hybrid",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_dynamic",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+   ]
+  },
+  {
    "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1363,6 +1543,34 @@
     "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
     "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
     "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process"
+   ]
+  },
+  {
+   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "kimi_linear",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache"
+   ]
+  },
+  {
+   "checkpoint": "translated/Lara-4-Mini-Base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lara_mini",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_dynamic",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic_static_cache"
    ]
   },
   {
@@ -1391,20 +1599,6 @@
    ]
   },
   {
-   "checkpoint": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "nemotron3_5_transcribe",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_sdpa_can_dispatch_on_flash",
-    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_eager_matches_fa2_generate",
-    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence",
-    "tests/models/nemotron3_5_transcribe/test_modeling_nemotron3_5_transcribe.py::Nemotron3_5TranscribeForConditionalGenerationModelTest::test_flash_attn_2_inference_equivalence_right_padding"
-   ]
-  },
-  {
    "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1414,6 +1608,19 @@
    "tests": [
     "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
     "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "lerobot/pi05_libero_finetuned_v044",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "pi05",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_model_parallelism",
+    "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_openvino_export_dynamic",
+    "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1442,17 +1649,6 @@
    ]
   },
   {
-   "checkpoint": "inclusionAI/Ling-3.1-flash",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "bailing_hybrid",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
-   ]
-  },
-  {
    "checkpoint": "facebook/blenderbot-90M",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1476,6 +1672,18 @@
    "tests": [
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_dynamic",
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_static"
+   ]
+  },
+  {
+   "checkpoint": "facebook/dinov3-vitl16-chmv2-dpt-head",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "chmv2",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/chmv2/test_modeling_chmv2.py::CHMv2ModelTest::test_openvino_export_dynamic",
+    "tests/models/chmv2/test_modeling_chmv2.py::CHMv2ModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1526,6 +1734,17 @@
    ]
   },
   {
+   "checkpoint": "timm/repvit_m1.dist_in1k",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "edgetam",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/edgetam/test_modeling_edgetam.py::EdgeTamModelTest::test_openvino_export_dynamic"
+   ]
+  },
+  {
    "checkpoint": null,
    "checkpoint_source": null,
    "integration": 0,
@@ -1534,17 +1753,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/hy_v4_vl/test_image_processing_hy_v4_vl.py::HYV4VLImageProcessorTest::test_backends_equivalence_batched"
-   ]
-  },
-  {
-   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "kimi_linear",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1559,17 +1767,6 @@
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_from_config",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence_right_padding"
-   ]
-  },
-  {
-   "checkpoint": "translated/Lara-4-Mini-Base",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "lara_mini",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1617,14 +1814,79 @@
    ]
   },
   {
-   "checkpoint": "lerobot/pi05_libero_finetuned_v044",
+   "checkpoint": "nvidia/parakeet-ctc-1.1b",
    "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "pi05",
+   "model": "parakeet",
    "other": 1,
    "shrinkable": false,
    "tests": [
-    "tests/models/pi05/test_modeling_pi05.py::PI05ForConditionalGenerationModelTest::test_model_parallelism"
+    "tests/models/parakeet/test_modeling_parakeet.py::ParakeetForRNNTModelTest::test_openvino_export_static",
+    "tests/models/parakeet/test_modeling_parakeet.py::ParakeetForTDTModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "ibm/patchtsmixer-etth1-pretrain",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "patchtsmixer",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/patchtsmixer/test_modeling_patchtsmixer.py::PatchTSMixerModelTest::test_openvino_export_dynamic",
+    "tests/models/patchtsmixer/test_modeling_patchtsmixer.py::PatchTSMixerModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "namctin/patchtst_etth1_forecast",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "patchtst",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/patchtst/test_modeling_patchtst.py::PatchTSTModelTest::test_openvino_export_dynamic",
+    "tests/models/patchtst/test_modeling_patchtst.py::PatchTSTModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "pe_audio",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioEncoderTest::test_openvino_export_dynamic",
+    "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioEncoderTest::test_openvino_export_static",
+    "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioModelTest::test_openvino_export_dynamic",
+    "tests/models/pe_audio/test_modeling_pe_audio.py::PeAudioModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "pe_video",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/pe_video/test_modeling_pe_video.py::PeVideoEncoderTest::test_openvino_export_dynamic",
+    "tests/models/pe_video/test_modeling_pe_video.py::PeVideoEncoderTest::test_openvino_export_static",
+    "tests/models/pe_video/test_modeling_pe_video.py::PeVideoModelTest::test_openvino_export_dynamic",
+    "tests/models/pe_video/test_modeling_pe_video.py::PeVideoModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "lerobot/pi0_base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "pi0",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/pi0/test_modeling_pi0.py::PI0ForConditionalGenerationModelTest::test_openvino_export_dynamic",
+    "tests/models/pi0/test_modeling_pi0.py::PI0ForConditionalGenerationModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1648,6 +1910,28 @@
    "shrinkable": false,
    "tests": [
     "tests/models/reformer/test_modeling_reformer.py::ReformerLocalAttnModelTest::test_resize_tokens_embeddings"
+   ]
+  },
+  {
+   "checkpoint": "facebook/sam3",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "sam3_tracker",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/sam3_tracker/test_modeling_sam3_tracker.py::Sam3TrackerModelTest::test_openvino_export_dynamic"
+   ]
+  },
+  {
+   "checkpoint": "BAAI/seggpt-vit-large",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "seggpt",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/seggpt/test_modeling_seggpt.py::SegGptModelTest::test_openvino_export_dynamic"
    ]
   },
   {
@@ -1685,6 +1969,18 @@
    "tests": [
     "tests/models/xlstm/test_modeling_xlstm.py::xLSTMModelTest::test_openvino_export_generate_dynamic",
     "tests/models/xlstm/test_modeling_xlstm.py::xLSTMModelTest::test_openvino_export_generate_static"
+   ]
+  },
+  {
+   "checkpoint": "Zyphra/Zamba2-1.2B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "zamba2",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
    ]
   }
  ],
@@ -1790,6 +2086,52 @@
    "qwen3_5_moe",
    "qwen3_next",
    "qwen4_exp"
+  ],
+  "test_openvino_export_dynamic": [
+   "falcon_h1",
+   "gemma4",
+   "granitemoehybrid",
+   "jamba",
+   "mamba",
+   "minicpm_ocr",
+   "minicpmv4_6",
+   "nemotron_h",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "unlimited_ocr",
+   "wav2vec2",
+   "wav2vec2_conformer"
+  ],
+  "test_openvino_export_generate_dynamic": [
+   "falcon_h1",
+   "gemma4",
+   "granitemoehybrid",
+   "jamba",
+   "mamba",
+   "minicpm_ocr",
+   "minicpmv4_6",
+   "nemotron_h",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next"
+  ],
+  "test_openvino_export_generate_dynamic_static_cache": [
+   "gemma4",
+   "granitemoehybrid",
+   "jamba",
+   "nemotron_h",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next"
+  ],
+  "test_openvino_export_static": [
+   "gemma4",
+   "grounding_dino",
+   "mm_grounding_dino",
+   "unlimited_ocr",
+   "wav2vec2",
+   "wav2vec2_conformer"
   ],
   "test_sdpa_padding_matches_padding_free_with_position_ids": [
    "bert",
