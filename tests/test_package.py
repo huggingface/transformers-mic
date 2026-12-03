@@ -152,7 +152,7 @@ def test_planner_requests_json_and_never_generates_values():
 
     class Client:
         def chat_completion(self, **kwargs):
-            assert kwargs["response_format"] == {"type": "json_object"}
+            assert "response_format" not in kwargs  # json_object mode strips ``` fences
             assert "Never invent baseline" in kwargs["messages"][0]["content"]
             return SimpleNamespace(
                 choices=[SimpleNamespace(message=SimpleNamespace(content=json.dumps(plan)))],

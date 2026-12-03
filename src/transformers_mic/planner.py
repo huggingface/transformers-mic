@@ -15,6 +15,9 @@ from huggingface_hub.errors import HfHubHTTPError
 # together, which bills $0.01 a call, $0.70 against $1.10 per run.
 DEFAULT_MODEL = "deepseek-ai/DeepSeek-V4-Pro-0813"
 DEFAULT_PROVIDER = "together"
+# The router no longer serves /<provider>/... routes; the OpenAI-compatible endpoint
+# selects the provider from a "model:provider" suffix.
+ROUTER_URL = "https://router.huggingface.co/v1"
 # Planner drafts need no reasoning. Without these, a reasoning model can spend the
 # whole max_tokens budget thinking and return no content.
 NO_THINKING = {
@@ -96,10 +99,11 @@ def propose(
     client=None,
     temperature=0.0,
 ):
-    client = client or InferenceClient(model=model, provider=provider, timeout=120, bill_to=bill_to or None)
+    route = f"{model}:{provider}" if provider and provider != "auto" else model
+    client = client or InferenceClient(base_url=ROUTER_URL, timeout=120, bill_to=bill_to or None)
     try:
         started = time.monotonic()
-        response = complete_with_backoff(client, context, model, max_tokens, temperature=temperature)
+        response = complete_with_backoff(client, context, model, max_tokens, temperature=temperature, route=route)
         record_call(response, model, provider, time.monotonic() - started)
     except HfHubHTTPError as error:
         status = getattr(error.response, "status_code", None)
@@ -121,11 +125,11 @@ def propose(
     return parse(response, model, provider, bill_to)
 
 
-def complete_with_backoff(client, context, model, max_tokens, waits=(30, 90, 240), temperature=0.0):
+def complete_with_backoff(client, context, model, max_tokens, waits=(30, 90, 240), temperature=0.0, route=None):
     """Retry rate limits (429) and brief unavailability (503), honoring Retry-After."""
     for wait in (*waits, None):
         try:
-            return complete(client, context, model, max_tokens, temperature)
+            return complete(client, context, model, max_tokens, temperature, route)
         except HfHubHTTPError as error:
             response = getattr(error, "response", None)
             if wait is None or getattr(response, "status_code", None) not in (429, 503):
@@ -139,11 +143,12 @@ def complete_with_backoff(client, context, model, max_tokens, waits=(30, 90, 240
             time.sleep(delay)
 
 
-def complete(client, context, model, max_tokens, temperature=0.0):
+def complete(client, context, model, max_tokens, temperature=0.0, route=None):
     """Greedy by default: the same context gives (nearly) the same draft, so a run
     is reproducible and a prompt change is measurable. Retries pass a temperature
     to get out of a repeated mistake."""
     return client.chat_completion(
+        **({"model": route} if route else {}),
         messages=[
             {"role": "system", "content": SYSTEM},
             {
@@ -155,7 +160,9 @@ def complete(client, context, model, max_tokens, temperature=0.0):
         **({"top_p": 0.8} if temperature else {}),
         extra_body=NO_THINKING.get(model),
         max_tokens=max_tokens,
-        response_format={"type": "json_object"},
+        # No response_format: together's json_object mode strips ``` from strings, so every
+        # usage.md lost its runnable fences ("no runnable Python blocks"). parse() takes
+        # plain JSON, with or without a ```json wrapper.
     )
 
 
