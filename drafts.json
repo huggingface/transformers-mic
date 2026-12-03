@@ -9,9 +9,11 @@
  },
  "bamba": {
   "checkpoint": "ibm-fms/Bamba-9B",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-02T09:05:32Z",
-  "status": "queued"
+  "run_id": 46847515376,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46847515376"
  },
  "beam": {
   "checkpoint": "reflection/Beam-1.0-501B-A23B",
@@ -82,9 +84,11 @@
  },
  "dac": {
   "checkpoint": "descript/dac_16khz",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-02T09:05:32Z",
-  "status": "queued"
+  "run_id": 46847519476,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/46847519476"
  },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
@@ -103,6 +107,12 @@
   "shrink": "shrink/42465698230/shrink-ERNIE-4.5-21B-A3B-PT-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42465698230"
+ },
+ "falcon_mamba": {
+  "checkpoint": "tiiuae/falcon-mamba-7b",
+  "conclusion": null,
+  "dispatched_at": "2026-12-03T09:08:20Z",
+  "status": "queued"
  },
  "flex_olmo": {
   "checkpoint": "shanearora/Flex-reddit-2x7B-1T",
@@ -205,6 +215,12 @@
   "shrink": "shrink/41615951103/shrink-MiniCPM-OCR-1.0-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41615951103"
+ },
+ "moonshine_streaming": {
+  "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+  "conclusion": null,
+  "dispatched_at": "2026-12-03T09:08:20Z",
+  "status": "queued"
  },
  "moshi": {
   "checkpoint": "kmhf/hf-moshika",

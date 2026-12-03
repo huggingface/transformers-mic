@@ -5653,6 +5653,61 @@
    "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
   ]
  },
+ "51491#shared": {
+  "bad_commit": "626e62ef889c9b77c4d1425e076b17ee098ae925",
+  "date": "2026-12-02",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/46796070703/job/143170846148",
+  "mic": "not-covered",
+  "model": null,
+  "pr": "51491",
+  "tests": [
+   "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_33_mixtral",
+   "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_37_qwen3_moe"
+  ]
+ },
+ "51518#zamba": {
+  "bad_commit": "4d486205a390655c6e9706e7ad2ecb70c6433a6e",
+  "date": "2026-12-02",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/46796070703/job/143170844388",
+  "mic": "not-covered",
+  "model": "zamba",
+  "pr": "51518",
+  "tests": [
+   "tests/models/zamba/test_modeling_zamba.py::ZambaModelTest::test_torch_export_generate_dynamic",
+   "tests/models/zamba/test_modeling_zamba.py::ZambaModelTest::test_torch_export_generate_static"
+  ]
+ },
+ "51518#zamba2": {
+  "bad_commit": "4d486205a390655c6e9706e7ad2ecb70c6433a6e",
+  "date": "2026-12-02",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/46796070703/job/143170844318",
+  "mic": "not-covered",
+  "model": "zamba2",
+  "pr": "51518",
+  "tests": [
+   "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_dynamic",
+   "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_static"
+  ]
+ },
+ "51575#ergo": {
+  "bad_commit": "b5345886ab5aeb7e58397a928ca225633a2f4b0c",
+  "date": "2026-12-02",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/46796070703/job/143170834849",
+  "mic": "not-covered",
+  "model": "ergo",
+  "pr": "51575",
+  "tests": [
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_flash_attn_2_fp32_ln",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+  ]
+ },
  "sticky#albert#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -6518,6 +6573,22 @@
    "tests/models/eomt_dinov3/test_modeling_eomt_dinov3.py::EomtDinov3ForUniversalSegmentationIntegrationTest::test_inference_bf16"
   ]
  },
+ "sticky#ergo#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "ergo",
+  "run_id": "47020894848",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_flash_attn_2_fp32_ln",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+  ]
+ },
  "sticky#ernie#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -6659,6 +6730,19 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/ernie4_5_moe/test_modeling_ernie4_5_moe.py::Ernie4_5_MoeModelTest::test_fsdp2_expert_parallel_bf16_grads_1_experts_not_sharded"
+  ]
+ },
+ "sticky#exporters#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "exporters",
+  "run_id": "47020935009",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_33_mixtral",
+   "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_37_qwen3_moe"
   ]
  },
  "sticky#falcon_h1#2026-12-01": {
@@ -9901,6 +9985,18 @@
    "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
   ]
  },
+ "sticky#swinv2#2026-11-06": {
+  "date": "2026-11-06",
+  "day": 20763,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "swinv2",
+  "run_id": "47020935009",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+  ]
+ },
  "sticky#switch_transformers#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -9962,6 +10058,19 @@
   "tests": [
    "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_bc_cache_name_forward",
    "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_bc_cache_name_generate"
+  ]
+ },
+ "sticky#t5#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "t5",
+  "run_id": "47068232228",
+  "signal": "TypeError",
+  "tests": [
+   "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#t5gemma#2026-10-30": {
@@ -10359,6 +10468,18 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
+  ]
+ },
+ "sticky#whisper#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "whisper",
+  "run_id": "47068232228",
+  "signal": "TypeError",
+  "tests": [
+   "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
   ]
  },
  "sticky#x_clip#2026-11-29": {

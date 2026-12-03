@@ -1422,6 +1422,22 @@
   "verdict": "caught",
   "version": 9
  },
+ "51491#shared": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51518#zamba": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51518#zamba2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51575#ergo": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#albert#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1699,6 +1715,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#ergo#2026-12-02": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#ernie#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1745,6 +1765,10 @@
  },
  "sticky#ernie4_5_moe#2026-11-29": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#exporters#2026-12-02": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#falcon_h1#2026-12-01": {
@@ -2833,6 +2857,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#swinv2#2026-11-06": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#switch_transformers#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2850,6 +2878,10 @@
   "version": 9
  },
  "sticky#t5#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#t5#2026-12-02": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2976,6 +3008,10 @@
  "sticky#whisper#2026-11-26": {
   "reason": "the daily CI did not fail it",
   "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#whisper#2026-12-02": {
+  "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#x_clip#2026-11-29": {

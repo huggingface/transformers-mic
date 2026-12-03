@@ -9731,6 +9731,86 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44415210351%3A1&var-pr=50249&var-gh_run_id=44415210351",
   "weights": "random"
  },
+ "50249#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "6f771f76511752d6a5bf2392473a1a4b7d9e44e8"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796205560.424516,
+  "first_seen": "2026-12-03",
+  "key": "50249#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50249",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: export multimodal models per component (`export_multimodal`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46853987558%3A1&var-pr=50249&var-gh_run_id=46853987558",
+  "weights": "random"
+ },
+ "50249#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "6f771f76511752d6a5bf2392473a1a4b7d9e44e8"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796205560.424516,
+  "first_seen": "2026-12-03",
+  "key": "50249#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50249",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: export multimodal models per component (`export_multimodal`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46853987558%3A1&var-pr=50249&var-gh_run_id=46853987558",
+  "weights": "random"
+ },
+ "50249#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
+  "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "commits": [
+   "6f771f76511752d6a5bf2392473a1a4b7d9e44e8"
+  ],
+  "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796205560.424516,
+  "first_seen": "2026-12-03",
+  "key": "50249#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50249",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: export multimodal models per component (`export_multimodal`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46853987558%3A1&var-pr=50249&var-gh_run_id=46853987558",
+  "weights": "random"
+ },
+ "50249#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "6f771f76511752d6a5bf2392473a1a4b7d9e44e8"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796205560.424516,
+  "first_seen": "2026-12-03",
+  "key": "50249#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50249",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Exporters: export multimodal models per component (`export_multimodal`)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46853987558%3A1&var-pr=50249&var-gh_run_id=46853987558",
+  "weights": "overfit"
+ },
  "50249#huggingface-mic/wav2vec2-base-960h-mic|mic-wav2vec2-base-960h-slim|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/wav2vec2-base-960h-mic|mic-wav2vec2-base-960h-slim|bfloat16|cpu-x86_64-bf16",
   "commits": [
@@ -9799,7 +9879,8 @@
  "50251#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa",
+   "beb800c371c9906d6d0c0b68fbe2d869741f932c"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -9807,7 +9888,7 @@
   "first_seen": "2026-12-01",
   "key": "50251#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50251",
@@ -9840,7 +9921,8 @@
  "50251#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa",
+   "beb800c371c9906d6d0c0b68fbe2d869741f932c"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -9848,7 +9930,7 @@
   "first_seen": "2026-12-01",
   "key": "50251#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50251",
@@ -9860,7 +9942,8 @@
  "50251#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
   "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "commits": [
-   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa",
+   "beb800c371c9906d6d0c0b68fbe2d869741f932c"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -9868,7 +9951,7 @@
   "first_seen": "2026-12-01",
   "key": "50251#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50251",
@@ -9880,7 +9963,8 @@
  "50251#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa"
+   "7fa1b0c342fcf82a8c4b6b5e40abfccfdcb903fa",
+   "beb800c371c9906d6d0c0b68fbe2d869741f932c"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -9888,7 +9972,7 @@
   "first_seen": "2026-12-01",
   "key": "50251#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50251",
@@ -9962,7 +10046,8 @@
  "50252#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d",
+   "f354b45d20931f764d5d65add5e4e3f3353420b5"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -9970,7 +10055,7 @@
   "first_seen": "2026-12-01",
   "key": "50252#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50252",
@@ -9982,7 +10067,8 @@
  "50252#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d",
+   "f354b45d20931f764d5d65add5e4e3f3353420b5"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -9990,7 +10076,7 @@
   "first_seen": "2026-12-01",
   "key": "50252#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50252",
@@ -10002,7 +10088,8 @@
  "50252#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
   "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "commits": [
-   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d",
+   "f354b45d20931f764d5d65add5e4e3f3353420b5"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -10010,7 +10097,7 @@
   "first_seen": "2026-12-01",
   "key": "50252#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50252",
@@ -10022,7 +10109,8 @@
  "50252#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d"
+   "85e0d1f9545f83a1a6eded04656ed57bfd9cd78d",
+   "f354b45d20931f764d5d65add5e4e3f3353420b5"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -10030,7 +10118,7 @@
   "first_seen": "2026-12-01",
   "key": "50252#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50252",
@@ -10062,7 +10150,8 @@
  "50254#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4",
+   "7a75025fea2ed439881902b4daff7e8380b70cc9"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -10070,7 +10159,7 @@
   "first_seen": "2026-12-01",
   "key": "50254#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50254",
@@ -10082,7 +10171,8 @@
  "50254#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4",
+   "7a75025fea2ed439881902b4daff7e8380b70cc9"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -10090,7 +10180,7 @@
   "first_seen": "2026-12-01",
   "key": "50254#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50254",
@@ -10102,7 +10192,8 @@
  "50254#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
   "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "commits": [
-   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4",
+   "7a75025fea2ed439881902b4daff7e8380b70cc9"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -10110,7 +10201,7 @@
   "first_seen": "2026-12-01",
   "key": "50254#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50254",
@@ -10122,7 +10213,8 @@
  "50254#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4"
+   "de93c8d562ceb92c398bd7d61570a2ab21c1bbb4",
+   "7a75025fea2ed439881902b4daff7e8380b70cc9"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -10130,7 +10222,7 @@
   "first_seen": "2026-12-01",
   "key": "50254#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50254",
@@ -10672,9 +10764,9 @@
   "kind": "fixture",
   "last_seen": 20760,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "50290",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "[GraniteSpeech] Fix `logits_scaling` not applied to logits",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=41579627247%3A2&var-pr=50290&var-gh_run_id=41579627247",
   "weights": "random"
@@ -11289,7 +11381,8 @@
    "506beea6522d753de542fa00f6d6f25c23b1f58d",
    "ad09eb21eb074193895a251ce9c8c4fab067f529",
    "f6d2aa3a5de0f49e6e808a400126f62688b46a41",
-   "21cd77a1c408ec18d3bca85ccac747c03666002d"
+   "21cd77a1c408ec18d3bca85ccac747c03666002d",
+   "378113e450189782fae2417873ee1b8488c34edb"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -11297,7 +11390,7 @@
   "first_seen": "2026-11-25",
   "key": "50785#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50785",
@@ -11313,7 +11406,8 @@
    "506beea6522d753de542fa00f6d6f25c23b1f58d",
    "ad09eb21eb074193895a251ce9c8c4fab067f529",
    "f6d2aa3a5de0f49e6e808a400126f62688b46a41",
-   "21cd77a1c408ec18d3bca85ccac747c03666002d"
+   "21cd77a1c408ec18d3bca85ccac747c03666002d",
+   "378113e450189782fae2417873ee1b8488c34edb"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -11321,7 +11415,7 @@
   "first_seen": "2026-11-25",
   "key": "50785#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50785",
@@ -11337,7 +11431,8 @@
    "506beea6522d753de542fa00f6d6f25c23b1f58d",
    "ad09eb21eb074193895a251ce9c8c4fab067f529",
    "f6d2aa3a5de0f49e6e808a400126f62688b46a41",
-   "21cd77a1c408ec18d3bca85ccac747c03666002d"
+   "21cd77a1c408ec18d3bca85ccac747c03666002d",
+   "378113e450189782fae2417873ee1b8488c34edb"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1187, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1040, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -11345,7 +11440,7 @@
   "first_seen": "2026-11-25",
   "key": "50785#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50785",
@@ -11361,7 +11456,8 @@
    "506beea6522d753de542fa00f6d6f25c23b1f58d",
    "ad09eb21eb074193895a251ce9c8c4fab067f529",
    "f6d2aa3a5de0f49e6e808a400126f62688b46a41",
-   "21cd77a1c408ec18d3bca85ccac747c03666002d"
+   "21cd77a1c408ec18d3bca85ccac747c03666002d",
+   "378113e450189782fae2417873ee1b8488c34edb"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -11369,7 +11465,7 @@
   "first_seen": "2026-11-25",
   "key": "50785#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50785",
@@ -11428,7 +11524,8 @@
    "9f048a193c674880b5513becbc43bb46b96fce81",
    "63ce92185e79c0508353e358e4f5b95b03773a2c",
    "1cf53ce988f216bd5ca19bbfa078bfba88bc65ce",
-   "03731e54456acdeaf62ff83098ea4a9ace576be0"
+   "03731e54456acdeaf62ff83098ea4a9ace576be0",
+   "48ef679c4db9b9343b10c377b618ad221d011f4e"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -11436,7 +11533,7 @@
   "first_seen": "2026-11-25",
   "key": "50887#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50887",
@@ -11452,7 +11549,8 @@
    "9f048a193c674880b5513becbc43bb46b96fce81",
    "63ce92185e79c0508353e358e4f5b95b03773a2c",
    "1cf53ce988f216bd5ca19bbfa078bfba88bc65ce",
-   "03731e54456acdeaf62ff83098ea4a9ace576be0"
+   "03731e54456acdeaf62ff83098ea4a9ace576be0",
+   "48ef679c4db9b9343b10c377b618ad221d011f4e"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -11460,7 +11558,7 @@
   "first_seen": "2026-11-25",
   "key": "50887#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50887",
@@ -11476,7 +11574,8 @@
    "9f048a193c674880b5513becbc43bb46b96fce81",
    "63ce92185e79c0508353e358e4f5b95b03773a2c",
    "1cf53ce988f216bd5ca19bbfa078bfba88bc65ce",
-   "03731e54456acdeaf62ff83098ea4a9ace576be0"
+   "03731e54456acdeaf62ff83098ea4a9ace576be0",
+   "48ef679c4db9b9343b10c377b618ad221d011f4e"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1187, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1040, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -11484,7 +11583,7 @@
   "first_seen": "2026-11-25",
   "key": "50887#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50887",
@@ -11500,7 +11599,8 @@
    "9f048a193c674880b5513becbc43bb46b96fce81",
    "63ce92185e79c0508353e358e4f5b95b03773a2c",
    "1cf53ce988f216bd5ca19bbfa078bfba88bc65ce",
-   "03731e54456acdeaf62ff83098ea4a9ace576be0"
+   "03731e54456acdeaf62ff83098ea4a9ace576be0",
+   "48ef679c4db9b9343b10c377b618ad221d011f4e"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -11508,7 +11608,7 @@
   "first_seen": "2026-11-25",
   "key": "50887#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20786,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "50887",
@@ -12652,7 +12752,8 @@
  "51202#huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "35051a8b5349795b6bf432715cec70aef5910048"
+   "35051a8b5349795b6bf432715cec70aef5910048",
+   "357568784314681d65168d2389b0733382e5775e"
   ],
   "failure": "next_token_ids: [93593, 3725] != [14714, 3725]\nnext_token_logits: max delta 0.0746 over tolerance\ntraining.loss: max delta 0.00474 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -12660,7 +12761,7 @@
   "first_seen": "2026-11-28",
   "key": "51202#huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20785,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51202",
@@ -12695,7 +12796,8 @@
    "423cc9c6e2eeef0111848b4c543a0beb64088b61",
    "15aa4218f23b79de8e64de3c9b3f8a49ebb81ffc",
    "dc930fcbf34b943f25ff9c5137911db2de54acee",
-   "35051a8b5349795b6bf432715cec70aef5910048"
+   "35051a8b5349795b6bf432715cec70aef5910048",
+   "357568784314681d65168d2389b0733382e5775e"
   ],
   "failure": "image_logits: max delta 0.0225 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -12703,7 +12805,7 @@
   "first_seen": "2026-11-25",
   "key": "51202#huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20785,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51202",
@@ -12776,7 +12878,8 @@
  "51346#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+   "0bd5258e230e736ddb13c246f70da5eff464e3db",
+   "4cac14c8319ab47bc76d468d8cf5267b52115d55"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'eager', 'diffusion_head_config': 'sdpa', 'semantic_model_config': 'eager', 'text_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_i",
   "failure_kind": "Baseline assertion",
@@ -12784,7 +12887,7 @@
   "first_seen": "2026-12-01",
   "key": "51346#huggingface-mic/VibeVoice-1.5B-hf-mic|VibeVoice-1.5B-hf-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51346",
@@ -12796,7 +12899,8 @@
  "51346#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+   "0bd5258e230e736ddb13c246f70da5eff464e3db",
+   "4cac14c8319ab47bc76d468d8cf5267b52115d55"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'audio_config': 'sdpa', 'text_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'text_config': 'sdpa'}}",
   "failure_kind": "Baseline assertion",
@@ -12804,7 +12908,7 @@
   "first_seen": "2026-12-01",
   "key": "51346#huggingface-mic/gemma-4-12B-it-mic|gemma-4-12B-it-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51346",
@@ -12816,7 +12920,8 @@
  "51346#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|": {
   "case": "huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "commits": [
-   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+   "0bd5258e230e736ddb13c246f70da5eff464e3db",
+   "4cac14c8319ab47bc76d468d8cf5267b52115d55"
   ],
   "failure": "le \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1228, in wrapper\n    output = func(self, *args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/generic.py\", line 1081, in wrapper\n    output = func(self, *arg",
   "failure_kind": "Runtime traceback",
@@ -12824,7 +12929,7 @@
   "first_seen": "2026-12-01",
   "key": "51346#huggingface-mic/granite-vision-4.1-4b-mic|granite-vision-4.1-4b-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51346",
@@ -12836,7 +12941,8 @@
  "51346#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "0bd5258e230e736ddb13c246f70da5eff464e3db"
+   "0bd5258e230e736ddb13c246f70da5eff464e3db",
+   "4cac14c8319ab47bc76d468d8cf5267b52115d55"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_decoder_config': 'sdpa', 'prompt_encoder_config': 'sdpa', 'vision_config': 'sdpa'}} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa', 'attn_implementations': {'mask_de",
   "failure_kind": "Baseline assertion",
@@ -12844,7 +12950,7 @@
   "first_seen": "2026-12-01",
   "key": "51346#huggingface-mic/sam2.1-hiera-tiny-mic|sam2.1-hiera-tiny-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20788,
+  "last_seen": 20790,
   "merged_at": null,
   "outcome": "open",
   "pr": "51346",
@@ -12885,10 +12991,10 @@
   "key": "51358#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20788,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-03T08:37:40Z",
+  "outcome": "merged-watching",
   "pr": "51358",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "Continuous batching: fill the host block table through numpy",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46522033975%3A1&var-pr=51358&var-gh_run_id=46522033975",
   "weights": "random"
@@ -13135,12 +13241,52 @@
   "key": "51609#huggingface-mic/granite-4.0-1b-speech-mic|granite-4.0-1b-speech-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20789,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-02T10:25:23Z",
+  "outcome": "merged-watching",
   "pr": "51609",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "fix scaling once and forever",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46829420576%3A1&var-pr=51609&var-gh_run_id=46829420576",
+  "weights": "random"
+ },
+ "51651#huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "bf5a9594be61788a322afd57306748e417f185f3"
+  ],
+  "failure": "next_token_ids: [93593, 3725] != [14714, 3725]\nnext_token_logits: max delta 0.0746 over tolerance\ntraining.loss: max delta 0.00474 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796245050.757046,
+  "first_seen": "2026-12-03",
+  "key": "51651#huggingface-mic/DeepSeek-V4-Flash-0731-mic|DeepSeek-V4-Flash-0731-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51651",
+  "pr_state": "open",
+  "pr_title": "[`Indexer`] Add cropping (back)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46968370267%3A1&var-pr=51651&var-gh_run_id=46968370267",
+  "weights": "random"
+ },
+ "51651#huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "bf5a9594be61788a322afd57306748e417f185f3"
+  ],
+  "failure": "image_logits: max delta 0.0225 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796245050.757046,
+  "first_seen": "2026-12-03",
+  "key": "51651#huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20790,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51651",
+  "pr_state": "open",
+  "pr_title": "[`Indexer`] Add cropping (back)",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46968370267%3A1&var-pr=51651&var-gh_run_id=46968370267",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

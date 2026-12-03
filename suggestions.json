@@ -816,6 +816,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+   },
+   {
+    "date": "2026-11-06",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
    }
   ],
   "switch_transformers": [
@@ -824,6 +830,20 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+   }
+  ],
+  "t5": [
+   {
+    "date": "2026-12-02",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compilation_all_outputs"
+   },
+   {
+    "date": "2026-12-02",
+    "gpu_only": true,
+    "integration": false,
+    "test": "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compile_model_forward_fullgraph"
    }
   ],
   "unlimited_ocr": [
@@ -846,6 +866,12 @@
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
+   },
+   {
+    "date": "2026-12-02",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
    },
    {
     "date": "2026-11-08",
@@ -1546,6 +1572,21 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "ergo",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_dynamic",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+   ]
+  },
+  {
    "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1649,6 +1690,20 @@
    ]
   },
   {
+   "checkpoint": "Zyphra/Zamba2-1.2B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "zamba2",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_dynamic",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_static"
+   ]
+  },
+  {
    "checkpoint": "facebook/blenderbot-90M",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1742,6 +1797,18 @@
    "shrinkable": false,
    "tests": [
     "tests/models/edgetam/test_modeling_edgetam.py::EdgeTamModelTest::test_openvino_export_dynamic"
+   ]
+  },
+  {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "exporters",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_33_mixtral",
+    "tests/exporters/test_fusions.py::OnnxRuntimeFusionTest::test_generation_fuses_37_qwen3_moe"
    ]
   },
   {
@@ -1972,15 +2039,15 @@
    ]
   },
   {
-   "checkpoint": "Zyphra/Zamba2-1.2B",
+   "checkpoint": "Zyphra/Zamba-7B-v1",
    "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "zamba2",
+   "model": "zamba",
    "other": 1,
    "shrinkable": false,
    "tests": [
-    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
-    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
+    "tests/models/zamba/test_modeling_zamba.py::ZambaModelTest::test_torch_export_generate_dynamic",
+    "tests/models/zamba/test_modeling_zamba.py::ZambaModelTest::test_torch_export_generate_static"
    ]
   }
  ],
