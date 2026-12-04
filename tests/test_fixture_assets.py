@@ -1216,3 +1216,28 @@ def test_a_contract_failure_names_the_contract_line(tmp_path):
     )
     assert build_fixtures.contract_lines(stderr, code, entry) == "contract line 3: probe = model(**inputs).logits\n"
     assert build_fixtures.contract_lines("ValueError: x\n", code, entry) == ""
+
+
+def test_subfolder_processor_assets_are_copied_only_when_named(tmp_path):
+    (tmp_path / "config.json").write_text("{}")
+    (tmp_path / "preprocessor_config.json").write_text("{}")
+    (tmp_path / "tokenizer-compat").mkdir()
+    (tmp_path / "tokenizer-compat" / "tokenizer.json").write_text("{}")
+    (tmp_path / "tokenizer-compat" / "vocab.json").write_text("{}")
+    assert build_fixtures.copied_files(tmp_path) == ["preprocessor_config.json"]
+    recipe = {"copy_assets": ["tokenizer-compat/tokenizer.json"]}
+    assert build_fixtures.copied_files(tmp_path, recipe) == [
+        "preprocessor_config.json",
+        "tokenizer-compat/tokenizer.json",
+    ]
+
+
+@pytest.mark.parametrize(
+    "name", ["../secrets.json", "/etc/passwd", "a//b.json", "./tokenizer.json", "sub/model.safetensors", "config.json"]
+)
+def test_unsafe_asset_names_are_rejected(name):
+    assert not build_fixtures.valid_asset_name(name)
+
+
+def test_nested_asset_name_is_valid():
+    assert build_fixtures.valid_asset_name("tokenizer-compat/tokenizer.json")

@@ -96,7 +96,7 @@
         "type": "array",
         "uniqueItems": true,
         "items": {"type": "string", "minLength": 1},
-        "description": "additional non-weight files to copy unchanged, even when their extension resembles model weights"
+        "description": "additional non-weight files to copy unchanged, even when their extension resembles model weights; a path may name a file in a subfolder"
        },
        "preserve_frozen_prefixes": {
         "type": "array",

@@ -604,7 +604,9 @@ outputs (the sensitivity gate).
    }
    ```
 
-   `copy_assets` names extra files copied byte for byte from the pinned source.
+   `copy_assets` names extra files copied byte for byte from the pinned source,
+   including files in a subfolder (`tokenizer-compat/tokenizer.json`), which are
+   otherwise not copied.
    `preserve_frozen_prefixes` copies matching parameters and persistent buffers
    only when they have `requires_grad=False`; missing names and shape changes
    fail the build. Their source hashes are included in the fixture key and build

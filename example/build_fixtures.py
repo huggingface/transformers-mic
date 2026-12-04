@@ -69,7 +69,7 @@ import shutil
 import subprocess
 import sys
 import time
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from unittest.mock import patch
 
 os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
@@ -214,7 +214,7 @@ def source_snapshot(repo, revision, recipe=None):
         else:
             raise
     for name in (recipe or {}).get("copy_assets", []):
-        if Path(name).name != name or name in {".", "..", *NOT_COPIED} or name.startswith(("model.", "pytorch_model")):
+        if not valid_asset_name(name):
             raise ValueError(f"Invalid processor asset name: {name}")
         if not (source / name).exists():
             from huggingface_hub import hf_hub_download
@@ -225,14 +225,33 @@ def source_snapshot(repo, revision, recipe=None):
     return source
 
 
+def valid_asset_name(name):
+    """A file of the source repository: its root or a subfolder (`tokenizer-compat/tokenizer.json`), never weights."""
+    path = PurePosixPath(name)
+    return (
+        name == path.as_posix()
+        and not path.is_absolute()
+        and all(part not in {"", ".", ".."} for part in path.parts)
+        and name not in NOT_COPIED
+        and not path.name.startswith(("model.", "pytorch_model"))
+    )
+
+
 def copied_files(source, recipe=None):
     assets = set((recipe or {}).get("copy_assets", []))
+    # Root files, Sentence Transformers module folders, and the recipe's assets, which may sit in a subfolder.
+    nested = {source / name for name in assets if "/" in name and valid_asset_name(name)}
     names = sorted(
         f.relative_to(source).as_posix()
-        for f in set(source.iterdir()) | set(run.sentence_transformer_files(source))
+        for f in set(source.iterdir()) | set(run.sentence_transformer_files(source)) | nested
         if f.is_file()
         and f.relative_to(source).as_posix() not in NOT_COPIED
-        and (not f.name.endswith(WEIGHTS) or f.name == "spk_dict.pt" or f.name in assets)
+        and (
+            not f.name.endswith(WEIGHTS)
+            or f.name == "spk_dict.pt"
+            or f.name in assets
+            or f.relative_to(source).as_posix() in assets
+        )
         and not f.name.endswith(".index.json")
     )
     for name in names:
