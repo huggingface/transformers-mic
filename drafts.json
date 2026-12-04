@@ -90,6 +90,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/46847519476"
  },
+ "diffllama": {
+  "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
+  "conclusion": null,
+  "dispatched_at": "2026-12-04T09:07:51Z",
+  "status": "queued"
+ },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
   "conclusion": "success",
@@ -110,9 +116,11 @@
  },
  "falcon_mamba": {
   "checkpoint": "tiiuae/falcon-mamba-7b",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-03T09:08:20Z",
-  "status": "queued"
+  "run_id": 47073055198,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47073055198"
  },
  "flex_olmo": {
   "checkpoint": "shanearora/Flex-reddit-2x7B-1T",
@@ -216,11 +224,19 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41615951103"
  },
+ "mobilevitv2": {
+  "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
+  "conclusion": null,
+  "dispatched_at": "2026-12-04T09:07:51Z",
+  "status": "queued"
+ },
  "moonshine_streaming": {
   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-03T09:08:20Z",
-  "status": "queued"
+  "run_id": 47073059038,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47073059038"
  },
  "moshi": {
   "checkpoint": "kmhf/hf-moshika",

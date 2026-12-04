@@ -5533,6 +5533,23 @@
    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
   ]
  },
+ "50987#liquid_codec": {
+  "bad_commit": "ce585bcca5668ab1f2adfa4ead7de6458e8e6819",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963125023",
+  "mic": "not-covered",
+  "model": "liquid_codec",
+  "pr": "50987",
+  "tests": [
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_cpu_offload",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_bin",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_safetensors",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_kernels_can_run_without_crashing_inference",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_openvino_export_dynamic",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_openvino_export_static"
+  ]
+ },
  "51092#llama4": {
   "bad_commit": "2eefc0e29c31b0357a6657976442bde993406cfe",
   "date": "2026-11-27",
@@ -5653,6 +5670,539 @@
    "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
   ]
  },
+ "51485#bailing_hybrid": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963110106",
+  "mic": "not-covered",
+  "model": "bailing_hybrid",
+  "pr": "51485",
+  "tests": [
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs",
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#bamba": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963109932",
+  "mic": "not-covered",
+  "model": "bamba",
+  "pr": "51485",
+  "tests": [
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compilation_all_outputs",
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#bart": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963112217",
+  "mic": "missed",
+  "model": "bart",
+  "pr": "51485",
+  "tests": [
+   "tests/models/bart/test_modeling_bart.py::BartModelTest::test_generate_compilation_all_outputs",
+   "tests/models/bart/test_modeling_bart.py::BartModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#bigbird_pegasus": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115349",
+  "mic": "missed",
+  "model": "bigbird_pegasus",
+  "pr": "51485",
+  "tests": [
+   "tests/models/bigbird_pegasus/test_modeling_bigbird_pegasus.py::BigBirdPegasusModelTest::test_generate_compilation_all_outputs",
+   "tests/models/bigbird_pegasus/test_modeling_bigbird_pegasus.py::BigBirdPegasusModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#blenderbot": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115402",
+  "mic": "missed",
+  "model": "blenderbot",
+  "pr": "51485",
+  "tests": [
+   "tests/models/blenderbot/test_modeling_blenderbot.py::BlenderbotModelTest::test_generate_compilation_all_outputs",
+   "tests/models/blenderbot/test_modeling_blenderbot.py::BlenderbotModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#blenderbot_small": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963116461",
+  "mic": "not-covered",
+  "model": "blenderbot_small",
+  "pr": "51485",
+  "tests": [
+   "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compilation_all_outputs",
+   "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#blip_2": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963116402",
+  "mic": "missed",
+  "model": "blip_2",
+  "pr": "51485",
+  "tests": [
+   "tests/models/blip_2/test_modeling_blip_2.py::Blip2ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/blip_2/test_modeling_blip_2.py::Blip2ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#canary": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963118465",
+  "mic": "missed",
+  "model": "canary",
+  "pr": "51485",
+  "tests": [
+   "tests/models/canary/test_modeling_canary.py::CanaryModelTest::test_generate_compilation_all_outputs",
+   "tests/models/canary/test_modeling_canary.py::CanaryModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#cohere_asr": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963123476",
+  "mic": "missed",
+  "model": "cohere_asr",
+  "pr": "51485",
+  "tests": [
+   "tests/models/cohere_asr/test_modeling_cohere_asr.py::CohereAsrModelTest::test_generate_compilation_all_outputs",
+   "tests/models/cohere_asr/test_modeling_cohere_asr.py::CohereAsrModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#dia": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963133239",
+  "mic": "not-covered",
+  "model": "dia",
+  "pr": "51485",
+  "tests": [
+   "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compilation_all_outputs",
+   "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#florence2": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963145319",
+  "mic": "missed",
+  "model": "florence2",
+  "pr": "51485",
+  "tests": [
+   "tests/models/florence2/test_modeling_florence2.py::Florence2ForConditionalGenerationModelTest::test_generate_compilation_all_outputs",
+   "tests/models/florence2/test_modeling_florence2.py::Florence2ForConditionalGenerationModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#glm5_next": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963151978",
+  "mic": "missed",
+  "model": "glm5_next",
+  "pr": "51485",
+  "tests": [
+   "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_generate_compilation_all_outputs",
+   "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#granitemoehybrid": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963110127",
+  "mic": "missed",
+  "model": "granitemoehybrid",
+  "pr": "51485",
+  "tests": [
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_generate_compilation_all_outputs",
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#jamba": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963117423",
+  "mic": "missed",
+  "model": "jamba",
+  "pr": "51485",
+  "tests": [
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_generate_compilation_all_outputs",
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#kimi_linear": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963118587",
+  "mic": "not-covered",
+  "model": "kimi_linear",
+  "pr": "51485",
+  "tests": [
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs",
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#lara_mini": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963121769",
+  "mic": "not-covered",
+  "model": "lara_mini",
+  "pr": "51485",
+  "tests": [
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compilation_all_outputs",
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#lfm2": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124055",
+  "mic": "missed",
+  "model": "lfm2",
+  "pr": "51485",
+  "tests": [
+   "tests/models/lfm2/test_modeling_lfm2.py::Lfm2ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/lfm2/test_modeling_lfm2.py::Lfm2ModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/lfm2/test_modeling_lfm2.py::Lfm2ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/lfm2/test_modeling_lfm2.py::Lfm2ModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#lfm2_moe": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124132",
+  "mic": "missed",
+  "model": "lfm2_moe",
+  "pr": "51485",
+  "tests": [
+   "tests/models/lfm2_moe/test_modeling_lfm2_moe.py::Lfm2MoeModelTest::test_generate_compilation_all_outputs",
+   "tests/models/lfm2_moe/test_modeling_lfm2_moe.py::Lfm2MoeModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/lfm2_moe/test_modeling_lfm2_moe.py::Lfm2MoeModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/lfm2_moe/test_modeling_lfm2_moe.py::Lfm2MoeModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#lfm3": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124357",
+  "mic": "not-covered",
+  "model": "lfm3",
+  "pr": "51485",
+  "tests": [
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#lfm3_vl": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124361",
+  "mic": "not-covered",
+  "model": "lfm3_vl",
+  "pr": "51485",
+  "tests": [
+   "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_compilation_all_outputs",
+   "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#m2m_100": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963129666",
+  "mic": "missed",
+  "model": "m2m_100",
+  "pr": "51485",
+  "tests": [
+   "tests/models/m2m_100/test_modeling_m2m_100.py::M2M100ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/m2m_100/test_modeling_m2m_100.py::M2M100ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#mamba2": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963129498",
+  "mic": "not-covered",
+  "model": "mamba2",
+  "pr": "51485",
+  "tests": [
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#marian": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963129709",
+  "mic": "missed",
+  "model": "marian",
+  "pr": "51485",
+  "tests": [
+   "tests/models/marian/test_modeling_marian.py::MarianModelTest::test_generate_compilation_all_outputs",
+   "tests/models/marian/test_modeling_marian.py::MarianModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#mbart": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963130978",
+  "mic": "missed",
+  "model": "mbart",
+  "pr": "51485",
+  "tests": [
+   "tests/models/mbart/test_modeling_mbart.py::MBartModelTest::test_generate_compilation_all_outputs",
+   "tests/models/mbart/test_modeling_mbart.py::MBartModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#mt5": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963141930",
+  "mic": "missed",
+  "model": "mt5",
+  "pr": "51485",
+  "tests": [
+   "tests/models/mt5/test_modeling_mt5.py::MT5ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/mt5/test_modeling_mt5.py::MT5ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#nemotron_h": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963146571",
+  "mic": "missed",
+  "model": "nemotron_h",
+  "pr": "51485",
+  "tests": [
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_generate_compilation_all_outputs",
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#olmo_hybrid": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963149496",
+  "mic": "not-covered",
+  "model": "olmo_hybrid",
+  "pr": "51485",
+  "tests": [
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compilation_all_outputs",
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#pegasus": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963154560",
+  "mic": "missed",
+  "model": "pegasus",
+  "pr": "51485",
+  "tests": [
+   "tests/models/pegasus/test_modeling_pegasus.py::PegasusModelTest::test_generate_compilation_all_outputs",
+   "tests/models/pegasus/test_modeling_pegasus.py::PegasusModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#pegasus_x": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963154705",
+  "mic": "missed",
+  "model": "pegasus_x",
+  "pr": "51485",
+  "tests": [
+   "tests/models/pegasus_x/test_modeling_pegasus_x.py::PegasusXModelTest::test_generate_compilation_all_outputs",
+   "tests/models/pegasus_x/test_modeling_pegasus_x.py::PegasusXModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#qwen3_5": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115694",
+  "mic": "missed",
+  "model": "qwen3_5",
+  "pr": "51485",
+  "tests": [
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_generate_compilation_all_outputs",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_generate_with_static_cache",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#qwen3_5_moe": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963116911",
+  "mic": "missed",
+  "model": "qwen3_5_moe",
+  "pr": "51485",
+  "tests": [
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_generate_compilation_all_outputs",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_generate_with_static_cache",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_generate_compilation_all_outputs",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#qwen3_next": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963117845",
+  "mic": "missed",
+  "model": "qwen3_next",
+  "pr": "51485",
+  "tests": [
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_generate_compilation_all_outputs",
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#qwen4_exp": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963118739",
+  "mic": "missed",
+  "model": "qwen4_exp",
+  "pr": "51485",
+  "tests": [
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "51485#t5": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963134217",
+  "mic": "missed",
+  "model": "t5",
+  "pr": "51485",
+  "tests": [
+   "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#t5gemma": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963134190",
+  "mic": "not-covered",
+  "model": "t5gemma",
+  "pr": "51485",
+  "tests": [
+   "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compilation_all_outputs",
+   "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#t5gemma2": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963134300",
+  "mic": "not-covered",
+  "model": "t5gemma2",
+  "pr": "51485",
+  "tests": [
+   "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#umt5": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963138590",
+  "mic": "missed",
+  "model": "umt5",
+  "pr": "51485",
+  "tests": [
+   "tests/models/umt5/test_modeling_umt5.py::UMT5ModelTest::test_generate_compilation_all_outputs",
+   "tests/models/umt5/test_modeling_umt5.py::UMT5ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "51485#whisper": {
+  "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
+  "date": "2026-12-03",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963149115",
+  "mic": "missed",
+  "model": "whisper",
+  "pr": "51485",
+  "tests": [
+   "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
+  ]
+ },
  "51491#shared": {
   "bad_commit": "626e62ef889c9b77c4d1425e076b17ee098ae925",
   "date": "2026-12-02",
@@ -5706,6 +6256,64 @@
    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+  ]
+ },
+ "51584#diffllama": {
+  "bad_commit": "f224d8923c30ff13d87da80c0b74c8f5d75a722f",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963133994",
+  "mic": "not-covered",
+  "model": "diffllama",
+  "pr": "51584",
+  "tests": [
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_dynamic",
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static",
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_static"
+  ]
+ },
+ "51584#ergo": {
+  "bad_commit": "f224d8923c30ff13d87da80c0b74c8f5d75a722f",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963139228",
+  "mic": "not-covered",
+  "model": "ergo",
+  "pr": "51584",
+  "tests": [
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_openvino_export_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_openvino_export_generate_static",
+   "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_openvino_export_static"
+  ]
+ },
+ "51584#inkling2": {
+  "bad_commit": "f224d8923c30ff13d87da80c0b74c8f5d75a722f",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115652",
+  "mic": "not-covered",
+  "model": "inkling2",
+  "pr": "51584",
+  "tests": [
+   "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_dynamic",
+   "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_static"
+  ]
+ },
+ "51584#mobilevitv2": {
+  "bad_commit": "f224d8923c30ff13d87da80c0b74c8f5d75a722f",
+  "date": "2026-12-03",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963138924",
+  "mic": "not-covered",
+  "model": "mobilevitv2",
+  "pr": "51584",
+  "tests": [
+   "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_dynamic",
+   "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_static"
   ]
  },
  "sticky#albert#2026-10-06": {
@@ -6974,6 +7582,18 @@
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nIntegrationTest::test_model_4b_multiimage"
   ]
  },
+ "sticky#gemma3n#2026-11-06": {
+  "date": "2026-11-06",
+  "day": 20763,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma3n",
+  "run_id": "47145750038",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
+  ]
+ },
  "sticky#gemma3n#2026-11-13": {
   "date": "2026-11-13",
   "day": 20770,
@@ -7329,6 +7949,19 @@
    "tests/models/gpt2/test_modeling_gpt2.py::GPT2ModelTest::test_bc_cache_name_generate"
   ]
  },
+ "sticky#gpt_bigcode#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gpt_bigcode",
+  "run_id": "47020935009",
+  "signal": "AttributeError",
+  "tests": [
+   "tests/models/gpt_bigcode/test_modeling_gpt_bigcode.py::GPTBigCodeMHAModelTest::test_model_parallelism",
+   "tests/models/gpt_bigcode/test_modeling_gpt_bigcode.py::GPTBigCodeModelTest::test_model_parallelism"
+  ]
+ },
  "sticky#gpt_oss#2026-11-13": {
   "date": "2026-11-13",
   "day": 20770,
@@ -7512,6 +8145,18 @@
   "signal": "torch.AcceleratorError",
   "tests": [
    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length"
+  ]
+ },
+ "sticky#hubert#2026-11-24": {
+  "date": "2026-11-24",
+  "day": 20781,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "hubert",
+  "run_id": "47251743682",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/hubert/test_modeling_hubert.py::HubertRobustModelTest::test_openvino_export_dynamic"
   ]
  },
  "sticky#hunyuan_v1_moe#2026-10-10": {
@@ -8084,6 +8729,22 @@
    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#liquid_codec#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "liquid_codec",
+  "run_id": "47251743682",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_cpu_offload",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_bin",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_safetensors",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_kernels_can_run_without_crashing_inference",
+   "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_model_parallelism"
   ]
  },
  "sticky#llama#2026-11-01": {

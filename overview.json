@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 342,
+ "awaiting_verdict": 345,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -10,26 +10,40 @@
  "caught": {
   "fixed_by_push": 29,
   "labelled_real_bug": 0,
-  "merged_then_main_failed": 7,
+  "merged_then_main_failed": 9,
   "real_checkpoint": 4
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 296,
-  "false_positive_prs": 14,
-  "prs_not_their_fault": 253,
-  "prs_with_failure": 321
+  "false_positive_cases": 297,
+  "false_positive_prs": 15,
+  "prs_not_their_fault": 260,
+  "prs_with_failure": 328
  },
  "merged_gate": {
-  "blocked": 9,
+  "blocked": 10,
   "flags": {
    "false-positive": 0,
-   "real": 9,
+   "real": 10,
    "to-review": 0
   },
-  "merged": 584,
+  "merged": 583,
   "pending": 0,
   "rows": [
+   {
+    "cases": [
+     "DeepSeek-V4-Flash/DeepSeek-V4-Flash-0731-mic [bfloat16]"
+    ],
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "flag": "real",
+    "merged": "2026-12-03",
+    "pr": "51202",
+    "run": "https://github.com/huggingface/transformers/actions/runs/47153838354",
+    "source": "gate",
+    "still_broken": "yes",
+    "title": ":rotating_light: [`Indexer`] Refactor Indexers",
+    "why": "red on main after the merge"
+   },
    {
     "cases": [
      "Mistral3/Ministral-3-3B-Instruct-2512-mic [bfloat16]",
@@ -173,15 +187,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-03",
-   "2026-12-03"
+   "2026-11-04",
+   "2026-12-04"
   ],
-  "with_red": 130
+  "with_red": 132
  },
  "missed": {
-  "awaiting_verdict": 49,
+  "awaiting_verdict": 50,
   "not_covered": 41,
-  "real_checkpoint": 51
+  "real_checkpoint": 52
  },
  "next": [
   {
@@ -257,6 +271,18 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "allenai/Olmo-Hybrid-7B",
+   "draft": "failure",
+   "model": "olmo_hybrid",
+   "next_batch": false,
+   "other": 3,
+   "real_checkpoint": 0,
+   "regressions": 3,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613170489",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "facebook/hf-seamless-m4t-medium",
    "draft": "failure",
    "model": "seamless_m4t",
@@ -269,25 +295,13 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "allenai/Olmo-Hybrid-7B",
-   "draft": "failure",
-   "model": "olmo_hybrid",
-   "next_batch": false,
-   "other": 2,
-   "real_checkpoint": 0,
-   "regressions": 2,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613170489",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
    "checkpoint": "google/t5gemma-2-270m-270m",
    "draft": "failure",
    "model": "t5gemma2",
    "next_batch": false,
-   "other": 2,
+   "other": 3,
    "real_checkpoint": 0,
-   "regressions": 2,
+   "regressions": 3,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/43697338172",
    "shrink": "",
    "shrinkable": true
@@ -297,9 +311,9 @@
    "draft": "failure",
    "model": "bamba",
    "next_batch": false,
-   "other": 1,
+   "other": 2,
    "real_checkpoint": 0,
-   "regressions": 1,
+   "regressions": 2,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/46847515376",
    "shrink": "",
    "shrinkable": true
@@ -365,14 +379,26 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "tiiuae/falcon-mamba-7b",
+   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
    "draft": "queued",
-   "model": "falcon_mamba",
+   "model": "diffllama",
    "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
    "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "tiiuae/falcon-mamba-7b",
+   "draft": "failure",
+   "model": "falcon_mamba",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47073055198",
    "shrink": "",
    "shrinkable": true
   },
@@ -401,14 +427,26 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
    "draft": "queued",
-   "model": "moonshine_streaming",
+   "model": "mobilevitv2",
    "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
    "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+   "draft": "failure",
+   "model": "moonshine_streaming",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47073059038",
    "shrink": "",
    "shrinkable": true
   },
@@ -459,33 +497,306 @@
    "run": "",
    "shrink": "",
    "shrinkable": true
-  },
-  {
-   "checkpoint": "facebook/sapiens2-pretrain-0.4b",
-   "draft": "failure",
-   "model": "sapiens2",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613174042",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "google/shieldgemma-2-4b-it",
-   "draft": "failure",
-   "model": "shieldgemma2",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/43578716605",
-   "shrink": "",
-   "shrinkable": true
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gpt_bigcode",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963149115",
+   "model": "whisper",
+   "pr": "51485",
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963138590",
+   "model": "umt5",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963134217",
+   "model": "t5",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963118739",
+   "model": "qwen4_exp",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963117845",
+   "model": "qwen3_next",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963116911",
+   "model": "qwen3_5_moe",
+   "pr": "51485",
+   "run": "",
+   "tests": 8,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115694",
+   "model": "qwen3_5",
+   "pr": "51485",
+   "run": "",
+   "tests": 8,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963154705",
+   "model": "pegasus_x",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963154560",
+   "model": "pegasus",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963146571",
+   "model": "nemotron_h",
+   "pr": "51485",
+   "run": "",
+   "tests": 3,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963141930",
+   "model": "mt5",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963130978",
+   "model": "mbart",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963129709",
+   "model": "marian",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963129666",
+   "model": "m2m_100",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124132",
+   "model": "lfm2_moe",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963124055",
+   "model": "lfm2",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963117423",
+   "model": "jamba",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963110127",
+   "model": "granitemoehybrid",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963151978",
+   "model": "glm5_next",
+   "pr": "51485",
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963145319",
+   "model": "florence2",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963123476",
+   "model": "cohere_asr",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963118465",
+   "model": "canary",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963116402",
+   "model": "blip_2",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115402",
+   "model": "blenderbot",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963115349",
+   "model": "bigbird_pegasus",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47020935009/job/143963112217",
+   "model": "bart",
+   "pr": "51485",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-02",
    "detail": "",
@@ -980,6 +1291,17 @@
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/45581630080",
    "tests": 1,
    "verdict": "not-a-regression"
+  },
+  {
+   "date": "2026-11-24",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "hubert",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
   },
   {
    "date": "2026-11-21",
@@ -1625,6 +1947,17 @@
    "integration": false,
    "job": "",
    "model": "hy_v3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-06",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gemma3n",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -4216,14 +4549,14 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 329,
+  "not-covered": 347,
   "not-reproduced": 11,
-  "out-of-scope": 258,
+  "out-of-scope": 287,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-03"
+  "2026-12-04"
  ]
 }

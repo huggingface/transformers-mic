@@ -1386,6 +1386,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "50987#liquid_codec": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "51092#llama4": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1422,6 +1426,158 @@
   "verdict": "caught",
   "version": 9
  },
+ "51485#bailing_hybrid": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#bamba": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#bart": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#bigbird_pegasus": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#blenderbot": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#blenderbot_small": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#blip_2": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#canary": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#cohere_asr": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#dia": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#florence2": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#glm5_next": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#granitemoehybrid": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#jamba": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#kimi_linear": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#lara_mini": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#lfm2": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#lfm2_moe": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#lfm3": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#lfm3_vl": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#m2m_100": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#mamba2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#marian": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#mbart": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#mt5": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#nemotron_h": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#olmo_hybrid": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#pegasus": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#pegasus_x": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#qwen3_5": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#qwen3_5_moe": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#qwen3_next": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#qwen4_exp": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#t5": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#t5gemma": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#t5gemma2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51485#umt5": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51485#whisper": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "51491#shared": {
   "verdict": "not-covered",
   "version": 9
@@ -1435,6 +1591,22 @@
   "version": 9
  },
  "51575#ergo": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51584#diffllama": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51584#ergo": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51584#inkling2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51584#mobilevitv2": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1854,6 +2026,10 @@
   "verdict": "not-reproduced",
   "version": 9
  },
+ "sticky#gemma3n#2026-11-06": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#gemma3n#2026-11-13": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1970,6 +2146,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#gpt_bigcode#2026-12-03": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#gpt_oss#2026-11-13": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2026,6 +2206,10 @@
  },
  "sticky#higgs_audio_v2#2026-11-11": {
   "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#hubert#2026-11-24": {
+  "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#hunyuan_v1_moe#2026-10-10": {
@@ -2213,6 +2397,10 @@
   "version": 9
  },
  "sticky#lfm3#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#liquid_codec#2026-12-03": {
   "verdict": "not-covered",
   "version": 9
  },

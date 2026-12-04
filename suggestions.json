@@ -162,18 +162,6 @@
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nIntegrationTest::test_model_4b_multiimage"
-   },
-   {
-    "date": "2026-10-09",
-    "gpu_only": false,
-    "integration": false,
-    "test": "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
-   },
-   {
-    "date": "2026-10-13",
-    "gpu_only": false,
-    "integration": false,
-    "test": "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
    }
   ],
   "gemma4": [
@@ -832,20 +820,6 @@
     "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
    }
   ],
-  "t5": [
-   {
-    "date": "2026-12-02",
-    "gpu_only": false,
-    "integration": false,
-    "test": "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compilation_all_outputs"
-   },
-   {
-    "date": "2026-12-02",
-    "gpu_only": true,
-    "integration": false,
-    "test": "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compile_model_forward_fullgraph"
-   }
-  ],
   "unlimited_ocr": [
    {
     "date": "2026-11-08",
@@ -869,6 +843,12 @@
    },
    {
     "date": "2026-12-02",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
+   },
+   {
+    "date": "2026-12-03",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
@@ -963,6 +943,21 @@
    ]
   },
   {
+   "checkpoint": "allenai/Olmo-Hybrid-7B",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "olmo_hybrid",
+   "other": 3,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compilation_all_outputs"
+   ]
+  },
+  {
    "checkpoint": "facebook/hf-seamless-m4t-medium",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -974,25 +969,11 @@
    ]
   },
   {
-   "checkpoint": "allenai/Olmo-Hybrid-7B",
-   "checkpoint_source": "shrink sweep",
-   "integration": 0,
-   "model": "olmo_hybrid",
-   "other": 2,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
-   ]
-  },
-  {
    "checkpoint": "google/t5gemma-2-270m-270m",
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "t5gemma2",
-   "other": 2,
+   "other": 3,
    "shrinkable": true,
    "tests": [
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic",
@@ -1007,12 +988,14 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "bamba",
-   "other": 1,
+   "other": 2,
    "shrinkable": true,
    "tests": [
     "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
     "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache"
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compilation_all_outputs",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph"
    ]
   },
   {
@@ -1072,6 +1055,21 @@
    ]
   },
   {
+   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "diffllama",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_dynamic",
+    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static",
+    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static_static_cache"
+   ]
+  },
+  {
    "checkpoint": "tiiuae/falcon-mamba-7b",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1104,6 +1102,18 @@
    "shrinkable": true,
    "tests": [
     "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length"
+   ]
+  },
+  {
+   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "mobilevitv2",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_dynamic",
+    "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1230,7 +1240,7 @@
    "checkpoint_source": "failing test",
    "integration": 3,
    "model": "mamba2",
-   "other": 2,
+   "other": 3,
    "shrinkable": false,
    "tests": [
     "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence",
@@ -1251,6 +1261,20 @@
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_generation_20_tokens",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_sliding_window_long_sequence",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_integration"
+   ]
+  },
+  {
+   "checkpoint": "thinkingmachines/Inkling-2-Small-MXFP8",
+   "checkpoint_source": "failing test",
+   "integration": 2,
+   "model": "inkling2",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_image",
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_text",
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_dynamic",
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -1277,18 +1301,6 @@
    "tests": [
     "tests/models/eomt_dinov3/test_modeling_eomt_dinov3.py::EomtDinov3ForUniversalSegmentationIntegrationTest::test_segmentation_pipeline",
     "tests/models/eomt_dinov3/test_modeling_eomt_dinov3.py::EomtDinov3ForUniversalSegmentationIntegrationTest::test_inference_bf16"
-   ]
-  },
-  {
-   "checkpoint": "thinkingmachines/Inkling-2-Small-MXFP8",
-   "checkpoint_source": "failing test",
-   "integration": 2,
-   "model": "inkling2",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_image",
-    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_text"
    ]
   },
   {
@@ -1506,6 +1518,36 @@
    ]
   },
   {
+   "checkpoint": "inclusionAI/Ling-3.1-flash",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bailing_hybrid",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_dynamic",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs"
+   ]
+  },
+  {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "ergo",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_dynamic",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
+    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+   ]
+  },
+  {
    "checkpoint": "ibm/PowerMoE-3b",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1514,6 +1556,51 @@
    "shrinkable": false,
    "tests": [
     "tests/models/granitemoeshared/test_modeling_granitemoeshared.py::GraniteMoeSharedModelTest::test_flash_attn_2_equivalence"
+   ]
+  },
+  {
+   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "kimi_linear",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs"
+   ]
+  },
+  {
+   "checkpoint": "translated/Lara-4-Mini-Base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lara_mini",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_dynamic",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic_static_cache",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compilation_all_outputs"
+   ]
+  },
+  {
+   "checkpoint": "LiquidAI/LFM3-1.7B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lfm3",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph"
    ]
   },
   {
@@ -1545,17 +1632,18 @@
    ]
   },
   {
-   "checkpoint": "inclusionAI/Ling-3.1-flash",
+   "checkpoint": "facebook/blenderbot-90M",
    "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "bailing_hybrid",
+   "model": "blenderbot_small",
    "other": 2,
    "shrinkable": false,
    "tests": [
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_dynamic",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic",
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic_static_cache",
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static",
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static_static_cache",
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compilation_all_outputs"
    ]
   },
   {
@@ -1572,59 +1660,33 @@
    ]
   },
   {
-   "checkpoint": null,
-   "checkpoint_source": null,
+   "checkpoint": "AntonV/Dia-1.6B",
+   "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "ergo",
+   "model": "dia",
    "other": 2,
    "shrinkable": false,
    "tests": [
-    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_flash_attn_2_fp32_ln",
-    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_dynamic",
-    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_dynamic",
-    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_generate_static",
-    "tests/models/ergo/test_modeling_ergo.py::ErgoModelTest::test_onnx_export_static"
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic",
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic_static_cache",
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static",
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static_static_cache",
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compilation_all_outputs"
    ]
   },
   {
-   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "checkpoint": "LiquidAI/Liquid-Codec",
    "checkpoint_source": "failing test",
    "integration": 0,
-   "model": "kimi_linear",
+   "model": "liquid_codec",
    "other": 2,
    "shrinkable": false,
    "tests": [
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache"
-   ]
-  },
-  {
-   "checkpoint": "translated/Lara-4-Mini-Base",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "lara_mini",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_dynamic",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic_static_cache"
-   ]
-  },
-  {
-   "checkpoint": "LiquidAI/LFM3-1.7B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "lfm3",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism"
+    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_cpu_offload",
+    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_bin",
+    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_disk_offload_safetensors",
+    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_kernels_can_run_without_crashing_inference",
+    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_openvino_export_dynamic"
    ]
   },
   {
@@ -1665,6 +1727,21 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "t5gemma",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic",
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic_static_cache",
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static",
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static_static_cache",
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compilation_all_outputs"
+   ]
+  },
+  {
    "checkpoint": "trl-internal-testing/tiny-Qwen3ForCausalLM",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1697,24 +1774,10 @@
    "other": 2,
    "shrinkable": false,
    "tests": [
-    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
-    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic",
     "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_dynamic",
-    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_static"
-   ]
-  },
-  {
-   "checkpoint": "facebook/blenderbot-90M",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "blenderbot_small",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static_static_cache"
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_static",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
+    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -1761,20 +1824,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/deepseek_ocr2/test_image_processing_deepseek_ocr2.py::DeepseekOcr2ImageProcessingTest::test_backends_equivalence_batched"
-   ]
-  },
-  {
-   "checkpoint": "AntonV/Dia-1.6B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "dia",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static_static_cache"
    ]
   },
   {
@@ -1834,6 +1883,20 @@
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_from_config",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence",
     "tests/models/kyutai_speech_to_text/test_modeling_kyutai_speech_to_text.py::KyutaiSpeechToTextModelTest::test_flash_attn_2_inference_equivalence_right_padding"
+   ]
+  },
+  {
+   "checkpoint": "LiquidAI/LFM3-VL-2B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lfm3_vl",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_compilation_all_outputs",
+    "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_with_static_cache"
    ]
   },
   {
@@ -2002,20 +2065,6 @@
    ]
   },
   {
-   "checkpoint": null,
-   "checkpoint_source": null,
-   "integration": 0,
-   "model": "t5gemma",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static_static_cache"
-   ]
-  },
-  {
    "checkpoint": "microsoft/xclip-base-patch32",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2143,8 +2192,85 @@
    "mixtral",
    "qwen3_moe"
   ],
+  "test_generate_compilation_all_outputs": [
+   "bart",
+   "bigbird_pegasus",
+   "blenderbot",
+   "blip_2",
+   "canary",
+   "cohere_asr",
+   "florence2",
+   "glm5_next",
+   "granitemoehybrid",
+   "jamba",
+   "lfm2",
+   "lfm2_moe",
+   "m2m_100",
+   "marian",
+   "mbart",
+   "mt5",
+   "nemotron_h",
+   "pegasus",
+   "pegasus_x",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "t5",
+   "umt5"
+  ],
+  "test_generate_compile_model_forward_fullgraph": [
+   "bart",
+   "bigbird_pegasus",
+   "blenderbot",
+   "blip_2",
+   "canary",
+   "cohere_asr",
+   "florence2",
+   "glm5_next",
+   "granitemoehybrid",
+   "jamba",
+   "lfm2",
+   "lfm2_moe",
+   "m2m_100",
+   "marian",
+   "mbart",
+   "mt5",
+   "nemotron_h",
+   "pegasus",
+   "pegasus_x",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "t5",
+   "umt5"
+  ],
+  "test_generate_from_inputs_embeds_with_static_cache": [
+   "glm5_next",
+   "granitemoehybrid",
+   "jamba",
+   "lfm2",
+   "lfm2_moe",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "qwen4_exp"
+  ],
+  "test_generate_with_static_cache": [
+   "gemma3n",
+   "glm5_next",
+   "granitemoehybrid",
+   "jamba",
+   "lfm2",
+   "lfm2_moe",
+   "nemotron_h",
+   "qwen3_5",
+   "qwen3_5_moe",
+   "qwen3_next",
+   "qwen4_exp"
+  ],
   "test_model_parallelism": [
    "glm5_next",
+   "gpt_bigcode",
    "hunyuan_vl",
    "minicpm_ocr",
    "minicpmv4_6",
@@ -2158,6 +2284,7 @@
    "falcon_h1",
    "gemma4",
    "granitemoehybrid",
+   "hubert",
    "jamba",
    "mamba",
    "minicpm_ocr",

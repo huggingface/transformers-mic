@@ -69,6 +69,7 @@
  "huggingface-mic/Qwen3.5-35B-A3B-mic": "qwen3_5_moe",
  "huggingface-mic/Qwen3.8-1.0B-A0.6B-mic": "qwen3_5_moe_text",
  "huggingface-mic/Qwen3.8-Flash-Next-mic": "qwen4_exp",
+ "huggingface-mic/Qwen4-35B-A3B-mic": "qwen4_moe",
  "huggingface-mic/Seed-OSS-36B-Instruct-mic": "seed_oss",
  "huggingface-mic/SmolLM3-3B-mic": "smollm3",
  "huggingface-mic/Unlimited-OCR-mic": "unlimited_ocr",
