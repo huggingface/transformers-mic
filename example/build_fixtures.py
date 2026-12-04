@@ -1383,7 +1383,7 @@ def _build_fixture(
         "numeric_health": health,
         "copied_unchanged": copied,
         "environment": environment(),
-        "sha256": run.file_hashes(out),
+        "sha256": run.file_hashes(out, recipe.get("copy_assets", [])),
     }
     run.validate(build, "fixture-build", f"{name} build.json")
     (out / "build.json").write_text(json.dumps(build, indent=1, default=str) + "\n")

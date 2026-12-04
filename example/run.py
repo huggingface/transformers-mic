@@ -194,14 +194,21 @@ def sentence_transformer_files(folder):
     return files
 
 
-def file_hashes(folder):
+def file_hashes(folder, assets=()):
+    """{relative path: sha256} of a fixture's files: root files, Sentence Transformers module folders, and the
+    recipe's `copy_assets` that sit in a subfolder (`tokenizer-compat/tokenizer.json`)."""
     skip = {"README.md", "build.json", ".gitattributes", ".mic-repo.json"}
     layout = folder / ".mic-repo.json"
     if layout.exists():
         skip.update(json.loads(layout.read_text())["contract_files"])
+    nested = set()
+    for name in assets:
+        path = Path(name)
+        if "/" in name and not path.is_absolute() and ".." not in path.parts:
+            nested.add(folder / path)
     return {
         f.relative_to(folder).as_posix(): hashlib.sha256(f.read_bytes()).hexdigest()
-        for f in sorted(set(folder.iterdir()) | set(sentence_transformer_files(folder)))
+        for f in sorted(set(folder.iterdir()) | set(sentence_transformer_files(folder)) | nested)
         if f.is_file() and f.relative_to(folder).as_posix() not in skip
     }
 
@@ -215,7 +222,7 @@ def fixture_problem(folder, pin):
     build = load(build_file, "fixture-build")
     if pin.get("files_sha256") and digest(build["sha256"]) != pin["files_sha256"]:
         return f"build.json does not match the fleet lock pin ({hint})"
-    actual = file_hashes(folder)
+    actual = file_hashes(folder, build.get("recipe", {}).get("copy_assets", []))
     if actual != build["sha256"]:
         changed = sorted(
             set(actual) ^ set(build["sha256"]) | {k for k in actual if actual[k] != build["sha256"].get(k)}

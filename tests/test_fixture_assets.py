@@ -1241,3 +1241,31 @@ def test_unsafe_asset_names_are_rejected(name):
 
 def test_nested_asset_name_is_valid():
     assert build_fixtures.valid_asset_name("tokenizer-compat/tokenizer.json")
+
+
+def test_file_hashes_include_named_subfolder_assets_only(tmp_path):
+    (tmp_path / "config.json").write_text("{}")
+    (tmp_path / "tokenizer-compat").mkdir()
+    (tmp_path / "tokenizer-compat" / "tokenizer.json").write_text("{}")
+    (tmp_path / "tokenizer-compat" / "vocab.json").write_text("{}")
+    assert list(build_fixtures.run.file_hashes(tmp_path)) == ["config.json"]
+    hashes = build_fixtures.run.file_hashes(tmp_path, ["tokenizer-compat/tokenizer.json"])
+    assert sorted(hashes) == ["config.json", "tokenizer-compat/tokenizer.json"]
+    assert sorted(build_fixtures.run.file_hashes(tmp_path, ["../x.json", "/etc/passwd"])) == ["config.json"]
+
+
+def test_fixture_problem_verifies_subfolder_assets(tmp_path):
+    (tmp_path / "config.json").write_text("{}")
+    (tmp_path / "tokenizer-compat").mkdir()
+    (tmp_path / "tokenizer-compat" / "tokenizer.json").write_text("{}")
+    assets = ["tokenizer-compat/tokenizer.json"]
+    build = {"recipe": {"copy_assets": assets}, "sha256": build_fixtures.run.file_hashes(tmp_path, assets)}
+    (tmp_path / "build.json").write_text(json.dumps(build))
+    load = build_fixtures.run.load
+    build_fixtures.run.load = lambda path, kind: json.loads(Path(path).read_text())
+    try:
+        assert build_fixtures.run.fixture_problem(tmp_path, {}) is None
+        (tmp_path / "tokenizer-compat" / "tokenizer.json").write_text('{"changed": true}')
+        assert "tokenizer-compat/tokenizer.json" in build_fixtures.run.fixture_problem(tmp_path, {})
+    finally:
+        build_fixtures.run.load = load
