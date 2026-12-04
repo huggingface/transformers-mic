@@ -5,14 +5,27 @@ All notable changes to `transformers-mic` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.5] - 2026-12-04
 
 ### Added
 
+- Input cases: an integration may declare input cases (e.g. `text`, `image`, `text_image`) next to its
+  variants; every case runs for every target and variant, with `MIC_CASE` set, and has its own baseline (#277).
+- `copy_assets` can name files in a subfolder (e.g. `tokenizer-compat/tokenizer.json`), and those files are
+  hashed in `build.json` and verified like top-level ones, so they reach cloud baselines and fleet runs
+  (#288, #289). The Qwen4 MIC (`huggingface-mic/Qwen4-35B-A3B-mic`) needs this release.
+- Whisper contract: sampled assisted generation through cache rollbacks (#283).
+- MIC impact: merged PRs through the contracts gate, flagged real or false positive, with a Still broken
+  column (#276, #280, #281); a sticky onset upstream's bisect called flaky is not replayed (#284).
 - Nested integrations: `integrations/vllm/transformers/` (vLLM's Transformers backend) and
   `integrations/vllm/vllm/` (vLLM's own model code) are two integrations of one framework, each with its own
   usage and expectations (`--integration vllm/transformers`). A contract with only these is built and
-  published with the first declared one as the primary.
+  published with the first declared one as the primary (#282).
+
+### Changed
+
+- The usage planner calls the Inference Providers router's `/v1` endpoint and no longer asks for
+  `json_object` mode, which stripped code blocks from `usage.md` drafts (#287).
 
 ## [0.1.4] - 2026-11-25
 
