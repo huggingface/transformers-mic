@@ -95,6 +95,7 @@
   "conclusion": "success",
   "dispatched_at": "2026-12-04T09:07:51Z",
   "run_id": 47303639353,
+  "shrink": "shrink/47303639353/shrink-DiffLlama-0.3B-handcut-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/47303639353"
  },
