@@ -3993,6 +3993,19 @@
    "tests/models/muse_glimmer/test_video_processing_muse_glimmer.py::MuseGlimmerVideoProcessingTest::test_can_compile_fast_video_processor"
   ]
  },
+ "47874#weathernext2": {
+  "bad_commit": "8eb40ba062868e539690853e33e0d4c0f22a19a7",
+  "date": "2026-12-04",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385542023",
+  "mic": "not-covered",
+  "model": "weathernext2",
+  "pr": "47874",
+  "tests": [
+   "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_dynamic",
+   "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_static"
+  ]
+ },
  "47878#cohere_compass": {
   "bad_commit": "f93eb6dbec8c2f5563f6d69bd998771929e8263f",
   "date": "2026-08-11",
@@ -6316,6 +6329,67 @@
    "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_static"
   ]
  },
+ "51685#qwen4_exp": {
+  "bad_commit": "cff9901bbfb566efe5ff4aee9953f4ae8ce5e8a9",
+  "date": "2026-12-04",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516425",
+  "mic": "missed",
+  "model": "qwen4_exp",
+  "pr": "51685",
+  "tests": [
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_cpu_offload",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_safetensors",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_cpu_offload",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_safetensors"
+  ]
+ },
+ "51685#qwen4_moe": {
+  "bad_commit": "cff9901bbfb566efe5ff4aee9953f4ae8ce5e8a9",
+  "date": "2026-12-04",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516727",
+  "mic": "missed",
+  "model": "qwen4_moe",
+  "pr": "51685",
+  "tests": [
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_cpu_offload",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_safetensors",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_cpu_offload",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_safetensors"
+  ]
+ },
+ "51689#molmo3": {
+  "bad_commit": "386593fb8c0ba7dc8a6a8057fb478be6cdfcf3ec",
+  "date": "2026-12-04",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385534261",
+  "mic": "not-covered",
+  "model": "molmo3",
+  "pr": "51689",
+  "tests": [
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_cpu_offload",
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_bin",
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_safetensors"
+  ]
+ },
+ "51701#qwen4_moe": {
+  "bad_commit": "9b919172b88e65ac1c447bd5deea19ac38f00ce5",
+  "date": "2026-12-04",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516727",
+  "mic": "missed",
+  "model": "qwen4_moe",
+  "pr": "51701",
+  "tests": [
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_generate_with_mtp",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
+  ]
+ },
  "sticky#albert#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -6735,6 +6809,18 @@
    "tests/models/clipseg/test_modeling_clipseg.py::CLIPSegModelTest::test_flash_attn_2_inference_equivalence_right_padding"
   ]
  },
+ "sticky#clipseg#2026-12-05": {
+  "date": "2026-12-05",
+  "day": 20792,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "clipseg",
+  "run_id": "47467333416",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/clipseg/test_modeling_clipseg.py::CLIPSegModelTest::test_flash_attn_2_inference_equivalence"
+  ]
+ },
  "sticky#cohere#2026-10-17": {
   "date": "2026-10-17",
   "day": 20743,
@@ -7031,6 +7117,18 @@
    "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
   ]
  },
+ "sticky#deepseek_v3#2026-11-13": {
+  "date": "2026-11-13",
+  "day": 20770,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "deepseek_v3",
+  "run_id": "47467396856",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+  ]
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "date": "2026-11-08",
   "day": 20765,
@@ -7041,6 +7139,19 @@
   "signal": "torch.AcceleratorError",
   "tests": [
    "tests/models/deepseek_v32/test_modeling_deepseek_v32.py::DeepseekV32ModelTest::test_static_cache_no_recompile_with_smaller_length"
+  ]
+ },
+ "sticky#deepseek_v4#2026-12-04": {
+  "date": "2026-12-04",
+  "day": 20791,
+  "integration": false,
+  "mic": "red-on-main",
+  "model": "deepseek_v4",
+  "run_id": "47467396856",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v4/test_modeling_deepseek_v4.py::DeepseekV4ModelTest::test_openvino_export_generate_dynamic",
+   "tests/models/deepseek_v4/test_modeling_deepseek_v4.py::DeepseekV4ModelTest::test_openvino_export_generate_static"
   ]
  },
  "sticky#dia#2026-10-30": {
@@ -7607,6 +7718,18 @@
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_bc_cache_name_generate",
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nVision2TextModelTest::test_bc_cache_name_forward",
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nVision2TextModelTest::test_bc_cache_name_generate"
+  ]
+ },
+ "sticky#gemma3n#2026-11-20": {
+  "date": "2026-11-20",
+  "day": 20777,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma3n",
+  "run_id": "47145750038",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
   ]
  },
  "sticky#gemma4#2026-10-10": {
@@ -8717,6 +8840,18 @@
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
   ]
  },
+ "sticky#layoutlmv3#2026-11-11": {
+  "date": "2026-11-11",
+  "day": 20768,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "layoutlmv3",
+  "run_id": "47467396856",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
  "sticky#lfm3#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -9403,6 +9538,21 @@
   "signal": "ValueError",
   "tests": [
    "tests/models/molmo2/test_modeling_molmo2.py::Molmo2ModelTest::test_flash_attn_2_can_dispatch_composite_models"
+  ]
+ },
+ "sticky#molmo3#2026-12-04": {
+  "date": "2026-12-04",
+  "day": 20791,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "molmo3",
+  "run_id": "47467396856",
+  "signal": "NotImplementedError",
+  "tests": [
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_cpu_offload",
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_bin",
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_safetensors",
+   "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_model_parallelism"
   ]
  },
  "sticky#moonshine_streaming#2026-12-01": {
@@ -10393,6 +10543,42 @@
    "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_model_parallelism"
   ]
  },
+ "sticky#qwen4_exp#2026-12-04": {
+  "date": "2026-12-04",
+  "day": 20791,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen4_exp",
+  "run_id": "47467396856",
+  "signal": "NotImplementedError",
+  "tests": [
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_cpu_offload",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_safetensors",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_cpu_offload",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_safetensors"
+  ]
+ },
+ "sticky#qwen4_moe#2026-12-04": {
+  "date": "2026-12-04",
+  "day": 20791,
+  "integration": false,
+  "mic": "red-on-main",
+  "model": "qwen4_moe",
+  "run_id": "47467396856",
+  "signal": "NotImplementedError",
+  "tests": [
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_cpu_offload",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_safetensors",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_generate_with_mtp",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_cpu_offload",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_bin",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_safetensors",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
+  ]
+ },
  "sticky#reformer#2026-10-07": {
   "date": "2026-10-07",
   "day": 20733,
@@ -10653,6 +10839,18 @@
   "mic": "green-on-main",
   "model": "swinv2",
   "run_id": "47020935009",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+  ]
+ },
+ "sticky#swinv2#2026-11-14": {
+  "date": "2026-11-14",
+  "day": 20771,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "swinv2",
+  "run_id": "47251743682",
   "signal": "AssertionError",
   "tests": [
    "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
@@ -11075,6 +11273,19 @@
   "tests": [
    "tests/models/wav2vec2_conformer/test_modeling_wav2vec2_conformer.py::Wav2Vec2ConformerModelTest::test_openvino_export_dynamic",
    "tests/models/wav2vec2_conformer/test_modeling_wav2vec2_conformer.py::Wav2Vec2ConformerModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#weathernext2#2026-12-04": {
+  "date": "2026-12-04",
+  "day": 20791,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "weathernext2",
+  "run_id": "47467396856",
+  "signal": "openvino._pyopenvino.OpConversionFailure",
+  "tests": [
+   "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_dynamic",
+   "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_static"
   ]
  },
  "sticky#whisper#2026-10-29": {

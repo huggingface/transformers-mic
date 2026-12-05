@@ -1,19 +1,5 @@
 {
  "extend": {
-  "albert": [
-   {
-    "date": "2026-10-06",
-    "gpu_only": true,
-    "integration": false,
-    "test": "tests/models/albert/test_modeling_albert.py::AlbertModelTest::test_flash_attn_2_inference_equivalence"
-   },
-   {
-    "date": "2026-10-24",
-    "gpu_only": true,
-    "integration": false,
-    "test": "tests/models/albert/test_modeling_albert.py::AlbertModelTest::test_flash_attn_2_inference_equivalence"
-   }
-  ],
   "axk1": [
    {
     "date": "2026-11-21",
@@ -80,6 +66,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+   },
+   {
+    "date": "2026-11-13",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
    }
   ],
   "deepseek_v32": [
@@ -88,14 +80,6 @@
     "gpu_only": true,
     "integration": false,
     "test": "tests/models/deepseek_v32/test_modeling_deepseek_v32.py::DeepseekV32ModelTest::test_static_cache_no_recompile_with_smaller_length"
-   }
-  ],
-  "distilbert": [
-   {
-    "date": "2026-11-19",
-    "gpu_only": true,
-    "integration": false,
-    "test": "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
    }
   ],
   "gemma2": [
@@ -772,6 +756,130 @@
     "test": "tests/models/qwen3_moe/test_modeling_qwen3_moe.py::Qwen3MoeIntegrationTest::test_speculative_generation"
    }
   ],
+  "qwen4_exp": [
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_safetensors"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_disk_offload_safetensors"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_safetensors"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_safetensors"
+   }
+  ],
+  "qwen4_moe": [
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_disk_offload_safetensors"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_generate_with_mtp"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_cpu_offload"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_bin"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_safetensors"
+   },
+   {
+    "date": "2026-12-04",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
+   }
+  ],
   "swin": [
    {
     "date": "2026-10-15",
@@ -810,6 +918,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+   },
+   {
+    "date": "2026-11-14",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
    }
   ],
   "switch_transformers": [
@@ -842,13 +956,13 @@
     "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
    },
    {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-02",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_tiny_static_generation_long_form"
@@ -936,7 +1050,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "layoutlmv3",
-   "other": 3,
+   "other": 4,
    "shrinkable": true,
    "tests": [
     "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
@@ -950,11 +1064,11 @@
    "other": 3,
    "shrinkable": true,
    "tests": [
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache",
-    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compilation_all_outputs"
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compilation_all_outputs",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_with_static_cache",
+    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism"
    ]
   },
   {
@@ -976,11 +1090,11 @@
    "other": 3,
    "shrinkable": true,
    "tests": [
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_generate_compilation_all_outputs",
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_generate_compile_model_forward_fullgraph",
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic",
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static_static_cache",
-    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_openvino_export_dynamic"
+    "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static"
    ]
   },
   {
@@ -991,11 +1105,11 @@
    "other": 2,
    "shrinkable": true,
    "tests": [
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache",
     "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compilation_all_outputs",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph"
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_with_static_cache",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -1052,21 +1166,6 @@
    "tests": [
     "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_dynamic",
     "tests/models/dac/test_modeling_dac.py::DacModelTest::test_openvino_export_static"
-   ]
-  },
-  {
-   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "diffllama",
-   "other": 1,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_dynamic",
-    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_dynamic_static_cache",
-    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static",
-    "tests/models/diffllama/test_modeling_diffllama.py::DiffLlamaModelTest::test_openvino_export_generate_static_static_cache"
    ]
   },
   {
@@ -1243,11 +1342,11 @@
    "other": 3,
    "shrinkable": false,
    "tests": [
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence",
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_model_parallelism",
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_dynamic",
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic_static_cache"
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compilation_all_outputs",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_with_static_cache",
+    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2IntegrationTest::test_mamba2_mixer_train_vs_eval_equivalence"
    ]
   },
   {
@@ -1525,11 +1624,11 @@
    "other": 3,
    "shrinkable": false,
    "tests": [
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_dynamic",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs"
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_with_static_cache",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1566,11 +1665,11 @@
    "other": 3,
    "shrinkable": false,
    "tests": [
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs"
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1581,11 +1680,11 @@
    "other": 3,
    "shrinkable": false,
    "tests": [
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_dynamic",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_openvino_export_generate_dynamic_static_cache",
-    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compilation_all_outputs"
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compilation_all_outputs",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_with_static_cache",
+    "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1597,10 +1696,10 @@
    "shrinkable": false,
    "tests": [
     "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism",
     "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph"
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
    ]
   },
   {
@@ -1639,11 +1738,11 @@
    "other": 2,
    "shrinkable": false,
    "tests": [
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compilation_all_outputs",
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compile_model_forward_fullgraph",
     "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic",
     "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static_static_cache",
-    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_generate_compilation_all_outputs"
+    "tests/models/blenderbot_small/test_modeling_blenderbot_small.py::BlenderbotSmallModelTest::test_torch_export_generate_static"
    ]
   },
   {
@@ -1667,11 +1766,11 @@
    "other": 2,
    "shrinkable": false,
    "tests": [
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compilation_all_outputs",
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compile_model_forward_fullgraph",
     "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic",
     "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static_static_cache",
-    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_generate_compilation_all_outputs"
+    "tests/models/dia/test_modeling_dia.py::DiaModelTest::test_torch_export_generate_static"
    ]
   },
   {
@@ -1699,6 +1798,20 @@
    "tests": [
     "tests/models/molmo2/test_modeling_molmo2.py::Molmo2ModelTest::test_flex_attention_with_grads",
     "tests/models/molmo2/test_modeling_molmo2.py::Molmo2ModelTest::test_flash_attn_2_can_dispatch_composite_models"
+   ]
+  },
+  {
+   "checkpoint": "allenai/Molmo3-4B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "molmo3",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_cpu_offload",
+    "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_bin",
+    "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_safetensors",
+    "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1734,11 +1847,11 @@
    "other": 2,
    "shrinkable": false,
    "tests": [
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compilation_all_outputs",
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compile_model_forward_fullgraph",
     "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic",
     "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic_static_cache",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static_static_cache",
-    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_generate_compilation_all_outputs"
+    "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static"
    ]
   },
   {
@@ -1764,6 +1877,18 @@
    "tests": [
     "tests/models/udop/test_modeling_udop.py::UdopModelTest::test_flex_attention_with_grads",
     "tests/models/udop/test_modeling_udop.py::UdopEncoderOnlyModelTest::test_flex_attention_with_grads"
+   ]
+  },
+  {
+   "checkpoint": "weathernext-community/weathernext2-mini",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "weathernext2",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_dynamic",
+    "tests/models/weathernext2/test_modeling_weathernext2.py::WeatherNext2ModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -2176,6 +2301,11 @@
    "minimax_m2",
    "mixtral",
    "nemotron"
+  ],
+  "test_flash_attn_2_inference_equivalence": [
+   "albert",
+   "clipseg",
+   "distilbert"
   ],
   "test_flash_attn_2_inference_equivalence_right_padding": [
    "albert",

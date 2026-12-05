@@ -1001,6 +1001,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "47874#weathernext2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "47878#cohere_compass": {
   "verdict": "not-covered",
   "version": 9
@@ -1610,6 +1614,22 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "51685#qwen4_exp": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51685#qwen4_moe": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51689#molmo3": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "51701#qwen4_moe": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#albert#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1743,6 +1763,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#clipseg#2026-12-05": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#cohere#2026-10-17": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1839,7 +1863,15 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v3#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#deepseek_v32#2026-11-08": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#deepseek_v4#2026-12-04": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2031,6 +2063,10 @@
   "version": 9
  },
  "sticky#gemma3n#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#gemma3n#2026-11-20": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2396,6 +2432,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#layoutlmv3#2026-11-11": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#lfm3#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -2641,6 +2681,10 @@
   "version": 9
  },
  "sticky#molmo2#2026-11-17": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#molmo3#2026-12-04": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2960,6 +3004,14 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen4_exp#2026-12-04": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen4_moe#2026-12-04": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#reformer#2026-10-07": {
   "verdict": "not-covered",
   "version": 9
@@ -3046,6 +3098,10 @@
   "version": 9
  },
  "sticky#swinv2#2026-11-06": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#swinv2#2026-11-14": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3179,6 +3235,10 @@
  },
  "sticky#wav2vec2_conformer#2026-12-01": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#weathernext2#2026-12-04": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#whisper#2026-10-29": {

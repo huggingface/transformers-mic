@@ -92,9 +92,11 @@
  },
  "diffllama": {
   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
-  "conclusion": null,
+  "conclusion": "success",
   "dispatched_at": "2026-12-04T09:07:51Z",
-  "status": "queued"
+  "run_id": 47303639353,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47303639353"
  },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
@@ -226,9 +228,11 @@
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-04T09:07:51Z",
-  "status": "queued"
+  "run_id": 47303642823,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47303642823"
  },
  "moonshine_streaming": {
   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
@@ -270,6 +274,18 @@
   "shrink": "shrink/42992084030/shrink-nemotron3-8b-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42992084030"
+ },
+ "nemotron3_5_asr": {
+  "checkpoint": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+  "conclusion": null,
+  "dispatched_at": "2026-12-05T09:06:23Z",
+  "status": "queued"
+ },
+ "nemotron_asr_streaming": {
+  "checkpoint": "nvidia/nemotron-speech-streaming-en-0.6b",
+  "conclusion": null,
+  "dispatched_at": "2026-12-05T09:06:23Z",
+  "status": "queued"
  },
  "olmo_hybrid": {
   "checkpoint": "allenai/Olmo-Hybrid-7B",

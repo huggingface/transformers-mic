@@ -15644,6 +15644,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51588": {
+  "blocked": [],
+  "head": "cfd55de943359192329e5efe387651a88d1df3c0",
+  "labels": [],
+  "merge_commit": "d9d535ffb1c3add80ca98fc9be046c8367a6f30d",
+  "merged_at": "2026-12-04T13:58:01Z",
+  "pr": "51588",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "2a95401b9cade6c034729c8955a09d30078741c7",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47345637827,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47345637827",
+  "source": "gate",
+  "title": "Fix for broken diffusers doc-builder",
+  "verdict": "clear",
+  "version": 1
+ },
  "51591": {
   "blocked": [],
   "head": "d6fb9b1f173d6b4735808486281b53756e750259",
@@ -15874,6 +15898,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51644": {
+  "blocked": [],
+  "head": "67dbe0987d9e9eb01ec4c2c3f6a9c69bdc56fb73",
+  "labels": [],
+  "merge_commit": "7fe16161aaa32c98a241313a046ae17d85178b26",
+  "merged_at": "2026-12-04T15:59:08Z",
+  "pr": "51644",
+  "red": [],
+  "run_id": 47310860477,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47310860477",
+  "source": "gate",
+  "title": "Fix the default frame count for V-JEPA 2 video classification",
+  "verdict": "clear",
+  "version": 1
+ },
  "51647": {
   "blocked": [],
   "head": "1aa2f0e3aa570fc7e00714b12cf7dd21ce9cb9af",
@@ -15903,6 +15942,22 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/46941218167",
   "source": "not-run",
   "title": "[docs] Native FSDP2",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51654": {
+  "blocked": [],
+  "head": "b945b8cbc31ecdfa37eb23636e4ce9317599dcd9",
+  "labels": [],
+  "merge_commit": "08641c5b43aff7e606734299c606e3a62171bc5f",
+  "merged_at": "2026-12-04T20:33:49Z",
+  "pr": "51654",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 46972811958,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/46972811958",
+  "source": "not-run",
+  "title": "Fix flaky `test_generate_continue_from_inputs_embeds` (MuseSpark): don't generate modality tokens",
   "verdict": "clear",
   "version": 1
  },
@@ -16115,6 +16170,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51690": {
+  "blocked": [],
+  "head": "8b43b642abbbb53ece3a58c005b25ca885d2c79a",
+  "labels": [],
+  "merge_commit": "057c9b44d4400ed4e54ab868482c785e033b787d",
+  "merged_at": "2026-12-04T14:21:33Z",
+  "pr": "51690",
+  "red": [],
+  "run_id": 47158916243,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47158916243",
+  "source": "gate",
+  "title": "Fix table-question-answering pipeline crashing with batch_size > 1",
+  "verdict": "clear",
+  "version": 1
+ },
  "51691": {
   "blocked": [],
   "head": "4cb47dd95b5bbce11d20ec982618a30ee31d581b",
@@ -16128,6 +16198,22 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47168688200",
   "source": "not-run",
   "title": "[CI] Update team members for the daily CI new-failure report",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51694": {
+  "blocked": [],
+  "head": "c92fac1f80e804eff4e759906b770871ceba86c2",
+  "labels": [],
+  "merge_commit": "6259c23d4d4c291977077f232114937ed6652a32",
+  "merged_at": "2026-12-04T14:54:09Z",
+  "pr": "51694",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47352892240,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47352892240",
+  "source": "not-run",
+  "title": "[vLLM CI] Run the vLLM CI jobs on GPU (A10G) too",
   "verdict": "clear",
   "version": 1
  },
@@ -16192,6 +16278,101 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47252902741",
   "source": "gate",
   "title": "update dev version",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51713": {
+  "blocked": [],
+  "head": "828695944c0527761285563d1813a697d690f701",
+  "labels": [],
+  "merge_commit": "58ce8a787d82f3713681921ccd7af29cf2c1d038",
+  "merged_at": "2026-12-04T11:21:57Z",
+  "pr": "51713",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6777813da1a5f08fdd377e7c7acdb433d05ab6b2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47318595877,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47318595877",
+  "source": "gate",
+  "title": "fix mtp mellum",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51727": {
+  "blocked": [],
+  "head": "17704afa7d30cf571b813236c696a0298738da49",
+  "labels": [],
+  "merge_commit": "a190db5d34ade1d6c52fbd6dbfa975f5e461b67e",
+  "merged_at": "2026-12-04T09:21:19Z",
+  "pr": "51727",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47302135289,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47302135289",
+  "source": "not-run",
+  "title": "vLLM CI: import vLLM's CPU torch shim for test_transformers, update siglip2-giant deselect",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51728": {
+  "blocked": [],
+  "head": "4c7fae8e5d39c7332e635191650b721ffdf56121",
+  "labels": [],
+  "merge_commit": "5851118fecbd61de76032e0b50c5e8dd4ba4b16e",
+  "merged_at": "2026-12-04T12:26:28Z",
+  "pr": "51728",
+  "red": [],
+  "run_id": 47325927586,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47325927586",
+  "source": "gate",
+  "title": "Move WeatherNext 2 channel layout",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51731": {
+  "blocked": [],
+  "head": "5b9bd5854bb4f063fed30bc02d30787a9a9ad3d9",
+  "labels": [],
+  "merge_commit": "491b8a2dd2674ea4720797da57ee7e2f592087a0",
+  "merged_at": "2026-12-04T12:52:03Z",
+  "pr": "51731",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "2a95401b9cade6c034729c8955a09d30078741c7",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47333817942,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47333817942",
+  "source": "gate",
+  "title": "move mic to 0.1.5",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51736": {
+  "blocked": [],
+  "head": "552a4b76f32c030907dd22abbd76156ec18fbc19",
+  "labels": [],
+  "merge_commit": "3a6f3b3fbbbf43be4052c3729a08b187cdf808b7",
+  "merged_at": "2026-12-04T16:14:56Z",
+  "pr": "51736",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47363453730,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47363453730",
+  "source": "not-run",
+  "title": "Fix liquid_codec kernels tests (causal_conv1d width 7 needs half precision)",
   "verdict": "clear",
   "version": 1
  }

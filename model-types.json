@@ -7,6 +7,7 @@
  "huggingface-mic/DeepSeek-R1-mic": "deepseek_v3",
  "huggingface-mic/DeepSeek-V3.2-mic": "deepseek_v32",
  "huggingface-mic/DeepSeek-V4-Flash-0731-mic": "deepseek_v4",
+ "huggingface-mic/DiffLlama-0.3B-handcut-mic": "diffllama",
  "huggingface-mic/ERNIE-4.5-21B-A3B-PT-mic": "ernie4_5_moe",
  "huggingface-mic/ESMC-300M-hf-mic": "esmc",
  "huggingface-mic/EuroBERT-210m-mic": "eurobert",

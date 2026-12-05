@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 345,
+ "awaiting_verdict": 346,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,10 +15,10 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 297,
-  "false_positive_prs": 15,
-  "prs_not_their_fault": 260,
-  "prs_with_failure": 328
+  "false_positive_cases": 298,
+  "false_positive_prs": 16,
+  "prs_not_their_fault": 275,
+  "prs_with_failure": 343
  },
  "merged_gate": {
   "blocked": 10,
@@ -27,7 +27,7 @@
    "real": 10,
    "to-review": 0
   },
-  "merged": 583,
+  "merged": 574,
   "pending": 0,
   "rows": [
    {
@@ -187,15 +187,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-04",
-   "2026-12-04"
+   "2026-11-05",
+   "2026-12-05"
   ],
   "with_red": 132
  },
  "missed": {
-  "awaiting_verdict": 50,
+  "awaiting_verdict": 52,
   "not_covered": 41,
-  "real_checkpoint": 52
+  "real_checkpoint": 54
  },
  "next": [
   {
@@ -263,9 +263,9 @@
    "draft": "failure",
    "model": "layoutlmv3",
    "next_batch": false,
-   "other": 3,
+   "other": 4,
    "real_checkpoint": 0,
-   "regressions": 3,
+   "regressions": 4,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418",
    "shrink": "",
    "shrinkable": true
@@ -379,18 +379,6 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
-   "draft": "queued",
-   "model": "diffllama",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
    "checkpoint": "tiiuae/falcon-mamba-7b",
    "draft": "failure",
    "model": "falcon_mamba",
@@ -428,13 +416,13 @@
   },
   {
    "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
-   "draft": "queued",
+   "draft": "failure",
    "model": "mobilevitv2",
    "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47303642823",
    "shrink": "",
    "shrinkable": true
   },
@@ -476,9 +464,9 @@
   },
   {
    "checkpoint": "nvidia/nemotron-3.5-asr-streaming-0.6b",
-   "draft": "",
+   "draft": "queued",
    "model": "nemotron3_5_asr",
-   "next_batch": true,
+   "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
@@ -488,18 +476,107 @@
   },
   {
    "checkpoint": "nvidia/nemotron-speech-streaming-en-0.6b",
-   "draft": "",
+   "draft": "queued",
    "model": "nemotron_asr_streaming",
-   "next_batch": true,
+   "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
    "run": "",
    "shrink": "",
    "shrinkable": true
+  },
+  {
+   "checkpoint": "facebook/sapiens2-pretrain-0.4b",
+   "draft": "failure",
+   "model": "sapiens2",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613174042",
+   "shrink": "",
+   "shrinkable": true
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-05",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "clipseg",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen4_moe",
+   "pr": null,
+   "run": "",
+   "tests": 8,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen4_exp",
+   "pr": null,
+   "run": "",
+   "tests": 6,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "deepseek_v4",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516727",
+   "model": "qwen4_moe",
+   "pr": "51701",
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516727",
+   "model": "qwen4_moe",
+   "pr": "51685",
+   "run": "",
+   "tests": 6,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-04",
+   "detail": "",
+   "integration": false,
+   "job": "https://github.com/huggingface/transformers/actions/runs/47251743682/job/145385516425",
+   "model": "qwen4_exp",
+   "pr": "51685",
+   "run": "",
+   "tests": 6,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-03",
    "detail": "",
@@ -1337,6 +1414,17 @@
    "verdict": "out-of-scope"
   },
   {
+   "date": "2026-11-20",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gemma3n",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
    "date": "2026-11-19",
    "detail": "",
    "integration": false,
@@ -1477,6 +1565,17 @@
    "pr": null,
    "run": "",
    "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-14",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "swinv2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
    "verdict": "out-of-scope"
   },
   {
@@ -1686,6 +1785,17 @@
    "pr": null,
    "run": "",
    "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
    "verdict": "out-of-scope"
   },
   {
@@ -4549,14 +4659,14 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 347,
+  "not-covered": 352,
   "not-reproduced": 11,
-  "out-of-scope": 287,
+  "out-of-scope": 297,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-04"
+  "2026-12-05"
  ]
 }
