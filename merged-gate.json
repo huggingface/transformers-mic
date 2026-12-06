@@ -6365,6 +6365,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "50405": {
+  "blocked": [],
+  "head": "a87a68d957a76ecf4a4181d8501dfa9582978f91",
+  "labels": [],
+  "merge_commit": "fbdb715c41eba47b8e507e3688f55a375be27b0e",
+  "merged_at": "2026-12-05T16:45:11Z",
+  "pr": "50405",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47537437713,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47537437713",
+  "source": "not-run",
+  "title": "test(fastspeech2_conformer): change set_seed from 42 to 0 in test_training_integration",
+  "verdict": "clear",
+  "version": 1
+ },
  "50406": {
   "blocked": [],
   "head": "11a64c34dfde03ebce20d776b2f3107d311d4cef",

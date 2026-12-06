@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 346,
+ "awaiting_verdict": 351,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,19 +15,19 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 298,
-  "false_positive_prs": 16,
-  "prs_not_their_fault": 275,
-  "prs_with_failure": 343
+  "false_positive_cases": 303,
+  "false_positive_prs": 19,
+  "prs_not_their_fault": 279,
+  "prs_with_failure": 347
  },
  "merged_gate": {
-  "blocked": 10,
+  "blocked": 9,
   "flags": {
    "false-positive": 0,
-   "real": 10,
+   "real": 9,
    "to-review": 0
   },
-  "merged": 574,
+  "merged": 558,
   "pending": 0,
   "rows": [
    {
@@ -169,28 +169,14 @@
     "still_broken": "no",
     "title": "[Models] Fix torch.compile fullgraph training across models when layerdrop=0.0",
     "why": "intended change: re-recorded on 2026-11-12"
-   },
-   {
-    "cases": [
-     "PaddleOCR-VL/tibetan-ocr-mic [bfloat16]"
-    ],
-    "failure": "logits.probe: max delta 0.00391 over tolerance",
-    "flag": "real",
-    "merged": "2026-11-05",
-    "pr": "50384",
-    "run": "https://github.com/huggingface/transformers/actions/runs/41989837497",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "Fix PaddleOCR-VL vision position interpolation alignment",
-    "why": "intended change: re-recorded on 2026-11-05"
    }
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-05",
-   "2026-12-05"
+   "2026-11-06",
+   "2026-12-06"
   ],
-  "with_red": 132
+  "with_red": 125
  },
  "missed": {
   "awaiting_verdict": 52,
@@ -215,9 +201,9 @@
    "draft": "failure",
    "model": "glm4v_moe",
    "next_batch": false,
-   "other": 1,
+   "other": 2,
    "real_checkpoint": 1,
-   "regressions": 2,
+   "regressions": 3,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/46387543377",
    "shrink": "",
    "shrinkable": true
@@ -464,25 +450,25 @@
   },
   {
    "checkpoint": "nvidia/nemotron-3.5-asr-streaming-0.6b",
-   "draft": "queued",
+   "draft": "failure",
    "model": "nemotron3_5_asr",
    "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47502501885",
    "shrink": "",
    "shrinkable": true
   },
   {
    "checkpoint": "nvidia/nemotron-speech-streaming-en-0.6b",
-   "draft": "queued",
+   "draft": "failure",
    "model": "nemotron_asr_streaming",
    "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47502503629",
    "shrink": "",
    "shrinkable": true
   },
@@ -4659,7 +4645,7 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 352,
+  "not-covered": 353,
   "not-reproduced": 11,
   "out-of-scope": 297,
   "pending": 0,
@@ -4667,6 +4653,6 @@
  },
  "window": [
   "2026-10-20",
-  "2026-12-05"
+  "2026-12-06"
  ]
 }

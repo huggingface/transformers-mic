@@ -278,15 +278,19 @@
  },
  "nemotron3_5_asr": {
   "checkpoint": "nvidia/nemotron-3.5-asr-streaming-0.6b",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-05T09:06:23Z",
-  "status": "queued"
+  "run_id": 47502501885,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47502501885"
  },
  "nemotron_asr_streaming": {
   "checkpoint": "nvidia/nemotron-speech-streaming-en-0.6b",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-05T09:06:23Z",
-  "status": "queued"
+  "run_id": 47502503629,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/47502503629"
  },
  "olmo_hybrid": {
   "checkpoint": "allenai/Olmo-Hybrid-7B",
@@ -415,6 +419,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/43697338172"
  },
+ "unispeech": {
+  "checkpoint": "microsoft/unispeech-large-1500h-cv",
+  "conclusion": null,
+  "dispatched_at": "2026-12-06T09:03:54Z",
+  "status": "queued"
+ },
  "vaultgemma": {
   "checkpoint": "google/vaultgemma-1b",
   "conclusion": "failure",
@@ -431,5 +441,11 @@
   "shrink": "shrink/42465696778/shrink-vip-llava-7b-hf-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42465696778"
+ },
+ "xlnet": {
+  "checkpoint": "xlnet/xlnet-large-cased",
+  "conclusion": null,
+  "dispatched_at": "2026-12-06T09:03:54Z",
+  "status": "queued"
  }
 }

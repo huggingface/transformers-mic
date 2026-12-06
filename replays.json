@@ -2153,6 +2153,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#glm4v_moe#2026-12-06": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#glm5_next#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9

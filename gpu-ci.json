@@ -7985,6 +7985,21 @@
    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_model_parallelism"
   ]
  },
+ "sticky#glm4v_moe#2026-12-06": {
+  "date": "2026-12-06",
+  "day": 20793,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "glm4v_moe",
+  "run_id": "47598193027",
+  "signal": "AttributeError",
+  "tests": [
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_cpu_offload",
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_bin",
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_safetensors",
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_flex_attention_with_grads"
+  ]
+ },
  "sticky#glm5_next#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
