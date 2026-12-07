@@ -424,6 +424,7 @@
   "conclusion": "success",
   "dispatched_at": "2026-12-06T09:03:54Z",
   "run_id": 47631109858,
+  "shrink": "shrink/47631109858/shrink-unispeech-large-1500h-cv-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/47631109858"
  },
@@ -449,6 +450,7 @@
   "conclusion": "failure",
   "dispatched_at": "2026-12-06T09:03:54Z",
   "run_id": 47631111657,
+  "shrink": "shrink/47631111657/shrink-xlnet-large-cased-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/47631111657"
  },
