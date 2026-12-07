@@ -216,6 +216,7 @@
  "huggingface-mic/tiny_starcoder_py-mic": "gpt_bigcode",
  "huggingface-mic/tipsv2-b14-mic": "tipsv2",
  "huggingface-mic/umt5-small-mic": "umt5",
+ "huggingface-mic/unispeech-large-1500h-cv-mic": "unispeech",
  "huggingface-mic/vaultgemma-1b-mic": "vaultgemma",
  "huggingface-mic/videomae-base-mic": "videomae",
  "huggingface-mic/vip-llava-7b-hf-mic": "vipllava",

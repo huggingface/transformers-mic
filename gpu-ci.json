@@ -6797,6 +6797,18 @@
    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process"
   ]
  },
+ "sticky#clip#2026-11-09": {
+  "date": "2026-11-09",
+  "day": 20766,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "clip",
+  "run_id": "47735681967",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/clip/test_image_processing_clip.py::CLIPImageProcessingTest::test_backends_equivalence_batched"
+  ]
+ },
  "sticky#clipseg#2026-11-07": {
   "date": "2026-11-07",
   "day": 20764,
@@ -11079,6 +11091,18 @@
   "tests": [
    "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_openvino_export_dynamic",
    "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#unlimited_ocr#2026-11-24": {
+  "date": "2026-11-24",
+  "day": 20781,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "unlimited_ocr",
+  "run_id": "47735681967",
+  "signal": "torch._inductor.exc.InductorError",
+  "tests": [
+   "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
   ]
  },
  "sticky#utils#2026-10-14": {

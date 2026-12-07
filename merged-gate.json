@@ -12084,6 +12084,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51031": {
+  "blocked": [],
+  "head": "97b1645a69ca158510671564b505f97fc5fb934a",
+  "labels": [],
+  "merge_commit": "95413c744cc57b7e1b9d885d4ccc903f57e3810c",
+  "merged_at": "2026-12-07T01:35:51Z",
+  "pr": "51031",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47726480760,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47726480760",
+  "source": "gate",
+  "title": "\ud83d\udea8 [CB] Measure forward passes to size the cache",
+  "verdict": "clear",
+  "version": 1
+ },
  "51032": {
   "blocked": [],
   "head": "fca7482678271cae5b77684c00f7f8eb1abf9f1e",
@@ -15054,6 +15078,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51483": {
+  "blocked": [],
+  "head": "8dd2af1dfb509005ebb692ead52b82ac4efac29e",
+  "labels": [],
+  "merge_commit": "81ebcb6fe79ae221d8f138d08b60112e68d9ef9f",
+  "merged_at": "2026-12-07T03:34:01Z",
+  "pr": "51483",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47739513591,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47739513591",
+  "source": "gate",
+  "title": "[CB] Do not accept requests too big for the cache",
+  "verdict": "clear",
+  "version": 1
+ },
  "51485": {
   "blocked": [],
   "head": "41b6f55ab834e49a2ec2986fcf909f58e159c146",
@@ -16033,6 +16081,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51670": {
+  "blocked": [],
+  "head": "cc31e46de61595797f44528b53cb82607cd2b4e1",
+  "labels": [],
+  "merge_commit": "28d74aaa4c8f155d356125b3a83d18bfa2eabef8",
+  "merged_at": "2026-12-07T03:20:01Z",
+  "pr": "51670",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47737774096,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47737774096",
+  "source": "gate",
+  "title": "[CB] Add the option for the pause to release memory",
+  "verdict": "clear",
+  "version": 1
+ },
  "51674": {
   "blocked": [],
   "head": "15c5b053f28b100822392555a76017fea072fe42",
@@ -16321,6 +16393,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "51719": {
+  "blocked": [],
+  "head": "4dd2dc4046d67c4929e4edff610e707ec977ed8f",
+  "labels": [],
+  "merge_commit": "78dd9cd2d1637276f9b917b8eae691296e64acc9",
+  "merged_at": "2026-12-07T04:22:42Z",
+  "pr": "51719",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47303151642,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47303151642",
+  "source": "not-run",
+  "title": "Extend accelerator test coverage to XPU",
+  "verdict": "clear",
+  "version": 1
+ },
  "51727": {
   "blocked": [],
   "head": "17704afa7d30cf571b813236c696a0298738da49",
@@ -16376,6 +16464,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "51733": {
+  "blocked": [],
+  "head": "ce7fc2060140659f25f950b43e258e20f3fb21e1",
+  "labels": [],
+  "merge_commit": "3d671d06236158be98aca15fd80d34b546b1d9fc",
+  "merged_at": "2026-12-07T01:02:06Z",
+  "pr": "51733",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47343464579,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47343464579",
+  "source": "not-run",
+  "title": "Skip test_generate_with_mtp for Qwen4-MoE",
+  "verdict": "clear",
+  "version": 1
+ },
  "51736": {
   "blocked": [],
   "head": "552a4b76f32c030907dd22abbd76156ec18fbc19",
@@ -16389,6 +16493,70 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47363453730",
   "source": "not-run",
   "title": "Fix liquid_codec kernels tests (causal_conv1d width 7 needs half precision)",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51769": {
+  "blocked": [],
+  "head": "58182c4ae8d111b1cf22ea2ed4287e60417d5551",
+  "labels": [],
+  "merge_commit": "4f428dd6e41c4f76c9229084236006475246fbf7",
+  "merged_at": "2026-12-07T04:47:49Z",
+  "pr": "51769",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47748625953,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47748625953",
+  "source": "gate",
+  "title": "[CB] Separate varlen and decode batches",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51805": {
+  "blocked": [],
+  "head": "42059c2bb918342c2c92636a38f44fd183f5e5ba",
+  "labels": [],
+  "merge_commit": "88595e6d40b57e518bc51ba1cc19949b7ae0b482",
+  "merged_at": "2026-12-07T03:12:20Z",
+  "pr": "51805",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47726601441,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47726601441",
+  "source": "gate",
+  "title": "Fix qwen4 MTP",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51807": {
+  "blocked": [],
+  "head": "55f0d83e1aba6d3bcf01acdb5c289ccaa97dda85",
+  "labels": [],
+  "merge_commit": "de0b9ea10c6c6f15c4930a55f7649c9cec1cae87",
+  "merged_at": "2026-12-07T02:16:55Z",
+  "pr": "51807",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47730375904,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47730375904",
+  "source": "not-run",
+  "title": "[docs] Fix six broken code examples in MIGRATION_GUIDE_V5.md",
   "verdict": "clear",
   "version": 1
  }
