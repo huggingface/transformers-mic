@@ -364,9 +364,15 @@ not memory:
 - Every key declared in outputs must appear in the printed result; a nested value
   is declared by its dotted path (logits.probe for {"logits": {"probe": ...}}).
 - Many causal-LM tokenizers define no pad token (MiniMax-M2.5, Llama-style):
-  before any padding=True call, set tokenizer.pad_token = tokenizer.eos_token and
-  padding_side = "left" unless the tokenizer config names a pad token. eos_token
-  can be None too (Inkling); then use its end-of-text special token by name.
+  before any padding=True call, set tokenizer.pad_token = tokenizer.eos_token.
+  eos_token can be None too (Inkling); then use its end-of-text special token by name.
+- Any batched generate() needs left padding, independent of whether a pad token
+  exists: set tokenizer.padding_side = "left" (and processor.tokenizer.padding_side
+  = "left" for a multimodal processor) before the padding=True call. Right padding
+  makes generate() decode from pad positions and produces garbage for bsz > 1, and on
+  CUDA can NaN for models that mask whole query rows (topk-indexer SDPA). Decoder-only
+  only: encoder-decoder models (T5, Whisper, Marian, Pegasus, BART) right-pad the
+  encoder correctly, so leave their padding side alone.
 - A base model class (AutoModel: WavLMModel, DINOv3ViTModel) returns no loss and
   takes no labels, and Transformers may have no pretraining head for it: train it
   with a small linear probe on pooled hidden states, built with .to(device,
