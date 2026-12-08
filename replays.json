@@ -3076,6 +3076,18 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#qwen3_vl_moe#2026-12-08": {
+  "bad": "4d3c8dcf9064055d92f5ff36b6b5e25706cb79c0",
+  "commits": 32,
+  "contracts": [
+   "huggingface-mic/Qwen3-VL-30B-A3B-Instruct-mic"
+  ],
+  "failures": [],
+  "parent": "de0b9ea10c6c6f15c4930a55f7649c9cec1cae87",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/48025348688",
+  "verdict": "missed",
+  "version": 9
+ },
  "sticky#qwen4_exp#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
