@@ -6557,6 +6557,18 @@
    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
+ "sticky#bailing_hybrid#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "bailing_hybrid",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#bamba#2026-12-01": {
   "date": "2026-12-01",
   "day": 20788,
@@ -6569,6 +6581,18 @@
    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic",
    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#bamba#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "bamba",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#bart#2026-10-30": {
@@ -6800,6 +6824,18 @@
  "sticky#clip#2026-11-09": {
   "date": "2026-11-09",
   "day": 20766,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "clip",
+  "run_id": "47735681967",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/clip/test_image_processing_clip.py::CLIPImageProcessingTest::test_backends_equivalence_batched"
+  ]
+ },
+ "sticky#clip#2026-12-07": {
+  "date": "2026-12-07",
+  "day": 20794,
   "integration": false,
   "mic": "green-on-main",
   "model": "clip",
@@ -7879,6 +7915,22 @@
    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it"
   ]
  },
+ "sticky#generation#2026-12-07": {
+  "date": "2026-12-07",
+  "day": 20794,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "generation",
+  "run_id": "47970784298",
+  "signal": "MemoryError",
+  "tests": [
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_00",
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_01",
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_06",
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_07",
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_with_compile_0_eager"
+  ]
+ },
  "sticky#glm4#2026-10-07": {
   "date": "2026-10-07",
   "day": 20733,
@@ -8022,6 +8074,18 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#glm5_next#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "glm5_next",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/glm5_next/test_modeling_glm5_next.py::Glm5NextModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#glm_moe_dsa#2026-10-19": {
@@ -8205,6 +8269,18 @@
    "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_dynamic",
    "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_generate_dynamic",
    "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#granitemoehybrid#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "granitemoehybrid",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/granitemoehybrid/test_modeling_granitemoehybrid.py::GraniteMoeHybridModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#granitemoeshared#2026-10-21": {
@@ -8577,6 +8653,18 @@
    "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_openvino_export_generate_static"
   ]
  },
+ "sticky#idefics2#2026-11-26": {
+  "date": "2026-11-26",
+  "day": 20783,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "idefics2",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
  "sticky#idefics2#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8640,6 +8728,18 @@
    "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_dynamic",
    "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_generate_dynamic",
    "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#jamba#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "jamba",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/jamba/test_modeling_jamba.py::JambaModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#janus#2026-11-08": {
@@ -8752,6 +8852,18 @@
    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_dynamic",
    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic",
    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#kimi_linear#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "kimi_linear",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#kolibri1#2026-10-14": {
@@ -8877,6 +8989,30 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
+ "sticky#lfm2#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "lfm2",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/lfm2/test_modeling_lfm2.py::Lfm2ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
+ "sticky#lfm2_moe#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "lfm2_moe",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/lfm2_moe/test_modeling_lfm2_moe.py::Lfm2MoeModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#lfm3#2026-11-29": {
@@ -9142,6 +9278,18 @@
    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_dynamic",
    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic",
    "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#mamba2#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "mamba2",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#marian#2026-10-30": {
@@ -9828,6 +9976,18 @@
    "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
+ "sticky#nemotron_h#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "nemotron_h",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/nemotron_h/test_modeling_nemotron_h.py::NemotronHModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#nemotron_h_omni#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -9879,6 +10039,18 @@
    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_dynamic",
    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic",
    "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#olmo_hybrid#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "olmo_hybrid",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#omdet_turbo#2026-10-25": {
@@ -10450,6 +10622,19 @@
    "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
+ "sticky#qwen3_5#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_5",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5ModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5/test_modeling_qwen3_5.py::Qwen3_5TextModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#qwen3_5_moe#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -10478,6 +10663,19 @@
    "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_dynamic",
    "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_generate_dynamic",
    "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_openvino_export_generate_dynamic_static_cache"
+  ]
+ },
+ "sticky#qwen3_5_moe#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_5_moe",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen3_5_moe/test_modeling_qwen3_5_moe.py::Qwen3_5MoeTextModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#qwen3_asr#2026-10-15": {
@@ -10545,6 +10743,18 @@
    "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_openvino_export_generate_dynamic_static_cache"
   ]
  },
+ "sticky#qwen3_next#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen3_next",
+  "run_id": "47970784298",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen3_next/test_modeling_qwen3_next.py::Qwen3NextModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#qwen3_omni_moe#2026-10-15": {
   "date": "2026-10-15",
   "day": 20741,
@@ -10555,6 +10765,18 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/qwen3_omni_moe/test_modeling_qwen3_omni_moe.py::Qwen3OmniModelIntegrationTest::test_small_model_integration_test_batch"
+  ]
+ },
+ "sticky#qwen3_vl_moe#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "qwen3_vl_moe",
+  "run_id": "47970784298",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/qwen3_vl_moe/test_modeling_qwen3_vl_moe.py::Qwen3VLMoeIntegrationTest::test_small_model_integration_test_expand"
   ]
  },
  "sticky#qwen4_exp#2026-11-29": {

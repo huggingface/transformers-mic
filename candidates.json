@@ -11637,6 +11637,26 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=45829449409%3A1&var-pr=50907&var-gh_run_id=45829449409",
   "weights": "random"
  },
+ "50921#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "000f9f83258a61d27bbfcee24880ec812dc384a2"
+  ],
+  "failure": "training.gradients: ['backbone_model.layers.0.self_attn.q_proj.weight', 'backbone_model.layers.0.mlp.down_proj.weight'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796656196.350666,
+  "first_seen": "2026-12-08",
+  "key": "50921#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20795,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "50921",
+  "pr_state": "open",
+  "pr_title": "Add GS1 decision model support",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47849979859%3A2&var-pr=50921&var-gh_run_id=47849979859",
+  "weights": "random"
+ },
  "50927#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
@@ -11749,6 +11769,27 @@
   "pr_state": "merged",
   "pr_title": "Always ensure correct dtype for _keep_in_fp32_modules_strict",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44575416194%3A1&var-pr=50975&var-gh_run_id=44575416194",
+  "weights": "random"
+ },
+ "51020#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "870c4723776cd7c9146e4d435559b5a8b884a7a4"
+  ],
+  "failure": "training.gradients: ['backbone_model.layers.0.self_attn.q_proj.weight', 'backbone_model.layers.0.mlp.down_proj.weight'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796648711.513209,
+  "first_seen": "2026-12-08",
+  "key": "51020#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20795,
+  "merged_at": null,
+  "outcome": "fixed-by-push",
+  "pr": "51020",
+  "pr_state": "open",
+  "pr_title": "Add DeepSeek-VL2",
+  "recovered": "after-push",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47826047300%3A2&var-pr=51020&var-gh_run_id=47826047300",
   "weights": "random"
  },
  "51044#huggingface-mic/DeepSeek-Coder-V2-Lite-Instruct-mic|DeepSeek-Coder-V2-Lite-Instruct-mic|bfloat16|cpu-x86_64-bf16": {
@@ -13298,6 +13339,66 @@
   "pr_state": "merged",
   "pr_title": "[`Indexer`] Add cropping (back)",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46968370267%3A1&var-pr=51651&var-gh_run_id=46968370267",
+  "weights": "random"
+ },
+ "51767#huggingface-mic/gpt-neo-125m-mic|gpt-neo-125m-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/gpt-neo-125m-mic|gpt-neo-125m-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "2e58be7febff79dc3b6fba4d1f5371ba4b8f3856"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}\nanswer_logits: max delta 0.00293 over tolerance\ntraining.loss: max delta 0.00757 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796688137.313696,
+  "first_seen": "2026-12-08",
+  "key": "51767#huggingface-mic/gpt-neo-125m-mic|gpt-neo-125m-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20795,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51767",
+  "pr_state": "open",
+  "pr_title": "GPT-Neo: apply the local attention window in every attention implementation",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47949735560%3A2&var-pr=51767&var-gh_run_id=47949735560",
+  "weights": "random"
+ },
+ "51776#huggingface-mic/bloomz-560m-mic|bloomz-560m-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/bloomz-560m-mic|bloomz-560m-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "45d2b12a7933e414a4912b72c960091a4e9c40dc"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796688135.664115,
+  "first_seen": "2026-12-08",
+  "key": "51776#huggingface-mic/bloomz-560m-mic|bloomz-560m-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20795,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51776",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 BLOOM: use the attention interface and support SDPA",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47949729198%3A2&var-pr=51776&var-gh_run_id=47949729198",
+  "weights": "random"
+ },
+ "51837#huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "0a84c1489a6633eea4cd75c6187ff65b448a3de6"
+  ],
+  "failure": "generated_text: ['system\\nReasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.\\nuser\\nDescribe this image in one sentence.\\nassistant\\n<think>\\n ",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796672596.703297,
+  "first_seen": "2026-12-08",
+  "key": "51837#huggingface-mic/Qwen3.8-Flash-Next-mic|Qwen3.8-Flash-Next-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20795,
+  "merged_at": null,
+  "outcome": "closed-unmerged",
+  "pr": "51837",
+  "pr_state": "closed",
+  "pr_title": "Fix NaN in SDPA for fully masked rows in build_attention_mask_from_topk",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47901317015%3A2&var-pr=51837&var-gh_run_id=47901317015",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

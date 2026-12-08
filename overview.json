@@ -1,14 +1,14 @@
 {
- "awaiting_verdict": 351,
+ "awaiting_verdict": 353,
  "block_merges": {
   "ready": false,
   "unmet": [
    "14 of 30 days observed",
-   "re-baselined contracts 33.5/week (bar \u2264 10)"
+   "re-baselined contracts 34.0/week (bar \u2264 10)"
   ]
  },
  "caught": {
-  "fixed_by_push": 29,
+  "fixed_by_push": 30,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
   "real_checkpoint": 4
@@ -17,8 +17,8 @@
  "false_alarms": {
   "false_positive_cases": 303,
   "false_positive_prs": 19,
-  "prs_not_their_fault": 285,
-  "prs_with_failure": 353
+  "prs_not_their_fault": 290,
+  "prs_with_failure": 363
  },
  "merged_gate": {
   "blocked": 9,
@@ -27,7 +27,7 @@
    "real": 9,
    "to-review": 0
   },
-  "merged": 540,
+  "merged": 569,
   "pending": 0,
   "rows": [
    {
@@ -173,15 +173,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-07",
-   "2026-12-07"
+   "2026-11-08",
+   "2026-12-08"
   ],
-  "with_red": 115
+  "with_red": 132
  },
  "missed": {
-  "awaiting_verdict": 52,
+  "awaiting_verdict": 53,
   "not_covered": 41,
-  "real_checkpoint": 54
+  "real_checkpoint": 55
  },
  "next": [
   {
@@ -261,10 +261,22 @@
    "draft": "failure",
    "model": "olmo_hybrid",
    "next_batch": false,
+   "other": 4,
+   "real_checkpoint": 0,
+   "regressions": 4,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613170489",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "ibm-fms/Bamba-9B",
+   "draft": "failure",
+   "model": "bamba",
+   "next_batch": false,
    "other": 3,
    "real_checkpoint": 0,
    "regressions": 3,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46613170489",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46847515376",
    "shrink": "",
    "shrinkable": true
   },
@@ -289,18 +301,6 @@
    "real_checkpoint": 0,
    "regressions": 3,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/43697338172",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "ibm-fms/Bamba-9B",
-   "draft": "failure",
-   "model": "bamba",
-   "next_batch": false,
-   "other": 2,
-   "real_checkpoint": 0,
-   "regressions": 2,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46847515376",
    "shrink": "",
    "shrinkable": true
   },
@@ -487,6 +487,28 @@
  ],
  "regressions": [
   {
+   "date": "2026-12-08",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "qwen3_vl_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
+   "date": "2026-12-07",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "clip",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
    "date": "2026-12-05",
    "detail": "",
    "integration": false,
@@ -568,10 +590,109 @@
    "detail": "",
    "integration": false,
    "job": "",
+   "model": "qwen3_next",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_5_moe",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "qwen3_5",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "nemotron_h",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "lfm2_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "lfm2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "jamba",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "granitemoehybrid",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
    "model": "gpt_bigcode",
    "pr": null,
    "run": "",
    "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-03",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "glm5_next",
+   "pr": null,
+   "run": "",
+   "tests": 1,
    "verdict": "out-of-scope"
   },
   {
@@ -1317,6 +1438,17 @@
    "integration": false,
    "job": "",
    "model": "nemotron",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-26",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "idefics2",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -4667,14 +4799,14 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 353,
+  "not-covered": 359,
   "not-reproduced": 11,
-  "out-of-scope": 299,
-  "pending": 0,
+  "out-of-scope": 310,
+  "pending": 1,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-07"
+  "2026-12-08"
  ]
 }

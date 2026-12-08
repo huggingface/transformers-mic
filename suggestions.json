@@ -20,6 +20,12 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/clip/test_image_processing_clip.py::CLIPImageProcessingTest::test_backends_equivalence_batched"
+   },
+   {
+    "date": "2026-12-07",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/clip/test_image_processing_clip.py::CLIPImageProcessingTest::test_backends_equivalence_batched"
    }
   ],
   "cohere": [
@@ -764,6 +770,14 @@
     "test": "tests/models/qwen3_moe/test_modeling_qwen3_moe.py::Qwen3MoeIntegrationTest::test_speculative_generation"
    }
   ],
+  "qwen3_vl_moe": [
+   {
+    "date": "2026-12-08",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/qwen3_vl_moe/test_modeling_qwen3_vl_moe.py::Qwen3VLMoeIntegrationTest::test_small_model_integration_test_expand"
+   }
+  ],
   "qwen4_exp": [
    {
     "date": "2026-12-04",
@@ -1078,7 +1092,7 @@
    "checkpoint_source": "shrink sweep",
    "integration": 0,
    "model": "olmo_hybrid",
-   "other": 3,
+   "other": 4,
    "shrinkable": true,
    "tests": [
     "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_compilation_all_outputs",
@@ -1086,6 +1100,21 @@
     "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_generate_with_static_cache",
     "tests/models/olmo_hybrid/test_modeling_olmo_hybrid.py::OlmoHybridModelTest::test_model_parallelism"
+   ]
+  },
+  {
+   "checkpoint": "ibm-fms/Bamba-9B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bamba",
+   "other": 3,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compilation_all_outputs",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_with_static_cache",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
+    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -1112,21 +1141,6 @@
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic",
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_dynamic_static_cache",
     "tests/models/t5gemma2/test_modeling_t5gemma2.py::T5Gemma2ModelTest::test_torch_export_generate_static"
-   ]
-  },
-  {
-   "checkpoint": "ibm-fms/Bamba-9B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "bamba",
-   "other": 2,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compilation_all_outputs",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_compile_model_forward_fullgraph",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_generate_with_static_cache",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_dynamic",
-    "tests/models/bamba/test_modeling_bamba.py::BambaModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -1344,7 +1358,7 @@
    "checkpoint_source": "failing test",
    "integration": 3,
    "model": "mamba2",
-   "other": 3,
+   "other": 4,
    "shrinkable": false,
    "tests": [
     "tests/models/mamba2/test_modeling_mamba2.py::Mamba2ModelTest::test_generate_compilation_all_outputs",
@@ -1447,6 +1461,21 @@
    ]
   },
   {
+   "checkpoint": "sshleifer/bart-tiny-random",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "generation",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_00",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_01"
+   ]
+  },
+  {
    "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
    "checkpoint_source": "failing test",
    "integration": 1,
@@ -1458,19 +1487,6 @@
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
-   ]
-  },
-  {
-   "checkpoint": "sshleifer/bart-tiny-random",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "generation",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting",
-    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it"
    ]
   },
   {
@@ -1596,6 +1612,21 @@
    ]
   },
   {
+   "checkpoint": "inclusionAI/Ling-3.1-flash",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "bailing_hybrid",
+   "other": 4,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_with_static_cache",
+    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "facebook/data2vec-text-base",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1610,6 +1641,21 @@
    ]
   },
   {
+   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "kimi_linear",
+   "other": 4,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
+    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
+   ]
+  },
+  {
    "checkpoint": "facebook/w2v-bert-2.0",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1619,21 +1665,6 @@
    "tests": [
     "tests/models/wav2vec2_bert/test_modeling_wav2vec2_bert.py::Wav2Vec2BertModelTest::test_disk_offload_safetensors",
     "tests/models/wav2vec2_bert/test_modeling_wav2vec2_bert.py::Wav2Vec2BertModelTest::test_disk_offload_bin"
-   ]
-  },
-  {
-   "checkpoint": "inclusionAI/Ling-3.1-flash",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "bailing_hybrid",
-   "other": 3,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compilation_all_outputs",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_compile_model_forward_fullgraph",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_from_inputs_embeds_with_static_cache",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_generate_with_static_cache",
-    "tests/models/bailing_hybrid/test_modeling_bailing_hybrid.py::BailingHybridModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1660,21 +1691,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/granitemoeshared/test_modeling_granitemoeshared.py::GraniteMoeSharedModelTest::test_flash_attn_2_equivalence"
-   ]
-  },
-  {
-   "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "kimi_linear",
-   "other": 3,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compilation_all_outputs",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_compile_model_forward_fullgraph",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
-    "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
    ]
   },
   {
@@ -2436,6 +2452,7 @@
    "falcon_h1",
    "gemma4",
    "granitemoehybrid",
+   "idefics2",
    "jamba",
    "mamba",
    "minicpm_ocr",
