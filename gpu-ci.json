@@ -6531,6 +6531,18 @@
    "tests/models/axk1/test_modeling_axk1.py::AXK1IntegrationTest::test_model_logits_batched"
   ]
  },
+ "sticky#axk2#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "axk2",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/axk2/test_modeling_axk2.py::AXK2ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#bailing_hybrid#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -7187,6 +7199,18 @@
   "signal": "torch.AcceleratorError",
   "tests": [
    "tests/models/deepseek_v32/test_modeling_deepseek_v32.py::DeepseekV32ModelTest::test_static_cache_no_recompile_with_smaller_length"
+  ]
+ },
+ "sticky#deepseek_v32#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "deepseek_v32",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/deepseek_v32/test_modeling_deepseek_v32.py::DeepseekV32ModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#deepseek_v4#2026-12-04": {
@@ -8100,6 +8124,18 @@
    "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_sdpa_can_dispatch_on_flash"
   ]
  },
+ "sticky#glm_moe_dsa#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "glm_moe_dsa",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#glm_ocr#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8255,6 +8291,18 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/granitemoe/test_modeling_granitemoe.py::GraniteMoeModelTest::test_flash_attn_2_equivalence"
+  ]
+ },
+ "sticky#granitemoe_swa#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "granitemoe_swa",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/granitemoe_swa/test_modeling_granitemoe_swa.py::GraniteMoeSWAIntegrationTest::test_model_logits_bf16"
   ]
  },
  "sticky#granitemoehybrid#2026-12-01": {
@@ -8544,6 +8592,30 @@
    "tests/models/hy_v3/test_modeling_hy_v3.py::HYV3ModelTest::test_flash_attn_2_equivalence"
   ]
  },
+ "sticky#hy_v3#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "hy_v3",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/hy_v3/test_modeling_hy_v3.py::HYV3IntegrationTest::test_small_model_logits_batched"
+  ]
+ },
+ "sticky#hy_v4#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "hy_v4",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/hy_v4/test_modeling_hy_v4.py::HYV4ModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#hy_v4_vl#2026-11-18": {
   "date": "2026-11-18",
   "day": 20775,
@@ -8688,6 +8760,18 @@
   "tests": [
    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_image",
    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_text"
+  ]
+ },
+ "sticky#inkling2_loop#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "inkling2_loop",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopSmallModelIntegrationTest::test_small_model_integration_test_text"
   ]
  },
  "sticky#internvl#2026-11-02": {
@@ -9322,6 +9406,18 @@
    "tests/models/mbart/test_modeling_mbart.py::MBartModelTest::test_torch_export_generate_static_static_cache"
   ]
  },
+ "sticky#mimo_v2_flash#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "mimo_v2_flash",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/mimo_v2_flash/test_modeling_mimo_v2_flash.py::MiMoV2FlashIntegrationTest::test_small_model_generation"
+  ]
+ },
  "sticky#minicpm3#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -9456,6 +9552,18 @@
   "tests": [
    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
+ "sticky#minimax#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "minimax",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/minimax/test_modeling_minimax.py::MiniMaxIntegrationTest::test_small_model_logits"
   ]
  },
  "sticky#minimax_m2#2026-10-10": {
@@ -9839,6 +9947,21 @@
    "tests/models/mt5/test_modeling_mt5.py::MT5ModelTest::test_torch_export_generate_dynamic_static_cache",
    "tests/models/mt5/test_modeling_mt5.py::MT5ModelTest::test_torch_export_generate_static",
    "tests/models/mt5/test_modeling_mt5.py::MT5ModelTest::test_torch_export_generate_static_static_cache"
+  ]
+ },
+ "sticky#muse_spark#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "muse_spark",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_audio",
+   "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_image",
+   "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_text",
+   "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_video"
   ]
  },
  "sticky#musicgen#2026-11-13": {
@@ -10779,6 +10902,19 @@
    "tests/models/qwen3_vl_moe/test_modeling_qwen3_vl_moe.py::Qwen3VLMoeIntegrationTest::test_small_model_integration_test_expand"
   ]
  },
+ "sticky#qwen4#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "qwen4",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen4/test_modeling_qwen4.py::Qwen4TextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen4/test_modeling_qwen4.py::Qwen4VisionText2TextModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#qwen4_exp#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -10809,6 +10945,19 @@
    "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_disk_offload_safetensors"
   ]
  },
+ "sticky#qwen4_exp#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen4_exp",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpTextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen4_exp/test_modeling_qwen4_exp.py::Qwen4ExpVisionText2TextModelTest::test_generate_compile_model_forward_fullgraph"
+  ]
+ },
  "sticky#qwen4_moe#2026-12-04": {
   "date": "2026-12-04",
   "day": 20791,
@@ -10826,6 +10975,19 @@
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_bin",
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_disk_offload_safetensors",
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
+  ]
+ },
+ "sticky#qwen4_moe#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "qwen4_moe",
+  "run_id": "48212975498",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_generate_compile_model_forward_fullgraph",
+   "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
  "sticky#reformer#2026-10-07": {
@@ -11724,6 +11886,19 @@
   "tests": [
    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
    "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
+  ]
+ },
+ "sticky#zaya#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "zaya",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/zaya/test_modeling_zaya.py::ZayaIntegrationTest::test_model_generation",
+   "tests/models/zaya/test_modeling_zaya.py::ZayaIntegrationTest::test_model_logits"
   ]
  },
  "sticky#zoedepth#2026-12-01": {

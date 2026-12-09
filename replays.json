@@ -1679,6 +1679,10 @@
   "verdict": "duplicate",
   "version": 9
  },
+ "sticky#axk2#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#bailing_hybrid#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -1884,6 +1888,10 @@
   "version": 9
  },
  "sticky#deepseek_v32#2026-11-08": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#deepseek_v32#2026-12-08": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2189,6 +2197,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#glm_moe_dsa#2026-12-08": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#glm_ocr#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2236,6 +2248,10 @@
  },
  "sticky#granitemoe#2026-11-01": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#granitemoe_swa#2026-12-08": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#granitemoehybrid#2026-12-01": {
@@ -2332,6 +2348,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#hy_v4#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#hy_v4_vl#2026-11-18": {
   "verdict": "not-covered",
   "version": 9
@@ -2377,6 +2397,10 @@
   "version": 9
  },
  "sticky#inkling2#2026-11-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#inkling2_loop#2026-12-08": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2597,6 +2621,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#mimo_v2_flash#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#minicpm3#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2638,6 +2666,10 @@
   "version": 9
  },
  "sticky#minicpmv4_7#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#minimax#2026-12-08": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2778,6 +2810,10 @@
  },
  "sticky#mt5#2026-10-30": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#muse_spark#2026-12-08": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#musicgen#2026-11-13": {
@@ -3088,6 +3124,10 @@
   "verdict": "missed",
   "version": 9
  },
+ "sticky#qwen4#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#qwen4_exp#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3096,7 +3136,15 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen4_exp#2026-12-08": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#qwen4_moe#2026-12-04": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen4_moe#2026-12-08": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3387,6 +3435,10 @@
   "version": 9
  },
  "sticky#zamba2#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#zaya#2026-12-08": {
   "verdict": "not-covered",
   "version": 9
  },

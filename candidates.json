@@ -13353,10 +13353,10 @@
   "key": "51767#huggingface-mic/gpt-neo-125m-mic|gpt-neo-125m-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20795,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-08T20:41:20Z",
+  "outcome": "merged-watching",
   "pr": "51767",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "GPT-Neo: apply the local attention window in every attention implementation",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47949735560%3A2&var-pr=51767&var-gh_run_id=47949735560",
   "weights": "random"
@@ -13373,10 +13373,10 @@
   "key": "51776#huggingface-mic/bloomz-560m-mic|bloomz-560m-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20795,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-08T21:41:11Z",
+  "outcome": "merged-watching",
   "pr": "51776",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "\ud83d\udea8 BLOOM: use the attention interface and support SDPA",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47949729198%3A2&var-pr=51776&var-gh_run_id=47949729198",
   "weights": "random"
@@ -13399,6 +13399,27 @@
   "pr_state": "closed",
   "pr_title": "Fix NaN in SDPA for fully masked rows in build_attention_mask_from_topk",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47901317015%3A2&var-pr=51837&var-gh_run_id=47901317015",
+  "weights": "random"
+ },
+ "51907#huggingface-mic/Kimi-K2.5-mic|Kimi-K2.5-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/Kimi-K2.5-mic|Kimi-K2.5-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "5fdf8fa8bb6403ef857be8f219b01244426b12b4"
+  ],
+  "failure": "probe_logits: max delta 0.0225 over tolerance\nposition_norms: max delta 0.0707 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796802922.969092,
+  "first_seen": "2026-12-09",
+  "key": "51907#huggingface-mic/Kimi-K2.5-mic|Kimi-K2.5-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20796,
+  "merged_at": null,
+  "outcome": "fixed-by-push",
+  "pr": "51907",
+  "pr_state": "open",
+  "pr_title": "[loading] 3-level component->pattern->list collection and symmetric revert",
+  "recovered": "after-push",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48255634364%3A1&var-pr=51907&var-gh_run_id=48255634364",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {

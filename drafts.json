@@ -167,6 +167,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42192485403"
  },
+ "granitemoe_swa": {
+  "checkpoint": "ibm-granite/granite-swash-3b-a600m",
+  "conclusion": null,
+  "dispatched_at": "2026-12-09T09:07:12Z",
+  "status": "queued"
+ },
  "higgs_audio_v2": {
   "checkpoint": "eustlb/higgs-audio-v2-generation-3B-base",
   "conclusion": "failure",
@@ -217,6 +223,12 @@
   "run_id": 42590668418,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418"
+ },
+ "mimo_v2_flash": {
+  "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",
+  "conclusion": null,
+  "dispatched_at": "2026-12-09T09:07:12Z",
+  "status": "queued"
  },
  "minicpm_ocr": {
   "checkpoint": "openbmb/MiniCPM-OCR-1.0",

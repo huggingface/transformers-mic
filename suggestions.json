@@ -362,6 +362,14 @@
     "test": "tests/models/hunyuan_vl/test_modeling_hunyuan_vl.py::HunYuanVLModelTest::test_torch_export_static"
    }
   ],
+  "hy_v3": [
+   {
+    "date": "2026-12-08",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/hy_v3/test_modeling_hy_v3.py::HYV3IntegrationTest::test_small_model_logits_batched"
+   }
+  ],
   "internvl": [
    {
     "date": "2026-11-02",
@@ -1050,6 +1058,66 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 1,
+   "model": "muse_spark",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkVision2TextModelTest::test_moe_parallel_plans_shard_experts",
+    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_audio",
+    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_image",
+    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_text",
+    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_video"
+   ]
+  },
+  {
+   "checkpoint": "ibm-granite/granite-swash-3b-a600m",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "granitemoe_swa",
+   "other": 0,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/granitemoe_swa/test_modeling_granitemoe_swa.py::GraniteMoeSWAIntegrationTest::test_model_logits_bf16"
+   ]
+  },
+  {
+   "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "mimo_v2_flash",
+   "other": 0,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/mimo_v2_flash/test_modeling_mimo_v2_flash.py::MiMoV2FlashIntegrationTest::test_small_model_generation"
+   ]
+  },
+  {
+   "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
+   "checkpoint_source": "shrink sweep",
+   "integration": 1,
+   "model": "minimax",
+   "other": 0,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/minimax/test_modeling_minimax.py::MiniMaxIntegrationTest::test_small_model_logits"
+   ]
+  },
+  {
+   "checkpoint": "Zyphra/ZAYA1-8B",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "zaya",
+   "other": 0,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/zaya/test_modeling_zaya.py::ZayaIntegrationTest::test_model_generation",
+    "tests/models/zaya/test_modeling_zaya.py::ZayaIntegrationTest::test_model_logits"
+   ]
+  },
+  {
    "checkpoint": "kmhf/hf-moshika",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1144,6 +1212,17 @@
    ]
   },
   {
+   "checkpoint": "skt/A.X-K1",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "axk2",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/axk2/test_modeling_axk2.py::AXK2ModelTest::test_generate_compile_model_forward_fullgraph"
+   ]
+  },
+  {
    "checkpoint": "regisss/bridgetower-newyorker-a100-8x",
    "checkpoint_source": "shrink sweep",
    "integration": 0,
@@ -1235,6 +1314,17 @@
    ]
   },
   {
+   "checkpoint": "tencent/Hy4-preview",
+   "checkpoint_source": "shrink sweep",
+   "integration": 0,
+   "model": "hy_v4",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/hy_v4/test_modeling_hy_v4.py::HYV4ModelTest::test_generate_compile_model_forward_fullgraph"
+   ]
+  },
+  {
    "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1256,17 +1346,6 @@
    "tests": [
     "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
     "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static"
-   ]
-  },
-  {
-   "checkpoint": null,
-   "checkpoint_source": null,
-   "integration": 0,
-   "model": "muse_spark",
-   "other": 1,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkVision2TextModelTest::test_moe_parallel_plans_shard_experts"
    ]
   },
   {
@@ -1549,6 +1628,17 @@
    "tests": [
     "tests/models/granite_speech_plus/test_modeling_granite_speech_plus.py::GraniteSpeechPlusForConditionalGenerationIntegrationTest::test_small_model_integration_test_batch",
     "tests/models/granite_speech_plus/test_modeling_granite_speech_plus.py::GraniteSpeechPlusForConditionalGenerationIntegrationTest::test_small_model_integration_test_single"
+   ]
+  },
+  {
+   "checkpoint": "thinkingmachines/Inkling-2-Mini",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "inkling2_loop",
+   "other": 0,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopSmallModelIntegrationTest::test_small_model_integration_test_text"
    ]
   },
   {
@@ -2178,6 +2268,18 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
+   "model": "qwen4",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/qwen4/test_modeling_qwen4.py::Qwen4TextModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/qwen4/test_modeling_qwen4.py::Qwen4VisionText2TextModelTest::test_generate_compile_model_forward_fullgraph"
+   ]
+  },
+  {
    "checkpoint": "google/reformer-crime-and-punishment",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2376,8 +2478,10 @@
    "blip_2",
    "canary",
    "cohere_asr",
+   "deepseek_v32",
    "florence2",
    "glm5_next",
+   "glm_moe_dsa",
    "granitemoehybrid",
    "jamba",
    "lfm2",
@@ -2392,6 +2496,8 @@
    "qwen3_5",
    "qwen3_5_moe",
    "qwen3_next",
+   "qwen4_exp",
+   "qwen4_moe",
    "t5",
    "umt5"
   ],
