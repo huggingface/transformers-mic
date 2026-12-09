@@ -2348,6 +2348,18 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#hy_v3#2026-12-08": {
+  "bad": "a1cb35ed6e4f49ff107f37a796857be3d49a94cc",
+  "commits": 51,
+  "contracts": [
+   "huggingface-mic/Hy-MT2-30B-A3B-mic"
+  ],
+  "failures": [],
+  "parent": "de0b9ea10c6c6f15c4930a55f7649c9cec1cae87",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/48266846796",
+  "verdict": "missed",
+  "version": 9
+ },
  "sticky#hy_v4#2026-12-08": {
   "verdict": "not-covered",
   "version": 9

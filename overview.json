@@ -521,14 +521,14 @@
   },
   {
    "date": "2026-12-08",
-   "detail": "",
+   "detail": "51 commits in range; ",
    "integration": true,
    "job": "",
    "model": "hy_v3",
    "pr": null,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/48266846796",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-08",
@@ -4850,14 +4850,14 @@
   "caught": 12,
   "duplicate": 5,
   "flaky": 2,
-  "missed": 2,
+  "missed": 3,
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
   "not-covered": 368,
   "not-reproduced": 11,
   "out-of-scope": 314,
-  "pending": 1,
+  "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
