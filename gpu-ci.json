@@ -5563,6 +5563,18 @@
    "tests/models/liquid_codec/test_modeling_liquid_codec.py::LiquidCodecModelTest::test_openvino_export_static"
   ]
  },
+ "51020#deepseek_vl_v2": {
+  "bad_commit": "a40e094558e8982f17485c7b409a24a3daa05e59",
+  "date": "2026-12-10",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/48457217778/job/148848905627",
+  "mic": "not-covered",
+  "model": "deepseek_vl_v2",
+  "pr": "51020",
+  "tests": [
+   "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_flex_attention_with_grads"
+  ]
+ },
  "51092#llama4": {
   "bad_commit": "2eefc0e29c31b0357a6657976442bde993406cfe",
   "date": "2026-11-27",
@@ -6388,6 +6400,32 @@
   "tests": [
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeTextModelTest::test_generate_with_mtp",
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
+  ]
+ },
+ "51924#shared": {
+  "bad_commit": "517f63f36e4859b2351df4030abc6065b4442189",
+  "date": "2026-12-10",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/48457217778/job/148848925381",
+  "mic": "not-covered",
+  "model": null,
+  "pr": "51924",
+  "tests": [
+   "tests/exporters/test_quantization.py::DynamoQuantizationTest::test_nncf_torch_fx_dynamo_0_dense",
+   "tests/exporters/test_quantization.py::DynamoQuantizationTest::test_nncf_torch_fx_dynamo_1_dense",
+   "tests/exporters/test_quantization.py::DynamoQuantizationTest::test_nncf_torch_fx_dynamo_3_moe",
+   "tests/exporters/test_quantization.py::DynamoQuantizationTest::test_nncf_torch_fx_dynamo_4_ssm",
+   "tests/exporters/test_quantization.py::DynamoQuantizationTest::test_nncf_torch_fx_dynamo_5_ssm",
+   "tests/exporters/test_quantization.py::OnnxQuantizationTest::test_nncf_torch_fx_onnx_0_dense",
+   "tests/exporters/test_quantization.py::OnnxQuantizationTest::test_nncf_torch_fx_onnx_1_dense",
+   "tests/exporters/test_quantization.py::OnnxQuantizationTest::test_nncf_torch_fx_onnx_3_moe",
+   "tests/exporters/test_quantization.py::OnnxQuantizationTest::test_nncf_torch_fx_onnx_4_ssm",
+   "tests/exporters/test_quantization.py::OnnxQuantizationTest::test_nncf_torch_fx_onnx_5_ssm",
+   "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_0_dense",
+   "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_1_dense",
+   "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_3_moe",
+   "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_4_ssm",
+   "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_5_ssm"
   ]
  },
  "sticky#albert#2026-10-06": {
@@ -8088,6 +8126,18 @@
    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_flex_attention_with_grads"
   ]
  },
+ "sticky#glm4v_moe#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "glm4v_moe",
+  "run_id": "48212975498",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch"
+  ]
+ },
  "sticky#glm5_next#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8210,6 +8260,18 @@
   "tests": [
    "tests/models/gpt_bigcode/test_modeling_gpt_bigcode.py::GPTBigCodeMHAModelTest::test_model_parallelism",
    "tests/models/gpt_bigcode/test_modeling_gpt_bigcode.py::GPTBigCodeModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#gpt_neo#2026-12-09": {
+  "date": "2026-12-09",
+  "day": 20796,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gpt_neo",
+  "run_id": "48457217778",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/gpt_neo/test_modeling_gpt_neo.py::GPTNeoModelTest::test_model_parallelism"
   ]
  },
  "sticky#gpt_oss#2026-11-13": {
@@ -9070,6 +9132,18 @@
   "mic": "not-covered",
   "model": "layoutlmv3",
   "run_id": "47467396856",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
+ "sticky#layoutlmv3#2026-11-16": {
+  "date": "2026-11-16",
+  "day": 20773,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "layoutlmv3",
+  "run_id": "48457217778",
   "signal": "AssertionError",
   "tests": [
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"

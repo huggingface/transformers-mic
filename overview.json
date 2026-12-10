@@ -17,17 +17,17 @@
  "false_alarms": {
   "false_positive_cases": 303,
   "false_positive_prs": 19,
-  "prs_not_their_fault": 304,
-  "prs_with_failure": 378
+  "prs_not_their_fault": 314,
+  "prs_with_failure": 388
  },
  "merged_gate": {
-  "blocked": 9,
+  "blocked": 8,
   "flags": {
    "false-positive": 0,
-   "real": 9,
+   "real": 8,
    "to-review": 0
   },
-  "merged": 586,
+  "merged": 591,
   "pending": 0,
   "rows": [
    {
@@ -143,47 +143,33 @@
     "still_broken": "no",
     "title": "Fix MiniMax-M3-VL packed vision attention isolation",
     "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "Wav2Vec2/mic-wav2vec2-base-960h-slim [bfloat16]",
-     "Wav2Vec2/mic-wav2vec2-base-960h-slim [default]",
-     "BART/bart-base-mic [bfloat16]",
-     "BLIP2/blip2-opt-2.7b-mic [bfloat16]",
-     "BigBirdPegasus/bigbird-pegasus-large-arxiv-mic [bfloat16]",
-     "Florence-2/Florence-2-base-mic [bfloat16]",
-     "Hubert/hubert-large-ls960-ft-mic [bfloat16]",
-     "MarianMT/opus-mt-fr-en-mic [bfloat16]",
-     "Mask2Former/mask2former-swin-tiny-coco-instance-mic [bfloat16]",
-     "OPT/opt-125m-mic [bfloat16]",
-     "Pegasus/pegasus-xsum-mic [bfloat16]",
-     "WavLM/wavlm-base-plus-mic [bfloat16]",
-     "mic-table_transformer/table_transformer-mic [bfloat16]"
-    ],
-    "failure": "training.loss: max delta 0.736 over tolerance",
-    "flag": "real",
-    "merged": "2026-11-09",
-    "pr": "50475",
-    "run": "https://github.com/huggingface/transformers/actions/runs/42661304068",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "[Models] Fix torch.compile fullgraph training across models when layerdrop=0.0",
-    "why": "intended change: re-recorded on 2026-11-12"
    }
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-09",
-   "2026-12-09"
+   "2026-11-10",
+   "2026-12-10"
   ],
-  "with_red": 139
+  "with_red": 140
  },
  "missed": {
   "awaiting_verdict": 54,
-  "not_covered": 47,
+  "not_covered": 48,
   "real_checkpoint": 56
  },
  "next": [
+  {
+   "checkpoint": "zai-org/GLM-4.5V",
+   "draft": "failure",
+   "model": "glm4v_moe",
+   "next_batch": false,
+   "other": 2,
+   "real_checkpoint": 2,
+   "regressions": 4,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46387543377",
+   "shrink": "",
+   "shrinkable": true
+  },
   {
    "checkpoint": "eustlb/pocket-tts",
    "draft": "failure",
@@ -193,18 +179,6 @@
    "real_checkpoint": 2,
    "regressions": 2,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42192482634",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "zai-org/GLM-4.5V",
-   "draft": "failure",
-   "model": "glm4v_moe",
-   "next_batch": false,
-   "other": 2,
-   "real_checkpoint": 1,
-   "regressions": 3,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46387543377",
    "shrink": "",
    "shrinkable": true
   },
@@ -233,34 +207,10 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "ibm-granite/granite-swash-3b-a600m",
-   "draft": "queued",
-   "model": "granitemoe_swa",
-   "next_batch": false,
-   "other": 0,
-   "real_checkpoint": 1,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",
-   "draft": "queued",
-   "model": "mimo_v2_flash",
-   "next_batch": false,
-   "other": 0,
-   "real_checkpoint": 1,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
    "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
-   "draft": "",
+   "draft": "queued",
    "model": "minimax",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -270,9 +220,9 @@
   },
   {
    "checkpoint": "Zyphra/ZAYA1-8B",
-   "draft": "",
+   "draft": "queued",
    "model": "zaya",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -293,6 +243,18 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "microsoft/layoutlmv3-base",
+   "draft": "failure",
+   "model": "layoutlmv3",
+   "next_batch": false,
+   "other": 5,
+   "real_checkpoint": 0,
+   "regressions": 5,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "vidore/colpali-v1.2-hf",
    "draft": "failure",
    "model": "colpali",
@@ -301,18 +263,6 @@
    "real_checkpoint": 0,
    "regressions": 4,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/41994158679",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "microsoft/layoutlmv3-base",
-   "draft": "failure",
-   "model": "layoutlmv3",
-   "next_batch": false,
-   "other": 4,
-   "real_checkpoint": 0,
-   "regressions": 4,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418",
    "shrink": "",
    "shrinkable": true
   },
@@ -368,7 +318,7 @@
    "checkpoint": "skt/A.X-K1",
    "draft": "",
    "model": "axk2",
-   "next_batch": false,
+   "next_batch": true,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
@@ -476,16 +426,51 @@
    "checkpoint": "tencent/Hy4-preview",
    "draft": "",
    "model": "hy_v4",
-   "next_batch": false,
+   "next_batch": true,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
    "run": "",
    "shrink": "",
    "shrinkable": true
+  },
+  {
+   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
+   "draft": "failure",
+   "model": "mobilevitv2",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47303642823",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+   "draft": "failure",
+   "model": "moonshine_streaming",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 0,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47073059038",
+   "shrink": "",
+   "shrinkable": true
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-09",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gpt_neo",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-08",
    "detail": "",
@@ -4854,14 +4839,14 @@
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 368,
+  "not-covered": 372,
   "not-reproduced": 11,
-  "out-of-scope": 314,
+  "out-of-scope": 315,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-09"
+  "2026-12-10"
  ]
 }

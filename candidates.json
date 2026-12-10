@@ -11700,10 +11700,10 @@
   "key": "50947#huggingface-mic/vip-llava-7b-hf-mic|vip-llava-7b-hf-mic|bfloat16|",
   "kind": "fixture",
   "last_seen": 20793,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-09T16:46:45Z",
+  "outcome": "merged-watching",
   "pr": "50947",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "[serge] Fix 2 integration tests regressed by commit c5bd76ec51a7 (PR #49594)",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=44481867815%3A1&var-pr=50947&var-gh_run_id=44481867815",
   "weights": "random"

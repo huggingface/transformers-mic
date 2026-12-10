@@ -1013,6 +1013,21 @@
  },
  "new": [
   {
+   "checkpoint": "zai-org/GLM-4.5V",
+   "checkpoint_source": "failing test",
+   "integration": 2,
+   "model": "glm4v_moe",
+   "other": 2,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2",
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_model_parallelism",
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_cpu_offload",
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_bin",
+    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_safetensors"
+   ]
+  },
+  {
    "checkpoint": "eustlb/pocket-tts",
    "checkpoint_source": "failing test",
    "integration": 2,
@@ -1025,21 +1040,6 @@
     "tests/models/pocket_tts/test_modeling_pocket_tts.py::PocketTTSModelTest::test_torch_export_generate_dynamic",
     "tests/models/pocket_tts/test_modeling_pocket_tts.py::PocketTTSModelTest::test_torch_export_generate_dynamic_static_cache",
     "tests/models/pocket_tts/test_modeling_pocket_tts.py::PocketTTSIntegrationTest::test_drifting"
-   ]
-  },
-  {
-   "checkpoint": "zai-org/GLM-4.5V",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "glm4v_moe",
-   "other": 2,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeIntegrationTest::test_small_model_integration_test_batch_flashatt2",
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_model_parallelism",
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_cpu_offload",
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_bin",
-    "tests/models/glm4v_moe/test_modeling_glm4v_moe.py::Glm4vMoeModelTest::test_disk_offload_safetensors"
    ]
   },
   {
@@ -1070,28 +1070,6 @@
     "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_image",
     "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_text",
     "tests/models/muse_spark/test_modeling_muse_spark.py::MuseSparkSmallModelIntegrationTest::test_small_model_integration_test_video"
-   ]
-  },
-  {
-   "checkpoint": "ibm-granite/granite-swash-3b-a600m",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "granitemoe_swa",
-   "other": 0,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/granitemoe_swa/test_modeling_granitemoe_swa.py::GraniteMoeSWAIntegrationTest::test_model_logits_bf16"
-   ]
-  },
-  {
-   "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "mimo_v2_flash",
-   "other": 0,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/mimo_v2_flash/test_modeling_mimo_v2_flash.py::MiMoV2FlashIntegrationTest::test_small_model_generation"
    ]
   },
   {
@@ -1130,6 +1108,17 @@
    ]
   },
   {
+   "checkpoint": "microsoft/layoutlmv3-base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "layoutlmv3",
+   "other": 5,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+   ]
+  },
+  {
    "checkpoint": "vidore/colpali-v1.2-hf",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1142,17 +1131,6 @@
     "tests/models/colpali/test_modeling_colpali.py::ColPaliForRetrievalModelTest::test_disk_offload_bin",
     "tests/models/colpali/test_modeling_colpali.py::ColPaliForRetrievalModelTest::test_disk_offload_safetensors",
     "tests/models/colpali/test_modeling_colpali.py::ColPaliForRetrievalModelTest::test_flash_attn_2_inference_equivalence"
-   ]
-  },
-  {
-   "checkpoint": "microsoft/layoutlmv3-base",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "layoutlmv3",
-   "other": 4,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
    ]
   },
   {
@@ -2063,6 +2041,17 @@
    ]
   },
   {
+   "checkpoint": "deepseek-community/deepseek-vl2-tiny",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "deepseek_vl_v2",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_flex_attention_with_grads"
+   ]
+  },
+  {
    "checkpoint": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2528,6 +2517,7 @@
   "test_model_parallelism": [
    "glm5_next",
    "gpt_bigcode",
+   "gpt_neo",
    "hunyuan_vl",
    "minicpm_ocr",
    "minicpmv4_6",

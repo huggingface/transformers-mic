@@ -169,9 +169,11 @@
  },
  "granitemoe_swa": {
   "checkpoint": "ibm-granite/granite-swash-3b-a600m",
-  "conclusion": null,
+  "conclusion": "success",
   "dispatched_at": "2026-12-09T09:07:12Z",
-  "status": "queued"
+  "run_id": 48267458199,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48267458199"
  },
  "higgs_audio_v2": {
   "checkpoint": "eustlb/higgs-audio-v2-generation-3B-base",
@@ -226,9 +228,11 @@
  },
  "mimo_v2_flash": {
   "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",
-  "conclusion": null,
+  "conclusion": "success",
   "dispatched_at": "2026-12-09T09:07:12Z",
-  "status": "queued"
+  "run_id": 48267462746,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48267462746"
  },
  "minicpm_ocr": {
   "checkpoint": "openbmb/MiniCPM-OCR-1.0",
@@ -238,6 +242,12 @@
   "shrink": "shrink/41615951103/shrink-MiniCPM-OCR-1.0-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41615951103"
+ },
+ "minimax": {
+  "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
+  "conclusion": null,
+  "dispatched_at": "2026-12-10T09:10:38Z",
+  "status": "queued"
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
@@ -465,6 +475,12 @@
   "shrink": "shrink/47631111657/shrink-xlnet-large-cased-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/47631111657"
+ },
+ "zaya": {
+  "checkpoint": "Zyphra/ZAYA1-8B",
+  "conclusion": null,
+  "dispatched_at": "2026-12-10T09:10:38Z",
+  "status": "queued"
  },
  "zoedepth": {
   "checkpoint": "Intel/zoedepth-nyu-kitti",

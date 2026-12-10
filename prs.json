@@ -1465,9 +1465,9 @@
   "state": "open"
  },
  "51287": {
-  "closed_at": null,
-  "merged_at": null,
-  "state": "open"
+  "closed_at": "2026-12-09T16:00:23Z",
+  "merged_at": "2026-12-09T16:00:23Z",
+  "state": "merged"
  },
  "51290": {
   "closed_at": null,
@@ -1774,6 +1774,11 @@
   "merged_at": null,
   "state": "open"
  },
+ "51878": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
  "51883": {
   "closed_at": null,
   "merged_at": null,
@@ -1810,6 +1815,51 @@
   "state": "open"
  },
  "51909": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51913": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51914": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51917": {
+  "closed_at": "2026-12-09T15:15:23Z",
+  "merged_at": null,
+  "state": "closed"
+ },
+ "51926": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51933": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51936": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51937": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51941": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "51953": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"

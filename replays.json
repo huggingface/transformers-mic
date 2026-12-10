@@ -1394,6 +1394,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "51020#deepseek_vl_v2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "51092#llama4": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1628,6 +1632,10 @@
  },
  "51701#qwen4_moe": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "51924#shared": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#albert#2026-10-06": {
@@ -2185,6 +2193,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#glm4v_moe#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#glm5_next#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2223,6 +2235,10 @@
   "version": 9
  },
  "sticky#gpt_bigcode#2026-12-03": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#gpt_neo#2026-12-09": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2513,6 +2529,10 @@
   "version": 9
  },
  "sticky#layoutlmv3#2026-11-11": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#layoutlmv3#2026-11-16": {
   "verdict": "not-covered",
   "version": 9
  },
