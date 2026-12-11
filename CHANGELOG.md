@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `known_failures` entries can be scoped to integrations (`"integrations": ["vllm"]`), like `variants` and
   `platforms`: a target that fails in one integration of a contract and passes in another is xfail in the first
   only, instead of the passing one being reported as "listed in known_failures but passes".
+- A `known_failures` value can be a list of entries, one per bug, when a target has several bugs in different
+  runs (e.g. one per integration and input case). Each run is covered by the entry that matches it, so each
+  xfail names its own issue and "remove it" names the bug that was fixed. The runner refuses a lock where two
+  entries of one target can cover the same run. Like scoped entries, a list cannot be stored in the fleet tables.
 
 ## [0.1.5] - 2026-12-04
 

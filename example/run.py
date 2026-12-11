@@ -75,7 +75,8 @@ skip_outputs, those outputs are left out of the comparison and recorded as
 skipped_outputs, and the others are checked as usual; with integrations,
 variants, cases and/or platforms, the entry covers only runs of those
 integrations, variants and input cases on those platforms (a pass anywhere
-else is an ordinary pass). A contract that raises
+else is an ordinary pass). A target with several bugs lists one such object
+per bug; two of them must not cover the same run. A contract that raises
 stops there, so a matched error still hides the checks after it. local_patches in the fleet lock name
 workarounds from patches.py, applied before every contract (in this process and
 in isolated ones) and recorded in each result's environment. Chat templates see
@@ -162,6 +163,14 @@ def validate(value, name, where):
         nested = sorted(n for n in names if any(n.startswith(f"{other}/") for other in names))
         if nested:
             raise SystemExit(f"{where}: invalid {name}: {nested[0]} is inside another declared integration's folder")
+    if name == "fleet-lock":
+        overlap = overlapping_known_failures(value.get("known_failures", {}))
+        if overlap:
+            key, first, second = overlap
+            raise SystemExit(
+                f"{where}: invalid {name}: known_failures[{key}] lists two entries for the same runs: "
+                f"{first!r} and {second!r}"
+            )
     return value
 
 
@@ -481,23 +490,36 @@ def dims(value):
     return f"({', '.join(map(str, shape))})"
 
 
+KNOWN_SCOPES = ("integrations", "variants", "cases", "platforms")
+
+
 def known_entry(known, contract, target, variant=None, platform=None, case=None, integration=None):
-    """The fleet lock's known_failures entry for a target, as a dict (a plain string covers the whole target).
+    """The fleet lock's known_failures entry covering a run, as a dict (a plain string covers the whole target).
 
     An entry with integrations, variants, cases and/or platforms applies only to a run of one of
     those integrations, variants and input cases measured on one of those platforms; a run whose
-    platform is not known yet (it failed before measuring) is not covered."""
-    entry = known.get(f"{contract.split('/')[-1].removesuffix('-integration')}/{target}")
-    entry = {"issue": entry} if isinstance(entry, str) else entry
-    if entry and "integrations" in entry and integration not in entry["integrations"]:
-        return None
-    if entry and "variants" in entry and variant not in entry["variants"]:
-        return None
-    if entry and "cases" in entry and case not in entry["cases"]:
-        return None
-    if entry and "platforms" in entry and platform not in entry["platforms"]:
-        return None
-    return entry
+    platform is not known yet (it failed before measuring) is not covered. A list holds several
+    entries for one target (one per bug); they never cover the same run (overlapping_known_failures)."""
+    value = known.get(f"{contract.split('/')[-1].removesuffix('-integration')}/{target}")
+    this_run = {"integrations": integration, "variants": variant, "cases": case, "platforms": platform}
+    for entry in value if isinstance(value, list) else [value] if value else []:
+        entry = {"issue": entry} if isinstance(entry, str) else entry
+        if all(scope not in entry or this_run[scope] in entry[scope] for scope in KNOWN_SCOPES):
+            return entry
+    return None
+
+
+def overlapping_known_failures(known):
+    """The first two entries listed for one target that can cover the same run, as (key, issue, issue).
+
+    Two entries overlap unless some scope both declare shares no value: each run must name one
+    bug, and each entry's "remove it" must mean that its own bug is fixed."""
+    for key, entries in known.items():
+        for i, entry in enumerate(entries if isinstance(entries, list) else []):
+            for other in entries[:i]:
+                if all(s not in entry or s not in other or set(entry[s]) & set(other[s]) for s in KNOWN_SCOPES):
+                    return key, other["issue"], entry["issue"]
+    return None
 
 
 def input_cases(integration, where):
