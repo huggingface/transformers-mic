@@ -425,9 +425,9 @@
    "job": "https://github.com/huggingface/transformers/actions/runs/48698740890/job/149694770620",
    "model": "t5",
    "pr": "51973",
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/48750501344",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-10",
@@ -4826,14 +4826,14 @@
   "caught": 12,
   "duplicate": 6,
   "flaky": 2,
-  "missed": 3,
+  "missed": 4,
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
   "not-covered": 376,
   "not-reproduced": 11,
   "out-of-scope": 316,
-  "pending": 1,
+  "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [

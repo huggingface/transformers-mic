@@ -1638,6 +1638,18 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "51973#t5": {
+  "bad": "afce6bcd7d3fb29c43dbff1e20dfabc171c8f38c",
+  "commits": 1,
+  "contracts": [
+   "huggingface-mic/t5-small-mic"
+  ],
+  "failures": [],
+  "parent": "7278b7e1d0c0736a29b031aac2cfd7c72b92b025",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/48750501344",
+  "verdict": "missed",
+  "version": 9
+ },
  "51975#deepseek_vl_v2": {
   "verdict": "not-covered",
   "version": 9
