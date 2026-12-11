@@ -6428,6 +6428,33 @@
    "tests/exporters/test_quantization.py::OpenVINOQuantizationTest::test_nncf_torch_fx_openvino_5_ssm"
   ]
  },
+ "51973#t5": {
+  "bad_commit": "afce6bcd7d3fb29c43dbff1e20dfabc171c8f38c",
+  "culprit_files": [
+   "src/transformers/generation/utils.py"
+  ],
+  "date": "2026-12-11",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/48698740890/job/149694770620",
+  "mic": "missed",
+  "model": "t5",
+  "pr": "51973",
+  "tests": [
+   "tests/models/t5/test_modeling_t5.py::T5ModelIntegrationTests::test_summarization"
+  ]
+ },
+ "51975#deepseek_vl_v2": {
+  "bad_commit": "2462561dcf33ba5c234364c7ac79d9d237417a62",
+  "date": "2026-12-11",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/48698740890/job/149694767859",
+  "mic": "not-covered",
+  "model": "deepseek_vl_v2",
+  "pr": "51975",
+  "tests": [
+   "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_sdpa_can_dispatch_on_flash"
+  ]
+ },
  "sticky#albert#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -8186,6 +8213,18 @@
    "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
+ "sticky#glm_moe_dsa#2026-12-10": {
+  "date": "2026-12-10",
+  "day": 20797,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "glm_moe_dsa",
+  "run_id": "48698740890",
+  "signal": "torch.AcceleratorError",
+  "tests": [
+   "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_static_cache_no_recompile_with_smaller_length"
+  ]
+ },
  "sticky#glm_ocr#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -8824,6 +8863,19 @@
    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_text"
   ]
  },
+ "sticky#inkling2#2026-12-10": {
+  "date": "2026-12-10",
+  "day": 20797,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "inkling2",
+  "run_id": "48698740890",
+  "signal": "ValueError",
+  "tests": [
+   "tests/models/inkling2/test_modeling_inkling2.py::Inkling2TextModelTest::test_model_parallelism",
+   "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_model_parallelism"
+  ]
+ },
  "sticky#inkling2_loop#2026-12-08": {
   "date": "2026-12-08",
   "day": 20795,
@@ -8834,6 +8886,21 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopSmallModelIntegrationTest::test_small_model_integration_test_text"
+  ]
+ },
+ "sticky#inkling2_loop#2026-12-10": {
+  "date": "2026-12-10",
+  "day": 20797,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "inkling2_loop",
+  "run_id": "48698740890",
+  "signal": "ValueError",
+  "tests": [
+   "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopTextModelTest::test_model_parallel_beam_search",
+   "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopTextModelTest::test_model_parallelism",
+   "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopVisionText2TextModelTest::test_model_parallel_beam_search",
+   "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopVisionText2TextModelTest::test_model_parallelism"
   ]
  },
  "sticky#internvl#2026-11-02": {
@@ -11417,6 +11484,18 @@
    "tests/models/t5/test_modeling_t5.py::T5ModelTest::test_generate_compile_model_forward_fullgraph"
   ]
  },
+ "sticky#t5#2026-12-10": {
+  "date": "2026-12-10",
+  "day": 20797,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "t5",
+  "run_id": "48701344935",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/t5/test_modeling_t5.py::T5ModelIntegrationTests::test_summarization"
+  ]
+ },
  "sticky#t5gemma#2026-10-30": {
   "date": "2026-10-30",
   "day": 20756,
@@ -11647,6 +11726,18 @@
   "tests": [
    "tests/utils/test_cache_utils.py::CacheHardIntegrationTest::test_data_parallel_dynamic_cache",
    "tests/utils/test_modeling_utils.py::ModelUtilsTest::test_model_parallelism_gpt2"
+  ]
+ },
+ "sticky#utils#2026-11-24": {
+  "date": "2026-11-24",
+  "day": 20781,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "48698740890",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations"
   ]
  },
  "sticky#utils#2026-11-25": {

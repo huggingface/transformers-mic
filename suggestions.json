@@ -250,6 +250,12 @@
     "gpu_only": true,
     "integration": false,
     "test": "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_sdpa_can_dispatch_on_flash"
+   },
+   {
+    "date": "2026-12-10",
+    "gpu_only": true,
+    "integration": false,
+    "test": "tests/models/glm_moe_dsa/test_modeling_glm_moe_dsa.py::GlmMoeDsaModelTest::test_static_cache_no_recompile_with_smaller_length"
    }
   ],
   "glm_ocr": [
@@ -964,6 +970,20 @@
     "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
    }
   ],
+  "t5": [
+   {
+    "date": "2026-12-11",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/t5/test_modeling_t5.py::T5ModelIntegrationTests::test_summarization"
+   },
+   {
+    "date": "2026-12-10",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/t5/test_modeling_t5.py::T5ModelIntegrationTests::test_summarization"
+   }
+  ],
   "unlimited_ocr": [
    {
     "date": "2026-11-08",
@@ -1443,13 +1463,14 @@
    "checkpoint_source": "failing test",
    "integration": 2,
    "model": "inkling2",
-   "other": 1,
+   "other": 2,
    "shrinkable": false,
    "tests": [
     "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_image",
     "tests/models/inkling2/test_modeling_inkling2.py::Inkling2SmallModelIntegrationTest::test_small_model_integration_test_text",
     "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_dynamic",
-    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_static"
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2VisionText2TextModelTest::test_openvino_export_static",
+    "tests/models/inkling2/test_modeling_inkling2.py::Inkling2TextModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1507,7 +1528,7 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "utils",
-   "other": 7,
+   "other": 8,
    "shrinkable": false,
    "tests": [
     "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations",
@@ -1544,6 +1565,21 @@
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
+   ]
+  },
+  {
+   "checkpoint": "thinkingmachines/Inkling-2-Mini",
+   "checkpoint_source": "failing test",
+   "integration": 1,
+   "model": "inkling2_loop",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopSmallModelIntegrationTest::test_small_model_integration_test_text",
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopTextModelTest::test_model_parallel_beam_search",
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopTextModelTest::test_model_parallelism",
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopVisionText2TextModelTest::test_model_parallel_beam_search",
+    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopVisionText2TextModelTest::test_model_parallelism"
    ]
   },
   {
@@ -1606,17 +1642,6 @@
    "tests": [
     "tests/models/granite_speech_plus/test_modeling_granite_speech_plus.py::GraniteSpeechPlusForConditionalGenerationIntegrationTest::test_small_model_integration_test_batch",
     "tests/models/granite_speech_plus/test_modeling_granite_speech_plus.py::GraniteSpeechPlusForConditionalGenerationIntegrationTest::test_small_model_integration_test_single"
-   ]
-  },
-  {
-   "checkpoint": "thinkingmachines/Inkling-2-Mini",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "inkling2_loop",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/inkling2_loop/test_modeling_inkling2_loop.py::Inkling2LoopSmallModelIntegrationTest::test_small_model_integration_test_text"
    ]
   },
   {
@@ -1848,6 +1873,18 @@
    ]
   },
   {
+   "checkpoint": "deepseek-community/deepseek-vl2-tiny",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "deepseek_vl_v2",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_flex_attention_with_grads",
+    "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_sdpa_can_dispatch_on_flash"
+   ]
+  },
+  {
    "checkpoint": "AntonV/Dia-1.6B",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2038,17 +2075,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/deepseek_ocr2/test_image_processing_deepseek_ocr2.py::DeepseekOcr2ImageProcessingTest::test_backends_equivalence_batched"
-   ]
-  },
-  {
-   "checkpoint": "deepseek-community/deepseek-vl2-tiny",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "deepseek_vl_v2",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_flex_attention_with_grads"
    ]
   },
   {

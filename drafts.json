@@ -7,6 +7,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41626667719"
  },
+ "axk2": {
+  "checkpoint": "skt/A.X-K1",
+  "conclusion": null,
+  "dispatched_at": "2026-12-11T09:08:48Z",
+  "status": "queued"
+ },
  "bamba": {
   "checkpoint": "ibm-fms/Bamba-9B",
   "conclusion": "failure",
@@ -184,6 +190,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/43188275893"
  },
+ "hy_v4": {
+  "checkpoint": "tencent/Hy4-preview",
+  "conclusion": null,
+  "dispatched_at": "2026-12-11T09:08:48Z",
+  "status": "queued"
+ },
  "hyperclovax_vision_v2": {
   "checkpoint": "naver-hyperclovax/HyperCLOVAX-SEED-Think-32B",
   "conclusion": "success",
@@ -247,9 +259,11 @@
  },
  "minimax": {
   "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-10T09:10:38Z",
-  "status": "queued"
+  "run_id": 48511840908,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48511840908"
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
@@ -480,9 +494,11 @@
  },
  "zaya": {
   "checkpoint": "Zyphra/ZAYA1-8B",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-10T09:10:38Z",
-  "status": "queued"
+  "run_id": 48511846065,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48511846065"
  },
  "zoedepth": {
   "checkpoint": "Intel/zoedepth-nyu-kitti",

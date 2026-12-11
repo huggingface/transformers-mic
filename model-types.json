@@ -77,6 +77,7 @@
  "huggingface-mic/Unlimited-OCR-mic": "unlimited_ocr",
  "huggingface-mic/VibeVoice-1.5B-hf-mic": "vibevoice",
  "huggingface-mic/Voxtral-Mini-3B-2507-mic": "voxtral",
+ "huggingface-mic/Voxtral-Mini-4B-Realtime-2602-mic": "voxtral_realtime",
  "huggingface-mic/albert-base-v2-mic": "albert",
  "huggingface-mic/ast-finetuned-audioset-10-10-0.4593-mic": "audio-spectrogram-transformer",
  "huggingface-mic/audio-flamingo-3-hf-mic": "audioflamingo3",

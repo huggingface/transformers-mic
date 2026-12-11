@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-11",
+ "main": {
+  "failed": 112,
+  "now": {
+   "cases": 256,
+   "failing": 2,
+   "rate": 0.78125
+  },
+  "rate": 0.3981797497155859,
+  "total": 28128
+ },
+ "prs": {
+  "failed": 77,
+  "now": {
+   "cases": 12133,
+   "failing": 52,
+   "rate": 0.4285832028352427
+  },
+  "rate": 0.41264737406216506,
+  "total": 18660
+ },
+ "truncated": {
+  "main": [],
+  "prs": []
+ },
+ "window_days": 1
+}

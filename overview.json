@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 354,
+ "awaiting_verdict": 356,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,19 +15,19 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 303,
-  "false_positive_prs": 19,
-  "prs_not_their_fault": 314,
-  "prs_with_failure": 388
+  "false_positive_cases": 305,
+  "false_positive_prs": 21,
+  "prs_not_their_fault": 330,
+  "prs_with_failure": 407
  },
  "merged_gate": {
-  "blocked": 8,
+  "blocked": 5,
   "flags": {
    "false-positive": 0,
-   "real": 8,
+   "real": 5,
    "to-review": 0
   },
-  "merged": 591,
+  "merged": 585,
   "pending": 0,
   "rows": [
    {
@@ -101,61 +101,19 @@
     "still_broken": "no",
     "title": "Move GPT-J and CodeGen onto the attention interface with modular files",
     "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "Canary-1B-v2/canary-1b-v2-mic [bfloat16]"
-    ],
-    "failure": "Traceback (most recent call last):",
-    "flag": "real",
-    "merged": "2026-11-10",
-    "pr": "50587",
-    "run": "https://github.com/huggingface/transformers/actions/runs/42860518695",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "Revert \"Add `transcription` input arg to `apply_transcription_request ` (#49869)\"",
-    "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "MMGroundingDino/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic [bfloat16]"
-    ],
-    "failure": "logits_probe: max delta 1.28 over tolerance",
-    "flag": "real",
-    "merged": "2026-11-10",
-    "pr": "49886",
-    "run": "https://github.com/huggingface/transformers/actions/runs/42738314842",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "[serge] Fix 8 integration tests for model `grounding_dino` failing with `output_mismatch` (tensor values differ (6), oth",
-    "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "MiniMax-M3-MXFP8/MiniMax-M3-MXFP8-mic [bfloat16]"
-    ],
-    "failure": "logits_probe: max delta 0.00195 over tolerance",
-    "flag": "real",
-    "merged": "2026-11-10",
-    "pr": "50346",
-    "run": "https://github.com/huggingface/transformers/actions/runs/42737287203",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "Fix MiniMax-M3-VL packed vision attention isolation",
-    "why": "red on main after the merge"
    }
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-10",
-   "2026-12-10"
+   "2026-11-11",
+   "2026-12-11"
   ],
-  "with_red": 140
+  "with_red": 143
  },
  "missed": {
-  "awaiting_verdict": 54,
+  "awaiting_verdict": 56,
   "not_covered": 48,
-  "real_checkpoint": 56
+  "real_checkpoint": 58
  },
  "next": [
   {
@@ -208,25 +166,25 @@
   },
   {
    "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
-   "draft": "queued",
+   "draft": "failure",
    "model": "minimax",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/48511840908",
    "shrink": "",
    "shrinkable": true
   },
   {
    "checkpoint": "Zyphra/ZAYA1-8B",
-   "draft": "queued",
+   "draft": "failure",
    "model": "zaya",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/48511846065",
    "shrink": "",
    "shrinkable": true
   },
@@ -316,9 +274,9 @@
   },
   {
    "checkpoint": "skt/A.X-K1",
-   "draft": "",
+   "draft": "queued",
    "model": "axk2",
-   "next_batch": true,
+   "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
@@ -424,9 +382,9 @@
   },
   {
    "checkpoint": "tencent/Hy4-preview",
-   "draft": "",
+   "draft": "queued",
    "model": "hy_v4",
-   "next_batch": true,
+   "next_batch": false,
    "other": 1,
    "real_checkpoint": 0,
    "regressions": 1,
@@ -460,6 +418,39 @@
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-11",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/48698740890/job/149694770620",
+   "model": "t5",
+   "pr": "51973",
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "same regression as 51973#t5",
+   "integration": true,
+   "job": "",
+   "model": "t5",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "duplicate"
+  },
+  {
+   "date": "2026-12-10",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "glm_moe_dsa",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-09",
    "detail": "",
@@ -4833,20 +4824,20 @@
   "already-red": 10,
   "broken": 0,
   "caught": 12,
-  "duplicate": 5,
+  "duplicate": 6,
   "flaky": 2,
   "missed": 3,
   "model-added": 4,
   "no-code-change": 1,
   "not-a-regression": 8,
-  "not-covered": 372,
+  "not-covered": 376,
   "not-reproduced": 11,
-  "out-of-scope": 315,
-  "pending": 0,
+  "out-of-scope": 316,
+  "pending": 1,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-10"
+  "2026-12-11"
  ]
 }

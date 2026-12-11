@@ -13353,8 +13353,9 @@
   "key": "51767#huggingface-mic/gpt-neo-125m-mic|gpt-neo-125m-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20795,
+  "main_after_merge": "ok",
   "merged_at": "2026-12-08T20:41:20Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "51767",
   "pr_state": "merged",
   "pr_title": "GPT-Neo: apply the local attention window in every attention implementation",
@@ -13373,8 +13374,9 @@
   "key": "51776#huggingface-mic/bloomz-560m-mic|bloomz-560m-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20795,
+  "main_after_merge": "ok",
   "merged_at": "2026-12-08T21:41:11Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "51776",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 BLOOM: use the attention interface and support SDPA",
@@ -13420,6 +13422,66 @@
   "pr_title": "[loading] 3-level component->pattern->list collection and symmetric revert",
   "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48255634364%3A1&var-pr=51907&var-gh_run_id=48255634364",
+  "weights": "random"
+ },
+ "51979#huggingface-mic/mpnet-base-mic|mpnet-base-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/mpnet-base-mic|mpnet-base-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "89ba4cae218ab9332f59c5b219dc45d64db02183"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}\nanswer_logits: max delta 0.000977 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796919736.30787,
+  "first_seen": "2026-12-11",
+  "key": "51979#huggingface-mic/mpnet-base-mic|mpnet-base-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20798,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51979",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 MPNet: use the attention interface and support SDPA and flex attention",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48590917043%3A2&var-pr=51979&var-gh_run_id=48590917043",
+  "weights": "random"
+ },
+ "51992#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "d849933bf447677a6787a192803990ca9089fab3"
+  ],
+  "failure": "training.gradients: ['backbone_model.layers.0.self_attn.q_proj.weight', 'backbone_model.layers.0.mlp.down_proj.weight'] false",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1796955188.474176,
+  "first_seen": "2026-12-11",
+  "key": "51992#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20798,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51992",
+  "pr_state": "open",
+  "pr_title": "Support Cohere ASR v2 in the ASR pipeline",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48696250469%3A1&var-pr=51992&var-gh_run_id=48696250469",
+  "weights": "random"
+ },
+ "51997#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|": {
+  "case": "huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|",
+  "commits": [
+   "52bcc586c15bc9d3947aa3e14d43c52ca1d3ba41"
+  ],
+  "failure": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 372, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--switch-base-8-mic/snapshots/0e526fe25e757b51903d917",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1796971605.551923,
+  "first_seen": "2026-12-11",
+  "key": "51997#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20798,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "51997",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Switch Transformers: experts interface + fullgraph compile",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48730741996%3A2&var-pr=51997&var-gh_run_id=48730741996",
   "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {
