@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 356,
+ "awaiting_verdict": 357,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -11,14 +11,14 @@
   "fixed_by_push": 31,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
-  "real_checkpoint": 4
+  "real_checkpoint": 5
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 305,
-  "false_positive_prs": 21,
-  "prs_not_their_fault": 330,
-  "prs_with_failure": 407
+  "false_positive_cases": 306,
+  "false_positive_prs": 22,
+  "prs_not_their_fault": 334,
+  "prs_with_failure": 411
  },
  "merged_gate": {
   "blocked": 5,
@@ -27,7 +27,7 @@
    "real": 5,
    "to-review": 0
   },
-  "merged": 585,
+  "merged": 566,
   "pending": 0,
   "rows": [
    {
@@ -105,15 +105,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-11",
-   "2026-12-11"
+   "2026-11-13",
+   "2026-12-13"
   ],
-  "with_red": 143
+  "with_red": 133
  },
  "missed": {
-  "awaiting_verdict": 56,
-  "not_covered": 48,
-  "real_checkpoint": 58
+  "awaiting_verdict": 88,
+  "not_covered": 78,
+  "real_checkpoint": 90
  },
  "next": [
   {
@@ -129,6 +129,18 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "LGAI-EXAONE/EXAONE-4.0-32B",
+   "draft": "queued",
+   "model": "exaone4",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 2,
+   "regressions": 2,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "eustlb/pocket-tts",
    "draft": "failure",
    "model": "pocket_tts",
@@ -137,6 +149,30 @@
    "real_checkpoint": 2,
    "regressions": 2,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42192482634",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "kmhf/hf-moshika",
+   "draft": "failure",
+   "model": "moshi",
+   "next_batch": false,
+   "other": 8,
+   "real_checkpoint": 1,
+   "regressions": 9,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/41999673429",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "CohereLabs/command-a-plus-05-2026",
+   "draft": "failure",
+   "model": "cohere2_moe",
+   "next_batch": false,
+   "other": 1,
+   "real_checkpoint": 1,
+   "regressions": 2,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46387547089",
    "shrink": "",
    "shrinkable": true
   },
@@ -165,6 +201,78 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
+   "draft": "queued",
+   "model": "cohere2_vision",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
+   "draft": "",
+   "model": "deepseek_vl_hybrid",
+   "next_batch": true,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "google/efficientnet-b7",
+   "draft": "",
+   "model": "efficientnet",
+   "next_batch": true,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "LGAI-EXAONE/K-EXAONE-236B-A23B",
+   "draft": "",
+   "model": "exaone_moe",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "adept/fuyu-8b",
+   "draft": "",
+   "model": "fuyu",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "yoriis/JAIS2-IT-0.3",
+   "draft": "",
+   "model": "jais2",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "MiniMaxAI/MiniMax-Text-01-hf",
    "draft": "failure",
    "model": "minimax",
@@ -177,6 +285,54 @@
    "shrinkable": true
   },
   {
+   "checkpoint": "mistralai/Mistral-Small-4-119B-2603",
+   "draft": "",
+   "model": "mistral4",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "adept/persimmon-8b-base",
+   "draft": "",
+   "model": "persimmon",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "OpenGVLab/pvt_v2_b0",
+   "draft": "",
+   "model": "pvt_v2",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "facebook/regnet-y-040",
+   "draft": "",
+   "model": "regnet",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
    "checkpoint": "Zyphra/ZAYA1-8B",
    "draft": "failure",
    "model": "zaya",
@@ -185,18 +341,6 @@
    "real_checkpoint": 1,
    "regressions": 1,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/48511846065",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "kmhf/hf-moshika",
-   "draft": "failure",
-   "model": "moshi",
-   "next_batch": false,
-   "other": 7,
-   "real_checkpoint": 0,
-   "regressions": 7,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/41999673429",
    "shrink": "",
    "shrinkable": true
   },
@@ -261,163 +405,360 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "google/t5gemma-2-270m-270m",
-   "draft": "failure",
+   "checkpoint": null,
+   "draft": "not draftable",
    "model": "t5gemma2",
    "next_batch": false,
    "other": 3,
    "real_checkpoint": 0,
    "regressions": 3,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/43697338172",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "skt/A.X-K1",
-   "draft": "queued",
-   "model": "axk2",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
    "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "regisss/bridgetower-newyorker-a100-8x",
-   "draft": "failure",
-   "model": "bridgetower",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/41626675456",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "CohereLabs/command-a-plus-05-2026",
-   "draft": "failure",
-   "model": "cohere2_moe",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46387547089",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "CohereLabs/North-Micro-Vision-Instruct",
-   "draft": "failure",
-   "model": "cohere_compass",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/44052163204",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "nvidia/Cosmos3-Edge",
-   "draft": "failure",
-   "model": "cosmos3_edge",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/41964667193",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "descript/dac_16khz",
-   "draft": "failure",
-   "model": "dac",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/46847519476",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "tiiuae/falcon-mamba-7b",
-   "draft": "failure",
-   "model": "falcon_mamba",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47073055198",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "facebook/wmt19-en-ru",
-   "draft": "failure",
-   "model": "fsmt",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/41999677156",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "eustlb/higgs-audio-v2-generation-3B-base",
-   "draft": "failure",
-   "model": "higgs_audio_v2",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/43188275893",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "tencent/Hy4-preview",
-   "draft": "queued",
-   "model": "hy_v4",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
-   "draft": "failure",
-   "model": "mobilevitv2",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47303642823",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
-   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
-   "draft": "failure",
-   "model": "moonshine_streaming",
-   "next_batch": false,
-   "other": 1,
-   "real_checkpoint": 0,
-   "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/47073059038",
    "shrink": "",
    "shrinkable": true
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "starcoder2",
+   "pr": null,
+   "run": "",
+   "tests": 3,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "smollm3",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "recurrent_gemma",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "qwen3_moe",
+   "pr": null,
+   "run": "",
+   "tests": 4,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "phi3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "paligemma",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "paddleocr_vl",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "opt",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "mobilevit",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "mllama",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "mixtral",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "llama4",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "kimi_k25",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "granite",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gpt_bigcode",
+   "pr": null,
+   "run": "",
+   "tests": 6,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "glm4_moe_lite",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v4",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v32",
+   "pr": null,
+   "run": "",
+   "tests": 4,
+   "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "vipllava",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "videomae",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "seamless_m4t_v2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "qwen3_vl_moe",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "qwen2_moe",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "qwen2_5_vl",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "pvt",
+   "pr": null,
+   "run": "",
+   "tests": 3,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "idefics2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "diffusion_gemma",
+   "pr": null,
+   "run": "",
+   "tests": 4,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "clipseg",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "bloom",
+   "pr": null,
+   "run": "",
+   "tests": 3,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "blip",
+   "pr": null,
+   "run": "",
+   "tests": 3,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "big_bird",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
   {
    "date": "2026-12-11",
    "detail": "",
@@ -1490,10 +1831,65 @@
    "detail": "the daily CI did not fail it",
    "integration": true,
    "job": "",
+   "model": "smolvlm",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "qwen2_5_vl",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "qwen2_5_omni",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
    "model": "mistral3",
    "pr": null,
    "run": "",
    "tests": 1,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "llava",
+   "pr": null,
+   "run": "",
+   "tests": 4,
+   "verdict": "not-reproduced"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "the daily CI did not fail it",
+   "integration": true,
+   "job": "",
+   "model": "internvl",
+   "pr": null,
+   "run": "",
+   "tests": 2,
    "verdict": "not-reproduced"
   },
   {
@@ -1589,6 +1985,17 @@
    "detail": "",
    "integration": false,
    "job": "",
+   "model": "owlv2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-19",
+   "detail": "",
+   "integration": false,
+   "job": "",
    "model": "ernie",
    "pr": null,
    "run": "",
@@ -1641,6 +2048,17 @@
   },
   {
    "date": "2026-11-18",
+   "detail": "same regression as 50736#lfm2_vl",
+   "integration": true,
+   "job": "",
+   "model": "lfm2_vl",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "duplicate"
+  },
+  {
+   "date": "2026-11-18",
    "detail": "the bisected commit does not touch the model or shared code",
    "integration": true,
    "job": "https://github.com/huggingface/transformers/actions/runs/44223104843/job/134611200579",
@@ -1653,6 +2071,17 @@
   {
    "date": "2026-11-17",
    "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "swinv2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-17",
+   "detail": "",
    "integration": false,
    "job": "",
    "model": "paligemma",
@@ -1660,6 +2089,28 @@
    "run": "",
    "tests": 1,
    "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-17",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "owlvit",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-17",
+   "detail": "the daily CI failed it the day before too",
+   "integration": true,
+   "job": "",
+   "model": "oneformer",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "already-failing"
   },
   {
    "date": "2026-11-17",
@@ -1725,6 +2176,17 @@
    "pr": null,
    "run": "",
    "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-15",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
    "verdict": "out-of-scope"
   },
   {
@@ -4820,24 +5282,24 @@
   }
  ],
  "replay": {
-  "already-failing": 10,
+  "already-failing": 11,
   "already-red": 10,
   "broken": 0,
   "caught": 12,
-  "duplicate": 6,
+  "duplicate": 7,
   "flaky": 2,
   "missed": 4,
   "model-added": 4,
-  "no-code-change": 1,
+  "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 376,
-  "not-reproduced": 11,
-  "out-of-scope": 316,
+  "not-covered": 421,
+  "not-reproduced": 23,
+  "out-of-scope": 336,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-11"
+  "2026-12-13"
  ]
 }

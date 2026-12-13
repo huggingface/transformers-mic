@@ -1755,6 +1755,11 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#big_bird#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#bigbird_pegasus#2026-10-30": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1767,11 +1772,24 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#blip#2026-12-12": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#blip_2#2026-11-05": {
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#bloom#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#blt#2026-10-30": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#blt#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1795,6 +1813,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#cli#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#clip#2026-11-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1811,11 +1833,23 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#clipseg#2026-12-12": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#cohere#2026-10-17": {
   "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#cohere2_moe#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#cohere2_moe#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#cohere2_vision#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -1879,6 +1913,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#data2vec#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#deepseek_ocr2#2026-10-24": {
   "verdict": "not-covered",
   "version": 9
@@ -1911,6 +1949,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v3#2026-11-15": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "verdict": "out-of-scope",
   "version": 9
@@ -1919,12 +1961,32 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v32#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
+  "version": 9
+ },
  "sticky#deepseek_v4#2026-12-04": {
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v4#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#deepseek_vl_hybrid#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#dia#2026-10-30": {
   "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#diffusion_gemma#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
   "version": 9
  },
  "sticky#distilbert#2026-11-11": {
@@ -1944,6 +2006,10 @@
   "version": 9
  },
  "sticky#edgetam#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#efficientnet#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2019,6 +2085,18 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#exaone4#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#exaone4#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#exaone_moe#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#exporters#2026-12-02": {
   "verdict": "not-covered",
   "version": 9
@@ -2072,6 +2150,10 @@
   "version": 9
  },
  "sticky#fsmt#2026-10-30": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#fuyu#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2165,6 +2247,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#generation#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#glm4#2026-10-07": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2194,6 +2280,10 @@
   "version": 9
  },
  "sticky#glm4_moe_lite#2026-10-30": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#glm4_moe_lite#2026-12-13": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2258,6 +2348,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#gpt_bigcode#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#gpt_neo#2026-12-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2266,15 +2360,34 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#gpt_sw3#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#gradium_phonon_tts#2026-10-21": {
   "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#granite#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
   "version": 9
  },
  "sticky#granite_speech5#2026-10-22": {
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#granite_speech5#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#granite_speech_plus#2026-10-22": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#granite_speech_plus#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2325,6 +2438,10 @@
   "version": 9
  },
  "sticky#higgs_audio_v2#2026-11-11": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#hrm_text#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2444,11 +2561,23 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#idefics2#2026-12-12": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#inkling#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#inkling2#2026-11-13": {
   "verdict": "not-covered",
   "version": 9
  },
  "sticky#inkling2#2026-12-10": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#inkling2#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2467,6 +2596,15 @@
  },
  "sticky#internvl#2026-11-13": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#internvl#2026-11-25": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#jais2#2026-12-13": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#jamba#2026-12-01": {
@@ -2508,6 +2646,13 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#kimi_k25#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
+  "version": 9
+ },
  "sticky#kimi_linear#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -2544,6 +2689,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#layoutlmv2#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#layoutlmv3#2026-10-13": {
   "verdict": "not-covered",
   "version": 9
@@ -2572,6 +2721,11 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#lfm2_vl#2026-11-18": {
+  "reason": "same regression as 50736#lfm2_vl",
+  "verdict": "duplicate",
+  "version": 9
+ },
  "sticky#lfm3#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -2597,6 +2751,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#llama4#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#llava#2026-11-02": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2617,7 +2775,16 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#llava#2026-11-25": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#longcat_flash#2026-11-24": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#longcat_flash#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2670,6 +2837,10 @@
   "version": 9
  },
  "sticky#mamba2#2026-12-03": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#mamba2#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2753,6 +2924,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#ministral#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#mistral#2026-11-29": {
   "reason": "upstream's bisect saw its tests pass and fail on the same commit",
   "verdict": "flaky",
@@ -2795,6 +2970,10 @@
   "verdict": "not-reproduced",
   "version": 9
  },
+ "sticky#mistral4#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#mixtral#2026-10-07": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2819,12 +2998,31 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#mixtral#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
+  "version": 9
+ },
+ "sticky#mlcd#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#mllama#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#mm_grounding_dino#2026-10-17": {
   "reason": "the daily CI failed it the day before too",
   "verdict": "already-failing",
   "version": 9
  },
  "sticky#mm_grounding_dino#2026-12-01": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#mobilevit#2026-12-13": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2868,6 +3066,14 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#moshi#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#moshi#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#mt5#2026-10-30": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2877,6 +3083,14 @@
   "version": 9
  },
  "sticky#musicgen#2026-11-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#musicgen#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#musicgen_melody#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2925,6 +3139,10 @@
   "version": 9
  },
  "sticky#nemotron_h_omni#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#nllb_moe#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -2986,7 +3204,16 @@
   "verdict": "already-failing",
   "version": 9
  },
+ "sticky#oneformer#2026-11-17": {
+  "reason": "the daily CI failed it the day before too",
+  "verdict": "already-failing",
+  "version": 9
+ },
  "sticky#openai_privacy_filter#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#opt#2026-12-13": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2998,11 +3225,27 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#owlv2#2026-11-19": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#owlvit#2026-11-08": {
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#owlvit#2026-11-17": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#paddleocr_vl#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#paligemma#2026-11-17": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#paligemma#2026-12-13": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3026,11 +3269,23 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#pe_audio_video#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#pe_video#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#pe_video#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#peft_integration#2026-11-20": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#peft_integration#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3046,6 +3301,17 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#persimmon#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#phi3#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
+  "version": 9
+ },
  "sticky#pi0#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
@@ -3055,6 +3321,10 @@
   "version": 9
  },
  "sticky#pi05#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#pipeline_parallel#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3082,6 +3352,15 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#pvt#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#pvt_v2#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#qianfan_ocr#2026-11-06": {
   "reason": "same regression as 49976#qianfan_ocr",
   "verdict": "duplicate",
@@ -3095,12 +3374,31 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen2_5_omni#2026-11-25": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#qwen2_5_vl#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen2_5_vl#2026-11-25": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#qwen2_5_vl#2026-12-12": {
   "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#qwen2_audio#2026-11-13": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#qwen2_moe#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
   "version": 9
  },
  "sticky#qwen3_5#2026-10-12": {
@@ -3156,6 +3454,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen3_moe#2026-12-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#qwen3_next#2026-11-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3172,6 +3474,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#qwen3_omni_moe#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#qwen3_vl_moe#2026-12-08": {
   "bad": "4d3c8dcf9064055d92f5ff36b6b5e25706cb79c0",
   "commits": 32,
@@ -3182,6 +3488,10 @@
   "parent": "de0b9ea10c6c6f15c4930a55f7649c9cec1cae87",
   "run": "https://github.com/huggingface/transformers-mic/actions/runs/48025348688",
   "verdict": "missed",
+  "version": 9
+ },
+ "sticky#qwen3_vl_moe#2026-12-12": {
+  "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#qwen4#2026-12-08": {
@@ -3208,7 +3518,22 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#recurrent_gemma#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
+  "version": 9
+ },
  "sticky#reformer#2026-10-07": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#reformer#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#regnet#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3225,6 +3550,10 @@
   "version": 9
  },
  "sticky#roberta_prelayernorm#2026-11-18": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#sam#2026-12-12": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3248,12 +3577,24 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#seamless_m4t_v2#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#seggpt#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
  },
  "sticky#shieldgemma2#2026-10-07": {
   "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#smollm3#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
   "version": 9
  },
  "sticky#smolvlm#2026-11-02": {
@@ -3265,12 +3606,24 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#smolvlm#2026-11-25": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
  "sticky#speech_to_text#2026-10-30": {
   "verdict": "not-covered",
   "version": 9
  },
  "sticky#speecht5#2026-10-30": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#starcoder2#2026-12-13": {
+  "bad": "3924b12e5eb50c905ddbca311c829b31e8b2707b",
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "reason": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
+  "verdict": "no-code-change",
   "version": 9
  },
  "sticky#swin#2026-10-15": {
@@ -3298,6 +3651,10 @@
   "version": 9
  },
  "sticky#swinv2#2026-11-14": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#swinv2#2026-11-17": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3410,7 +3767,24 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#utils#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#videomae#2026-12-12": {
+  "reason": "the daily CI did not fail it",
+  "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#vilt#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#vipllava#2026-11-07": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#vipllava#2026-12-12": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3431,6 +3805,10 @@
   "version": 9
  },
  "sticky#wav2vec2_bert#2026-10-22": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#wav2vec2_bert#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3475,6 +3853,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#xglm#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#xlnet#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
@@ -3500,6 +3882,10 @@
   "version": 9
  },
  "sticky#xmod#2026-11-19": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#zamba#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },

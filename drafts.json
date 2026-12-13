@@ -9,9 +9,11 @@
  },
  "axk2": {
   "checkpoint": "skt/A.X-K1",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-11T09:08:48Z",
-  "status": "queued"
+  "run_id": 48751313214,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48751313214"
  },
  "bamba": {
   "checkpoint": "ibm-fms/Bamba-9B",
@@ -63,6 +65,12 @@
   "run_id": 46387547089,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/46387547089"
+ },
+ "cohere2_vision": {
+  "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
+  "conclusion": null,
+  "dispatched_at": "2026-12-13T09:05:27Z",
+  "status": "queued"
  },
  "cohere_compass": {
   "checkpoint": "CohereLabs/North-Micro-Vision-Instruct",
@@ -122,6 +130,12 @@
   "shrink": "shrink/42465698230/shrink-ERNIE-4.5-21B-A3B-PT-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/42465698230"
+ },
+ "exaone4": {
+  "checkpoint": "LGAI-EXAONE/EXAONE-4.0-32B",
+  "conclusion": null,
+  "dispatched_at": "2026-12-13T09:05:27Z",
+  "status": "queued"
  },
  "falcon_mamba": {
   "checkpoint": "tiiuae/falcon-mamba-7b",
@@ -192,9 +206,11 @@
  },
  "hy_v4": {
   "checkpoint": "tencent/Hy4-preview",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-11T09:08:48Z",
-  "status": "queued"
+  "run_id": 48751317334,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/48751317334"
  },
  "hyperclovax_vision_v2": {
   "checkpoint": "naver-hyperclovax/HyperCLOVAX-SEED-Think-32B",
