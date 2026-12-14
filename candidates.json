@@ -11640,7 +11640,8 @@
  "50921#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "000f9f83258a61d27bbfcee24880ec812dc384a2"
+   "000f9f83258a61d27bbfcee24880ec812dc384a2",
+   "3acf8d556f65ac8c57e9df1ac978fc345c2521a1"
   ],
   "failure": "training.gradients: ['backbone_model.layers.0.self_attn.q_proj.weight', 'backbone_model.layers.0.mlp.down_proj.weight'] false",
   "failure_kind": "Baseline assertion",
@@ -11648,12 +11649,13 @@
   "first_seen": "2026-12-08",
   "key": "50921#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20795,
+  "last_seen": 20801,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "fixed-by-push",
   "pr": "50921",
   "pr_state": "open",
   "pr_title": "Add GS1 decision model support",
+  "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47849979859%3A2&var-pr=50921&var-gh_run_id=47849979859",
   "weights": "random"
  },
@@ -13468,7 +13470,8 @@
  "51997#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|": {
   "case": "huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|",
   "commits": [
-   "52bcc586c15bc9d3947aa3e14d43c52ca1d3ba41"
+   "52bcc586c15bc9d3947aa3e14d43c52ca1d3ba41",
+   "1bfb07bce8ff78ba7c3b21e45374cea74b3970c4"
   ],
   "failure": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 372, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--switch-base-8-mic/snapshots/0e526fe25e757b51903d917",
   "failure_kind": "Runtime traceback",
@@ -13476,7 +13479,7 @@
   "first_seen": "2026-12-11",
   "key": "51997#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|",
   "kind": "fixture",
-  "last_seen": 20798,
+  "last_seen": 20801,
   "merged_at": null,
   "outcome": "open",
   "pr": "51997",

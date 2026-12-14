@@ -120,6 +120,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+   },
+   {
+    "date": "2026-11-17",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
    }
   ],
   "deepseek_v32": [
@@ -1341,8 +1347,8 @@
    "other": 0,
    "shrinkable": true,
    "tests": [
-    "tests/models/exaone4/test_modeling_exaone4.py::Exaone4IntegrationTest::test_model_logits",
-    "tests/models/exaone4/test_modeling_exaone4.py::Exaone4IntegrationTest::test_model_generation_long_flash"
+    "tests/models/exaone4/test_modeling_exaone4.py::Exaone4IntegrationTest::test_model_generation_long_flash",
+    "tests/models/exaone4/test_modeling_exaone4.py::Exaone4IntegrationTest::test_model_logits"
    ]
   },
   {
@@ -1370,8 +1376,8 @@
    "tests": [
     "tests/models/moshi/test_modeling_moshi.py::MoshiDecoderTest::test_flash_attention_2_padding_matches_padding_free_with_position_ids",
     "tests/models/moshi/test_modeling_moshi.py::MoshiTest::test_model_parallelism",
-    "tests/models/moshi/test_modeling_moshi.py::MoshiIntegrationTests::test_moshika_greedy_unconditional_fp16",
-    "tests/models/moshi/test_modeling_moshi.py::MoshiTest::test_flash_attn_2_fp32_ln"
+    "tests/models/moshi/test_modeling_moshi.py::MoshiTest::test_flash_attn_2_fp32_ln",
+    "tests/models/moshi/test_modeling_moshi.py::MoshiIntegrationTests::test_moshika_greedy_unconditional_fp16"
    ]
   },
   {

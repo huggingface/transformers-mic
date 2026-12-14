@@ -68,9 +68,11 @@
  },
  "cohere2_vision": {
   "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-13T09:05:27Z",
-  "status": "queued"
+  "run_id": 49090654294,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49090654294"
  },
  "cohere_compass": {
   "checkpoint": "CohereLabs/North-Micro-Vision-Instruct",
@@ -104,6 +106,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/46847519476"
  },
+ "deepseek_vl_hybrid": {
+  "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
+  "conclusion": null,
+  "dispatched_at": "2026-12-14T09:07:10Z",
+  "status": "queued"
+ },
  "diffllama": {
   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
   "conclusion": "success",
@@ -112,6 +120,12 @@
   "shrink": "shrink/47303639353/shrink-DiffLlama-0.3B-handcut-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/47303639353"
+ },
+ "efficientnet": {
+  "checkpoint": "google/efficientnet-b7",
+  "conclusion": null,
+  "dispatched_at": "2026-12-14T09:07:10Z",
+  "status": "queued"
  },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
@@ -133,9 +147,11 @@
  },
  "exaone4": {
   "checkpoint": "LGAI-EXAONE/EXAONE-4.0-32B",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-13T09:05:27Z",
-  "status": "queued"
+  "run_id": 49090652300,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49090652300"
  },
  "falcon_mamba": {
   "checkpoint": "tiiuae/falcon-mamba-7b",

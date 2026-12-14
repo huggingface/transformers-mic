@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 357,
+ "awaiting_verdict": 358,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -8,7 +8,7 @@
   ]
  },
  "caught": {
-  "fixed_by_push": 31,
+  "fixed_by_push": 32,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
   "real_checkpoint": 5
@@ -17,8 +17,8 @@
  "false_alarms": {
   "false_positive_cases": 306,
   "false_positive_prs": 22,
-  "prs_not_their_fault": 334,
-  "prs_with_failure": 411
+  "prs_not_their_fault": 338,
+  "prs_with_failure": 415
  },
  "merged_gate": {
   "blocked": 5,
@@ -27,7 +27,7 @@
    "real": 5,
    "to-review": 0
   },
-  "merged": 566,
+  "merged": 562,
   "pending": 0,
   "rows": [
    {
@@ -105,15 +105,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-13",
-   "2026-12-13"
+   "2026-11-14",
+   "2026-12-14"
   ],
-  "with_red": 133
+  "with_red": 135
  },
  "missed": {
-  "awaiting_verdict": 88,
+  "awaiting_verdict": 89,
   "not_covered": 78,
-  "real_checkpoint": 90
+  "real_checkpoint": 91
  },
  "next": [
   {
@@ -130,13 +130,13 @@
   },
   {
    "checkpoint": "LGAI-EXAONE/EXAONE-4.0-32B",
-   "draft": "queued",
+   "draft": "failure",
    "model": "exaone4",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 2,
    "regressions": 2,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49090652300",
    "shrink": "",
    "shrinkable": true
   },
@@ -202,8 +202,20 @@
   },
   {
    "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
-   "draft": "queued",
+   "draft": "failure",
    "model": "cohere2_vision",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49090654294",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
+   "draft": "queued",
+   "model": "deepseek_vl_hybrid",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
@@ -213,22 +225,10 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
-   "draft": "",
-   "model": "deepseek_vl_hybrid",
-   "next_batch": true,
-   "other": 0,
-   "real_checkpoint": 1,
-   "regressions": 1,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
-  },
-  {
    "checkpoint": "google/efficientnet-b7",
-   "draft": "",
+   "draft": "queued",
    "model": "efficientnet",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -240,7 +240,7 @@
    "checkpoint": "LGAI-EXAONE/K-EXAONE-236B-A23B",
    "draft": "",
    "model": "exaone_moe",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -252,7 +252,7 @@
    "checkpoint": "adept/fuyu-8b",
    "draft": "",
    "model": "fuyu",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -2151,6 +2151,17 @@
    "integration": false,
    "job": "",
    "model": "electra",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-17",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v3",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5294,12 +5305,12 @@
   "not-a-regression": 8,
   "not-covered": 421,
   "not-reproduced": 23,
-  "out-of-scope": 336,
+  "out-of-scope": 337,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-13"
+  "2026-12-14"
  ]
 }
