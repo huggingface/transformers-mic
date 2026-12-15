@@ -1198,6 +1198,12 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
+   },
+   {
+    "date": "2026-11-17",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
    }
   ],
   "swinv2": [
@@ -1566,7 +1572,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "layoutlmv3",
-   "other": 5,
+   "other": 6,
    "shrinkable": true,
    "tests": [
     "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"

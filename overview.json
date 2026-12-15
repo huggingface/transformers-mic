@@ -17,8 +17,8 @@
  "false_alarms": {
   "false_positive_cases": 306,
   "false_positive_prs": 22,
-  "prs_not_their_fault": 338,
-  "prs_with_failure": 415
+  "prs_not_their_fault": 353,
+  "prs_with_failure": 430
  },
  "merged_gate": {
   "blocked": 5,
@@ -27,7 +27,7 @@
    "real": 5,
    "to-review": 0
   },
-  "merged": 562,
+  "merged": 576,
   "pending": 0,
   "rows": [
    {
@@ -105,10 +105,10 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-14",
-   "2026-12-14"
+   "2026-11-15",
+   "2026-12-15"
   ],
-  "with_red": 135
+  "with_red": 143
  },
  "missed": {
   "awaiting_verdict": 89,
@@ -214,33 +214,33 @@
   },
   {
    "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
-   "draft": "queued",
+   "draft": "failure",
    "model": "deepseek_vl_hybrid",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49250804876",
    "shrink": "",
    "shrinkable": true
   },
   {
    "checkpoint": "google/efficientnet-b7",
-   "draft": "queued",
+   "draft": "failure",
    "model": "efficientnet",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49250808937",
    "shrink": "",
    "shrinkable": true
   },
   {
    "checkpoint": "LGAI-EXAONE/K-EXAONE-236B-A23B",
-   "draft": "",
+   "draft": "queued",
    "model": "exaone_moe",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -250,9 +250,9 @@
   },
   {
    "checkpoint": "adept/fuyu-8b",
-   "draft": "",
+   "draft": "queued",
    "model": "fuyu",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -264,7 +264,7 @@
    "checkpoint": "yoriis/JAIS2-IT-0.3",
    "draft": "",
    "model": "jais2",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -288,7 +288,7 @@
    "checkpoint": "mistralai/Mistral-Small-4-119B-2603",
    "draft": "",
    "model": "mistral4",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -349,9 +349,9 @@
    "draft": "failure",
    "model": "layoutlmv3",
    "next_batch": false,
-   "other": 5,
+   "other": 6,
    "real_checkpoint": 0,
-   "regressions": 5,
+   "regressions": 6,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418",
    "shrink": "",
    "shrinkable": true
@@ -2074,6 +2074,17 @@
    "integration": true,
    "job": "",
    "model": "swinv2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-17",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "swin",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5303,14 +5314,14 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 421,
+  "not-covered": 422,
   "not-reproduced": 23,
-  "out-of-scope": 337,
+  "out-of-scope": 338,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-14"
+  "2026-12-15"
  ]
 }

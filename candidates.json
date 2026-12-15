@@ -13439,10 +13439,10 @@
   "key": "51979#huggingface-mic/mpnet-base-mic|mpnet-base-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20798,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-14T21:34:32Z",
+  "outcome": "merged-watching",
   "pr": "51979",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "\ud83d\udea8 MPNet: use the attention interface and support SDPA and flex attention",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48590917043%3A2&var-pr=51979&var-gh_run_id=48590917043",
   "weights": "random"

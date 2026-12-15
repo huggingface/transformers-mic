@@ -108,9 +108,11 @@
  },
  "deepseek_vl_hybrid": {
   "checkpoint": "deepseek-community/deepseek-vl-7b-chat",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-14T09:07:10Z",
-  "status": "queued"
+  "run_id": 49250804876,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49250804876"
  },
  "diffllama": {
   "checkpoint": "kajuma/DiffLlama-0.3B-handcut",
@@ -123,9 +125,11 @@
  },
  "efficientnet": {
   "checkpoint": "google/efficientnet-b7",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-14T09:07:10Z",
-  "status": "queued"
+  "run_id": 49250808937,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49250808937"
  },
  "ernie": {
   "checkpoint": "nghuyong/ernie-3.0-base-zh",
@@ -152,6 +156,12 @@
   "run_id": 49090652300,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/49090652300"
+ },
+ "exaone_moe": {
+  "checkpoint": "LGAI-EXAONE/K-EXAONE-236B-A23B",
+  "conclusion": null,
+  "dispatched_at": "2026-12-15T09:05:38Z",
+  "status": "queued"
  },
  "falcon_mamba": {
   "checkpoint": "tiiuae/falcon-mamba-7b",
@@ -186,6 +196,12 @@
   "run_id": 41999677156,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41999677156"
+ },
+ "fuyu": {
+  "checkpoint": "adept/fuyu-8b",
+  "conclusion": null,
+  "dispatched_at": "2026-12-15T09:05:38Z",
+  "status": "queued"
  },
  "glm4v_moe": {
   "checkpoint": "zai-org/GLM-4.5V",

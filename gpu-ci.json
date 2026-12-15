@@ -9667,6 +9667,18 @@
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
   ]
  },
+ "sticky#layoutlmv3#2026-11-27": {
+  "date": "2026-11-27",
+  "day": 20784,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "layoutlmv3",
+  "run_id": "49447332824",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
  "sticky#lfm2#2026-12-03": {
   "date": "2026-12-03",
   "day": 20790,
@@ -12371,6 +12383,18 @@
   "mic": "green-on-main",
   "model": "swin",
   "run_id": "42945525063",
+  "signal": "Failed",
+  "tests": [
+   "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
+  ]
+ },
+ "sticky#swin#2026-11-17": {
+  "date": "2026-11-17",
+  "day": 20774,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "swin",
+  "run_id": "49447332824",
   "signal": "Failed",
   "tests": [
    "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
