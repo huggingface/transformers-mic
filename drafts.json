@@ -159,9 +159,11 @@
  },
  "exaone_moe": {
   "checkpoint": "LGAI-EXAONE/K-EXAONE-236B-A23B",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-15T09:05:38Z",
-  "status": "queued"
+  "run_id": 49503975178,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49503975178"
  },
  "falcon_mamba": {
   "checkpoint": "tiiuae/falcon-mamba-7b",
@@ -199,9 +201,11 @@
  },
  "fuyu": {
   "checkpoint": "adept/fuyu-8b",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-15T09:05:38Z",
-  "status": "queued"
+  "run_id": 49503979059,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49503979059"
  },
  "glm4v_moe": {
   "checkpoint": "zai-org/GLM-4.5V",
@@ -262,6 +266,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/45361895713"
  },
+ "jais2": {
+  "checkpoint": "yoriis/JAIS2-IT-0.3",
+  "conclusion": null,
+  "dispatched_at": "2026-12-16T09:06:51Z",
+  "status": "queued"
+ },
  "jetmoe": {
   "checkpoint": "jetmoe/jetmoe-8b",
   "conclusion": "failure",
@@ -312,6 +322,12 @@
   "run_id": 48511840908,
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/48511840908"
+ },
+ "mistral4": {
+  "checkpoint": "mistralai/Mistral-Small-4-119B-2603",
+  "conclusion": null,
+  "dispatched_at": "2026-12-16T09:06:51Z",
+  "status": "queued"
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",

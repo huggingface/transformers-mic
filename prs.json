@@ -79,6 +79,11 @@
   "merged_at": null,
   "state": "open"
  },
+ "48461": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
  "48566": {
   "closed_at": null,
   "merged_at": null,
@@ -95,6 +100,11 @@
   "state": "open"
  },
  "49089": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "49107": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"
@@ -905,6 +915,11 @@
   "state": "open"
  },
  "50537": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "50542": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"
@@ -1799,6 +1814,11 @@
   "merged_at": null,
   "state": "open"
  },
+ "51834": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
  "51836": {
   "closed_at": null,
   "merged_at": null,
@@ -1994,12 +2014,27 @@
   "merged_at": null,
   "state": "open"
  },
+ "52015": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52017": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
  "52018": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"
  },
  "52019": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52029": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"
@@ -2065,6 +2100,36 @@
   "state": "open"
  },
  "52099": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52106": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52109": {
+  "closed_at": "2026-12-16T09:03:04Z",
+  "merged_at": "2026-12-16T09:03:04Z",
+  "state": "merged"
+ },
+ "52112": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52114": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52116": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
+ },
+ "52120": {
   "closed_at": null,
   "merged_at": null,
   "state": "open"

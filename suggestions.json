@@ -126,6 +126,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+   },
+   {
+    "date": "2026-11-25",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
    }
   ],
   "deepseek_v32": [
@@ -870,6 +876,12 @@
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
    },
    {
+    "date": "2026-11-21",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
+   },
+   {
     "date": "2026-10-20",
     "gpu_only": false,
     "integration": true,
@@ -907,6 +919,12 @@
    },
    {
     "date": "2026-11-17",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+   },
+   {
+    "date": "2026-11-21",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
@@ -1204,6 +1222,12 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
+   },
+   {
+    "date": "2026-11-30",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
    }
   ],
   "swinv2": [
@@ -1239,6 +1263,12 @@
    },
    {
     "date": "2026-11-17",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+   },
+   {
+    "date": "2026-12-07",
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
@@ -1940,6 +1970,21 @@
    ]
   },
   {
+   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
+   "checkpoint_source": "failing test",
+   "integration": 2,
+   "model": "minicpmv4_7",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic",
+    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation"
+   ]
+  },
+  {
    "checkpoint": "meituan-longcat/LongCat-Flash-Chat",
    "checkpoint_source": "failing test",
    "integration": 2,
@@ -2054,20 +2099,6 @@
     "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion_private",
     "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_conversion_private",
     "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion"
-   ]
-  },
-  {
-   "checkpoint": "openbmb/MiniCPM-V-4.7-1B",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "minicpmv4_7",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed",
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
-    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -2415,6 +2446,18 @@
    ]
   },
   {
+   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "omniasr_ctc",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+   ]
+  },
+  {
    "checkpoint": "andreasmadsen/efficient_mlm_m0.40",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2508,18 +2551,6 @@
     "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_bin",
     "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_disk_offload_safetensors",
     "tests/models/molmo3/test_modeling_molmo3.py::Molmo3ModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "omniasr_ctc",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
    ]
   },
   {

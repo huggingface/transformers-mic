@@ -13459,10 +13459,10 @@
   "key": "51992#huggingface-mic/csm-1b-mic|csm-1b-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20798,
-  "merged_at": null,
-  "outcome": "open",
+  "merged_at": "2026-12-15T14:32:23Z",
+  "outcome": "merged-watching",
   "pr": "51992",
-  "pr_state": "open",
+  "pr_state": "merged",
   "pr_title": "Support Cohere ASR v2 in the ASR pipeline",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48696250469%3A1&var-pr=51992&var-gh_run_id=48696250469",
   "weights": "random"
@@ -13487,6 +13487,66 @@
   "pr_title": "\ud83d\udea8 Switch Transformers: experts interface + fullgraph compile",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=48730741996%3A2&var-pr=51997&var-gh_run_id=48730741996",
   "weights": "random"
+ },
+ "52114#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "adf2ffacaa753bd215188318714bb281c18cd87b"
+  ],
+  "failure": "training.loss: max delta 0.0266 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797354112.356312,
+  "first_seen": "2026-12-16",
+  "key": "52114#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20803,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52114",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49596077501%3A1&var-pr=52114&var-gh_run_id=49596077501",
+  "weights": "random"
+ },
+ "52114#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "adf2ffacaa753bd215188318714bb281c18cd87b"
+  ],
+  "failure": "training.loss: max delta 0.0075 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797354112.356312,
+  "first_seen": "2026-12-16",
+  "key": "52114#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20803,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52114",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49596077501%3A1&var-pr=52114&var-gh_run_id=49596077501",
+  "weights": "random"
+ },
+ "52116#huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "ba7cbf2d7b5241d0780f3b75d44128ae2b396c93"
+  ],
+  "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797363033.826314,
+  "first_seen": "2026-12-16",
+  "key": "52116#huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20803,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52116",
+  "pr_state": "open",
+  "pr_title": "\ud83d\udea8 DeBERTa-v2: use the attention interface and support SDPA and flex attention",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49627200279%3A2&var-pr=52116&var-gh_run_id=49627200279",
+  "weights": "overfit"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16",

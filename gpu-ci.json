@@ -6455,6 +6455,19 @@
    "tests/models/deepseek_vl_v2/test_modeling_deepseek_vl_v2.py::DeepseekVLV2ModelTest::test_sdpa_can_dispatch_on_flash"
   ]
  },
+ "52100#minicpmv4_7": {
+  "bad_commit": "74b176d73f676e79b6b80fd240b16543898e43af",
+  "date": "2026-12-16",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/49700923395/job/153105582717",
+  "mic": "not-covered",
+  "model": "minicpmv4_7",
+  "pr": "52100",
+  "tests": [
+   "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation",
+   "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed"
+  ]
+ },
  "sticky#albert#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -7390,6 +7403,18 @@
   "mic": "green-on-main",
   "model": "deepseek_v3",
   "run_id": "49199025211",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+  ]
+ },
+ "sticky#deepseek_v3#2026-11-25": {
+  "date": "2026-11-25",
+  "day": 20782,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "deepseek_v3",
+  "run_id": "49700923395",
   "signal": "AssertionError",
   "tests": [
    "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
@@ -11020,6 +11045,18 @@
    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
   ]
  },
+ "sticky#omniasr_ctc#2026-11-20": {
+  "date": "2026-11-20",
+  "day": 20777,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "omniasr_ctc",
+  "run_id": "49700923395",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic"
+  ]
+ },
  "sticky#oneformer#2026-10-18": {
   "date": "2026-10-18",
   "day": 20744,
@@ -11118,6 +11155,19 @@
   "mic": "green-on-main",
   "model": "oneformer",
   "run_id": "49056694688",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head",
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+  ]
+ },
+ "sticky#oneformer#2026-11-21": {
+  "date": "2026-11-21",
+  "day": 20778,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "oneformer",
+  "run_id": "49447332824",
   "signal": "AssertionError",
   "tests": [
    "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head",
@@ -12400,6 +12450,18 @@
    "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
   ]
  },
+ "sticky#swin#2026-11-30": {
+  "date": "2026-11-30",
+  "day": 20787,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "swin",
+  "run_id": "49447332824",
+  "signal": "Failed",
+  "tests": [
+   "tests/models/swin/test_modeling_swin.py::SwinModelTest::test_torch_export_dynamic"
+  ]
+ },
  "sticky#swinv2#2026-10-23": {
   "date": "2026-10-23",
   "day": 20749,
@@ -12467,6 +12529,18 @@
   "mic": "green-on-main",
   "model": "swinv2",
   "run_id": "49056694688",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"
+  ]
+ },
+ "sticky#swinv2#2026-12-07": {
+  "date": "2026-12-07",
+  "day": 20794,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "swinv2",
+  "run_id": "49199025211",
   "signal": "AssertionError",
   "tests": [
    "tests/models/swinv2/test_modeling_swinv2.py::Swinv2ModelIntegrationTest::test_inference_fp16"

@@ -1222,6 +1222,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "49467": {
+  "blocked": [],
+  "head": "6140099c00356a57b08b2bf775ba22022ce8c43e",
+  "labels": [],
+  "merge_commit": "a6cd4a2cebfb8102db30f4141f4ce33a050ef04a",
+  "merged_at": "2026-12-15T17:12:20Z",
+  "pr": "49467",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49592324235,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49592324235",
+  "source": "gate",
+  "title": "Update metal quant kernels",
+  "verdict": "clear",
+  "version": 1
+ },
  "49480": {
   "blocked": [],
   "head": "b35d0ad927a172af6fe2bcab1062ae5a6c5de308",
@@ -9296,6 +9320,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "50626": {
+  "blocked": [],
+  "head": "4543ad7a6edf2c1594f94334a6ca8a21fb86dc0f",
+  "labels": [],
+  "merge_commit": "1a667693fd1b29cf07ef4fd05d3ca0981fba2f77",
+  "merged_at": "2026-12-15T15:22:18Z",
+  "pr": "50626",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49569523957,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49569523957",
+  "source": "gate",
+  "title": "Add an `--api-key` option to `transformers serve`",
+  "verdict": "clear",
+  "version": 1
+ },
  "50630": {
   "blocked": [],
   "head": "53f6860db57a263ee422f93d7b599a06bb2d3fb8",
@@ -11228,6 +11276,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "50904": {
+  "blocked": [],
+  "head": "978cda25dfd2e2869797703d5eab5087c02f2e01",
+  "labels": [],
+  "merge_commit": "c9ecbfa30125ab8d091e2d2657f750faf49440cc",
+  "merged_at": "2026-12-15T16:19:27Z",
+  "pr": "50904",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49582188048,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49582188048",
+  "source": "gate",
+  "title": "[serve] Forward reasoning history to chat templates in get_processor_inputs_from_messages",
+  "verdict": "clear",
+  "version": 1
+ },
  "50909": {
   "blocked": [],
   "head": "34082140cd0913ec320e2949550d8981e0adee94",
@@ -12816,6 +12888,30 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/45152990209",
   "source": "replay",
   "title": "Fix backward compatibility of the `cache` rename for remote code",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51087": {
+  "blocked": [],
+  "head": "46bc5657a35d4a14aa63cc57c96fbb4a3fb52e24",
+  "labels": [],
+  "merge_commit": "8150728afe79d154eff0bad4a380b57abd062a3f",
+  "merged_at": "2026-12-15T14:40:55Z",
+  "pr": "51087",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49522191227,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49522191227",
+  "source": "gate",
+  "title": "Do not mutate encoder outputs in generate with batch expansion",
   "verdict": "clear",
   "version": 1
  },
@@ -14686,6 +14782,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "51297": {
+  "blocked": [],
+  "head": "4f007deac1cd396fbf098518685298cf2d63d830",
+  "labels": [],
+  "merge_commit": "1d95f4f02a6d2dbfbbe5373b8af2325449259d3a",
+  "merged_at": "2026-12-15T18:44:50Z",
+  "pr": "51297",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49269284804,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49269284804",
+  "source": "not-run",
+  "title": "Fix video processor examples for decoded frames and metadata",
+  "verdict": "clear",
+  "version": 1
+ },
  "51301": {
   "blocked": [],
   "head": "9a0cbbc1382446243197db136a67613ff8d44b06",
@@ -15295,6 +15407,30 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/46449754964",
   "source": "gate",
   "title": "Make whole word masking linear in sequence length",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51409": {
+  "blocked": [],
+  "head": "efed1298daa32008f458d1fa9286b51cfa445b1b",
+  "labels": [],
+  "merge_commit": "6c6ee9edbb8db2926e99f577df094384c9134dd3",
+  "merged_at": "2026-12-15T10:22:02Z",
+  "pr": "51409",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49512536343,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49512536343",
+  "source": "gate",
+  "title": "Fix the assistant cache rollback with different tokenizers",
   "verdict": "clear",
   "version": 1
  },
@@ -16781,6 +16917,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "51646": {
+  "blocked": [],
+  "head": "6e288c92ea0516e24b3c6900d00d7fd8610f84d6",
+  "labels": [],
+  "merge_commit": "bf0be4ef261fb230855b2d0a2cd6352866a4c3b6",
+  "merged_at": "2026-12-15T13:57:02Z",
+  "pr": "51646",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 47567178071,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47567178071",
+  "source": "not-run",
+  "title": "Fix the flaky FP8 backward tests",
+  "verdict": "clear",
+  "version": 1
+ },
  "51647": {
   "blocked": [],
   "head": "1aa2f0e3aa570fc7e00714b12cf7dd21ce9cb9af",
@@ -16984,6 +17136,30 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47850445616",
   "source": "gate",
   "title": "Shard the Qwen3-VL, Emu3, LFM2 and LFM3 decoders under tensor parallelism",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51683": {
+  "blocked": [],
+  "head": "1775ce3be768f08d39e888936f0295837cfdc6b2",
+  "labels": [],
+  "merge_commit": "29e9303c4b8b1984be8d10456ec297ddc94b9119",
+  "merged_at": "2026-12-15T15:18:53Z",
+  "pr": "51683",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "b97eb5bba6acad37c2afcd44af190489a06ae351",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49317883932,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49317883932",
+  "source": "gate",
+  "title": "Recast tool-call arguments whose guessed type contradicts the tool schema",
   "verdict": "clear",
   "version": 1
  },
@@ -18584,6 +18760,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51936": {
+  "blocked": [],
+  "head": "75ee1504930113b8b1c9ede16ca4983bdf3d299e",
+  "labels": [],
+  "merge_commit": "66f7a99479e8a479090082f4c4e3e5a90dbc2852",
+  "merged_at": "2026-12-15T12:41:48Z",
+  "pr": "51936",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "38c5bfd97ad34220a9658af585c4b7aad9b64fe2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 48339504960,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/48339504960",
+  "source": "gate",
+  "title": "Exporters: fuse the new MoE weighted sum into ONNX Runtime's CUDA MoE",
+  "verdict": "clear",
+  "version": 1
+ },
  "51943": {
   "blocked": [],
   "head": "e78e64e1679a37919aacdc952d70782ec3fa8841",
@@ -18674,6 +18874,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48544930268",
   "source": "gate",
   "title": "fix flex attention graph break caused by deprecation warning",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51958": {
+  "blocked": [],
+  "head": "dc18b6317d196d39b6f58563bb5e2eda6f3c56d2",
+  "labels": [],
+  "merge_commit": "3ca27ea31e2f2f44fff6e63f68f9309b69f99ce1",
+  "merged_at": "2026-12-15T13:26:49Z",
+  "pr": "51958",
+  "red": [],
+  "run_id": 49546149249,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49546149249",
+  "source": "gate",
+  "title": "Convert images to RGB by default in PP-DocLayout V2, V3, and V4 image processors",
   "verdict": "clear",
   "version": 1
  },
@@ -18897,6 +19112,45 @@
   "verdict": "clear",
   "version": 1
  },
+ "51992": {
+  "blocked": [],
+  "head": "6083aece0463f76bacc813ca75b1fc3e4b74bea4",
+  "labels": [],
+  "merge_commit": "dd59f2d81565e947553c77d5ab2b17a4bfaf2068",
+  "merged_at": "2026-12-15T14:32:23Z",
+  "pr": "51992",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49527308343,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49527308343",
+  "source": "gate",
+  "title": "Support Cohere ASR v2 in the ASR pipeline",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51995": {
+  "blocked": [],
+  "head": "b30fb77d204f5562018a5a04785a8c74ff34138f",
+  "labels": [],
+  "merge_commit": "993449cfd305f9190bdb62b8f864088e55371762",
+  "merged_at": "2026-12-15T10:22:02Z",
+  "pr": "51995",
+  "red": [],
+  "run_id": 49512597248,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49512597248",
+  "source": "gate",
+  "title": "LayoutLMv2/v3: add an option to train the relative position bias tables",
+  "verdict": "clear",
+  "version": 1
+ },
  "51996": {
   "blocked": [],
   "head": "ca16db358917ee927f988246c222882c0c54d4d5",
@@ -18998,6 +19252,38 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49004080143",
   "source": "not-run",
   "title": "Make `UnittestCompatMixin` honor class-level skips and `setUpClass` / `tearDownClass`",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52038": {
+  "blocked": [],
+  "head": "be9db08e14bdfee992ad006b516ef93fb98950c6",
+  "labels": [],
+  "merge_commit": "f7770bb29120f1d0c5e023eb0660aea20c36c564",
+  "merged_at": "2026-12-16T08:56:31Z",
+  "pr": "52038",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49750501449,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49750501449",
+  "source": "not-run",
+  "title": "[serge] Fix 1 integration test for model `qwen3` failing with `OSError: \u2026/\u2026 is not a local folder and is not a valid mod",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52039": {
+  "blocked": [],
+  "head": "56318f6e5cf78607ec7a7add33dbfc0183a8506d",
+  "labels": [],
+  "merge_commit": "059605b4f0cd63075dc74f1af32c2744a5685e0e",
+  "merged_at": "2026-12-16T08:47:38Z",
+  "pr": "52039",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49750504014,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49750504014",
+  "source": "not-run",
+  "title": "[serge] Fix 1 integration test for model `qwen3` failing with `huggingface_hub.errors.RepositoryNotFoundError: N Client",
   "verdict": "clear",
   "version": 1
  },
@@ -19121,6 +19407,54 @@
   "verdict": "clear",
   "version": 1
  },
+ "52071": {
+  "blocked": [],
+  "head": "863d4f32f527054f9cf9cce32c731451fe82f4cd",
+  "labels": [],
+  "merge_commit": "845d3723c5f0caf9441b0db0b8930876f0c3f57c",
+  "merged_at": "2026-12-15T14:52:54Z",
+  "pr": "52071",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49561955097,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49561955097",
+  "source": "gate",
+  "title": "Fix pipeline iterator len() returning the number of batches when batch_size > 1",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52072": {
+  "blocked": [],
+  "head": "93ebf628c619ec4778687b47ed196931fa626a2f",
+  "labels": [],
+  "merge_commit": "856d21961cfdfa54bdd26678ad3e2b32a6680adf",
+  "merged_at": "2026-12-15T13:31:20Z",
+  "pr": "52072",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49543779120,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49543779120",
+  "source": "gate",
+  "title": "[kernels] Remember local_files_only across calls to set_use_kernels",
+  "verdict": "clear",
+  "version": 1
+ },
  "52074": {
   "blocked": [],
   "head": "7177e92b728f5761898d5adf3b513033a4401556",
@@ -19133,6 +19467,30 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49261858102",
   "source": "gate",
   "title": "Raise a clear error when building Inkling 1 without scipy",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52076": {
+  "blocked": [],
+  "head": "ef3bbf57127e9d0b1e36af1b67e6323ee7fb1035",
+  "labels": [],
+  "merge_commit": "985973318902fa7fa9fe5b7a7ac150e52f4da0d0",
+  "merged_at": "2026-12-15T14:03:33Z",
+  "pr": "52076",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49546995020,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49546995020",
+  "source": "gate",
+  "title": "[kernels] Support device inference for parameterless modules",
   "verdict": "clear",
   "version": 1
  },
@@ -19175,6 +19533,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "52084": {
+  "blocked": [],
+  "head": "d238e4f59a6983e45464c3d8e24e9b82514cfa58",
+  "labels": [],
+  "merge_commit": "2ebe7d5e87c237194496d07f6498208d668e4514",
+  "merged_at": "2026-12-15T09:25:00Z",
+  "pr": "52084",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49501661503,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49501661503",
+  "source": "gate",
+  "title": "Fix MoE expert selection when PyTorch omits GPU memory properties",
+  "verdict": "clear",
+  "version": 1
+ },
  "52085": {
   "blocked": [],
   "head": "4cf5d10b8ddd287d450a91856c574a9c8bf9a397",
@@ -19196,6 +19578,123 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49338455997",
   "source": "gate",
   "title": "Optionally return the number of accepted tokens in assisted decoding",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52088": {
+  "blocked": [],
+  "head": "85c1daff26ee36b502ca42065a4ce80ff38a939a",
+  "labels": [],
+  "merge_commit": "25382084f2af9b07234231ed48cc0d6786f51c54",
+  "merged_at": "2026-12-15T15:46:39Z",
+  "pr": "52088",
+  "red": [],
+  "run_id": 49532812318,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49532812318",
+  "source": "gate",
+  "title": "[gradium_phonon_tts] Convert and run checkpoints with a drifting flow head and a small decoder",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52099": {
+  "blocked": [],
+  "head": "bcdbacbda8e36f8d6b45ef9ea853887586de0a7f",
+  "labels": [],
+  "merge_commit": "1e022fea8130504342e2bcaccb07586aaa46831e",
+  "merged_at": "2026-12-15T10:16:21Z",
+  "pr": "52099",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49493605228,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49493605228",
+  "source": "gate",
+  "title": "move urrlib3 to 2.8+",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52100": {
+  "blocked": [],
+  "head": "52e59213e668a19d4c474e609347810b91390d97",
+  "labels": [],
+  "merge_commit": "74b176d73f676e79b6b80fd240b16543898e43af",
+  "merged_at": "2026-12-15T10:42:48Z",
+  "pr": "52100",
+  "red": [],
+  "run_id": 49516308728,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49516308728",
+  "source": "gate",
+  "title": "Fix MiniCPM-V 4.7 canvas M-RoPE frame-end boundary to exclude newline token",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52108": {
+  "blocked": [],
+  "head": "94a84b631061bdd998443847118f7ebae1d2903d",
+  "labels": [],
+  "merge_commit": "7e185e7ad5f26ec40139b5117790abc41301c30f",
+  "merged_at": "2026-12-15T15:08:20Z",
+  "pr": "52108",
+  "red": [],
+  "run_id": 49565555867,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49565555867",
+  "source": "gate",
+  "title": "Fix PaddleOCRVLConfig overriding flat tie_word_embeddings=False to True",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52109": {
+  "blocked": [],
+  "head": "bd7b353955ad22057e294268d55ac611ce2928dc",
+  "labels": [],
+  "merge_commit": "c44ca5507876f4ae271c8f9cbbed1322bf591f24",
+  "merged_at": "2026-12-16T09:03:04Z",
+  "pr": "52109",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49588499644,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49588499644",
+  "source": "gate",
+  "title": "Experts: keep torch's `grouped_mm` out of CUDA graphs on GPUs without its native kernel",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52110": {
+  "blocked": [],
+  "head": "e7c4c36b40d1178337fa46884a92ae38dc314648",
+  "labels": [],
+  "merge_commit": "9f89dc44620290aefa2f857ab653c5ca0108f768",
+  "merged_at": "2026-12-15T18:04:41Z",
+  "pr": "52110",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49594257064,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49594257064",
+  "source": "gate",
+  "title": "[Kernels] Use the current model device when refreshing kernels",
   "verdict": "clear",
   "version": 1
  }
