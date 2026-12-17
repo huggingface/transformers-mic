@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 358,
+ "awaiting_verdict": 365,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -8,17 +8,17 @@
   ]
  },
  "caught": {
-  "fixed_by_push": 32,
+  "fixed_by_push": 34,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
   "real_checkpoint": 5
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 306,
-  "false_positive_prs": 22,
+  "false_positive_cases": 307,
+  "false_positive_prs": 23,
   "prs_not_their_fault": 364,
-  "prs_with_failure": 443
+  "prs_with_failure": 445
  },
  "merged_gate": {
   "blocked": 5,
@@ -27,7 +27,7 @@
    "real": 5,
    "to-review": 0
   },
-  "merged": 595,
+  "merged": 582,
   "pending": 0,
   "rows": [
    {
@@ -40,7 +40,7 @@
     "pr": "51202",
     "run": "https://github.com/huggingface/transformers/actions/runs/47153838354",
     "source": "gate",
-    "still_broken": "yes",
+    "still_broken": "no",
     "title": ":rotating_light: [`Indexer`] Refactor Indexers",
     "why": "red on main after the merge"
    },
@@ -105,14 +105,14 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-16",
-   "2026-12-16"
+   "2026-11-17",
+   "2026-12-17"
   ],
-  "with_red": 158
+  "with_red": 163
  },
  "missed": {
   "awaiting_verdict": 92,
-  "not_covered": 79,
+  "not_covered": 81,
   "real_checkpoint": 94
  },
  "next": [
@@ -201,14 +201,26 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
-   "draft": "failure",
+   "checkpoint": "arcee-ai/trinity-nano-preview",
+   "draft": "queued",
+   "model": "afmoe",
+   "next_batch": false,
+   "other": 0,
+   "real_checkpoint": 1,
+   "regressions": 1,
+   "run": "",
+   "shrink": "",
+   "shrinkable": true
+  },
+  {
+   "checkpoint": "CohereLabs/command-a-vision-07-2025",
+   "draft": "queued",
    "model": "cohere2_vision",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49090654294",
+   "run": "",
    "shrink": "",
    "shrinkable": true
   },
@@ -261,10 +273,10 @@
    "shrinkable": true
   },
   {
-   "checkpoint": "yoriis/JAIS2-IT-0.3",
-   "draft": "queued",
+   "checkpoint": "inceptionai/Jais-2-8B-Chat",
+   "draft": "",
    "model": "jais2",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -286,13 +298,13 @@
   },
   {
    "checkpoint": "mistralai/Mistral-Small-4-119B-2603",
-   "draft": "queued",
+   "draft": "failure",
    "model": "mistral4",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/49760222839",
    "shrink": "",
    "shrinkable": true
   },
@@ -312,7 +324,7 @@
    "checkpoint": "OpenGVLab/pvt_v2_b0",
    "draft": "",
    "model": "pvt_v2",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -403,21 +415,42 @@
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42787725811",
    "shrink": "",
    "shrinkable": true
-  },
-  {
-   "checkpoint": null,
-   "draft": "not draftable",
-   "model": "t5gemma2",
-   "next_batch": false,
-   "other": 3,
-   "real_checkpoint": 0,
-   "regressions": 3,
-   "run": "",
-   "shrink": "",
-   "shrinkable": true
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-16",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gpt_oss",
+   "pr": null,
+   "run": "",
+   "tests": 9,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gemma3n",
+   "pr": null,
+   "run": "",
+   "tests": 10,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-16",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "gemma3",
+   "pr": null,
+   "run": "",
+   "tests": 16,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-13",
    "detail": "nothing in the range changes code the model runs: tests/models/exaone4/test_modeling_exaone4.py, tests/unittest_compat.py, tests/utils/test_unittest_compat.py",
@@ -696,12 +729,34 @@
   {
    "date": "2026-12-12",
    "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "internvl",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
    "integration": true,
    "job": "",
    "model": "idefics2",
    "pr": null,
    "run": "",
    "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "embedding_gemma2",
+   "pr": null,
+   "run": "",
+   "tests": 3,
    "verdict": "out-of-scope"
   },
   {
@@ -1964,6 +2019,17 @@
    "integration": false,
    "job": "",
    "model": "hubert",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-22",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "switch_transformers",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5358,14 +5424,14 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 424,
+  "not-covered": 429,
   "not-reproduced": 23,
-  "out-of-scope": 341,
+  "out-of-scope": 347,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-16"
+  "2026-12-17"
  ]
 }

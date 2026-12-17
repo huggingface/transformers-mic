@@ -9213,9 +9213,9 @@
   "kind": "fixture",
   "last_seen": 20760,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "49775",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Experts and TP: per-instance experts flags, load-time-only experts, scalars and per-expert scales in TP and EP",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39412078467%3A1&var-pr=49775&var-gh_run_id=39412078467",
   "weights": "unknown"
@@ -9231,9 +9231,9 @@
   "kind": "fixture",
   "last_seen": 20760,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "49775",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Experts and TP: per-instance experts flags, load-time-only experts, scalars and per-expert scales in TP and EP",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39412078467%3A1&var-pr=49775&var-gh_run_id=39412078467",
   "weights": "unknown"
@@ -9249,9 +9249,9 @@
   "kind": "fixture",
   "last_seen": 20760,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "49775",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Experts and TP: per-instance experts flags, load-time-only experts, scalars and per-expert scales in TP and EP",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39412078467%3A1&var-pr=49775&var-gh_run_id=39412078467",
   "weights": "unknown"
@@ -9267,9 +9267,9 @@
   "kind": "fixture",
   "last_seen": 20760,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "closed-unmerged",
   "pr": "49775",
-  "pr_state": "open",
+  "pr_state": "closed",
   "pr_title": "Experts and TP: per-instance experts flags, load-time-only experts, scalars and per-expert scales in TP and EP",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=39412078467%3A1&var-pr=49775&var-gh_run_id=39412078467",
   "weights": "unknown"
@@ -11799,7 +11799,8 @@
   "case": "huggingface-mic/DeepSeek-Coder-V2-Lite-Instruct-mic|DeepSeek-Coder-V2-Lite-Instruct-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "c8a0d82816c608ee0bcf108a394da55550a76497",
-   "e615f665154f34c3b0b1a63426ff897c4df660e1"
+   "e615f665154f34c3b0b1a63426ff897c4df660e1",
+   "8cc8b47684320d050f43fa2d02bd9b83014cad0c"
   ],
   "failure": "logits.probe: max delta 0.0312 over tolerance\ngenerated_text: [' testim amounts\u51fa\u56fd surrendered Carta elevator\u4eec\u5728\u5764', ' testim amounts\u51fa\u56fd surrendered Cartacustomers espacio\u0441\u0442\u044a'] != [' testim amountsomachrels ALTERAppl Recruitscanf', ' testim amounts\u51fa\u56fd surrendered Cartacustomers espacio\u0441\u0442\u044a']\nlogits.positi",
   "failure_kind": "Baseline assertion",
@@ -11807,7 +11808,7 @@
   "first_seen": "2026-11-24",
   "key": "51044#huggingface-mic/DeepSeek-Coder-V2-Lite-Instruct-mic|DeepSeek-Coder-V2-Lite-Instruct-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20782,
+  "last_seen": 20804,
   "merged_at": null,
   "outcome": "open",
   "pr": "51044",
@@ -11820,7 +11821,8 @@
   "case": "huggingface-mic/DeepSeek-R1-mic|DeepSeek-R1-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "c8a0d82816c608ee0bcf108a394da55550a76497",
-   "e615f665154f34c3b0b1a63426ff897c4df660e1"
+   "e615f665154f34c3b0b1a63426ff897c4df660e1",
+   "8cc8b47684320d050f43fa2d02bd9b83014cad0c"
   ],
   "failure": "next_token_ids: [99934, 99934] != [5519, 40890]\nprobe_logits: max delta 0.205 over tolerance\ntraining.loss: max delta 0.0374 over tolerance\nposition_norms: shape (2, 6), baseline has (2, 5)",
   "failure_kind": "Baseline assertion",
@@ -11828,7 +11830,7 @@
   "first_seen": "2026-11-24",
   "key": "51044#huggingface-mic/DeepSeek-R1-mic|DeepSeek-R1-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20782,
+  "last_seen": 20804,
   "merged_at": null,
   "outcome": "open",
   "pr": "51044",
@@ -11841,7 +11843,8 @@
   "case": "huggingface-mic/MiniCPM3-4B-mic|MiniCPM3-4B-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "c8a0d82816c608ee0bcf108a394da55550a76497",
-   "e615f665154f34c3b0b1a63426ff897c4df660e1"
+   "e615f665154f34c3b0b1a63426ff897c4df660e1",
+   "8cc8b47684320d050f43fa2d02bd9b83014cad0c"
   ],
   "failure": "logits: max delta 5.41 over tolerance\ntraining.loss: max delta 0.37 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -11849,7 +11852,7 @@
   "first_seen": "2026-11-24",
   "key": "51044#huggingface-mic/MiniCPM3-4B-mic|MiniCPM3-4B-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20782,
+  "last_seen": 20804,
   "merged_at": null,
   "outcome": "open",
   "pr": "51044",
@@ -11862,7 +11865,8 @@
   "case": "huggingface-mic/Mistral-7B-Instruct-v0.2-mic|Mistral-7B-Instruct-v0.2-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "c8a0d82816c608ee0bcf108a394da55550a76497",
-   "e615f665154f34c3b0b1a63426ff897c4df660e1"
+   "e615f665154f34c3b0b1a63426ff897c4df660e1",
+   "8cc8b47684320d050f43fa2d02bd9b83014cad0c"
   ],
   "failure": "next_token_ids: [21743, 15221] != [23234, 15221]\nnext_token_logits: max delta 0.26 over tolerance\ntraining.loss: max delta 0.0088 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -11870,7 +11874,7 @@
   "first_seen": "2026-11-24",
   "key": "51044#huggingface-mic/Mistral-7B-Instruct-v0.2-mic|Mistral-7B-Instruct-v0.2-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20782,
+  "last_seen": 20804,
   "merged_at": null,
   "outcome": "open",
   "pr": "51044",
@@ -13439,8 +13443,9 @@
   "key": "51979#huggingface-mic/mpnet-base-mic|mpnet-base-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
   "last_seen": 20798,
+  "main_after_merge": "ok",
   "merged_at": "2026-12-14T21:34:32Z",
-  "outcome": "merged-watching",
+  "outcome": "merged-main-ok",
   "pr": "51979",
   "pr_state": "merged",
   "pr_title": "\ud83d\udea8 MPNet: use the attention interface and support SDPA and flex attention",
@@ -13491,7 +13496,8 @@
  "52114#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "adf2ffacaa753bd215188318714bb281c18cd87b"
+   "adf2ffacaa753bd215188318714bb281c18cd87b",
+   "73e5a7c28184c98c2be60e27d5380baccc0f8d6e"
   ],
   "failure": "training.loss: max delta 0.0266 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13499,19 +13505,21 @@
   "first_seen": "2026-12-16",
   "key": "52114#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20803,
+  "last_seen": 20804,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "fixed-by-push",
   "pr": "52114",
   "pr_state": "open",
   "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49596077501%3A1&var-pr=52114&var-gh_run_id=49596077501",
   "weights": "random"
  },
  "52114#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "adf2ffacaa753bd215188318714bb281c18cd87b"
+   "adf2ffacaa753bd215188318714bb281c18cd87b",
+   "73e5a7c28184c98c2be60e27d5380baccc0f8d6e"
   ],
   "failure": "training.loss: max delta 0.0075 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13519,19 +13527,21 @@
   "first_seen": "2026-12-16",
   "key": "52114#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20803,
+  "last_seen": 20804,
   "merged_at": null,
-  "outcome": "open",
+  "outcome": "fixed-by-push",
   "pr": "52114",
   "pr_state": "open",
   "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "recovered": "after-push",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49596077501%3A1&var-pr=52114&var-gh_run_id=49596077501",
   "weights": "random"
  },
  "52116#huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "ba7cbf2d7b5241d0780f3b75d44128ae2b396c93"
+   "ba7cbf2d7b5241d0780f3b75d44128ae2b396c93",
+   "bd15ee168a1a09ef18ae91241338a93d80528069"
   ],
   "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}",
   "failure_kind": "Baseline assertion",
@@ -13539,7 +13549,7 @@
   "first_seen": "2026-12-16",
   "key": "52116#huggingface-mic/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20803,
+  "last_seen": 20804,
   "merged_at": null,
   "outcome": "open",
   "pr": "52116",
@@ -13547,6 +13557,46 @@
   "pr_title": "\ud83d\udea8 DeBERTa-v2: use the attention interface and support SDPA and flex attention",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49627200279%3A2&var-pr=52116&var-gh_run_id=49627200279",
   "weights": "overfit"
+ },
+ "52158#huggingface-mic/yolos-small-mic|yolos-small-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/yolos-small-mic|yolos-small-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "8cb417a831bd14f55823ec1da19ffc74bb2820de"
+  ],
+  "failure": "training.loss: max delta 0.00021 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797439535.508437,
+  "first_seen": "2026-12-17",
+  "key": "52158#huggingface-mic/yolos-small-mic|yolos-small-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20804,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52158",
+  "pr_state": "open",
+  "pr_title": "Run Hungarian matcher in fp32",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49846943862%3A1&var-pr=52158&var-gh_run_id=49846943862",
+  "weights": "overfit"
+ },
+ "52177#huggingface-mic/HyperCLOVAX-SEED-Think-32B-mic|HyperCLOVAX-SEED-Think-32B-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/HyperCLOVAX-SEED-Think-32B-mic|HyperCLOVAX-SEED-Think-32B-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [
+   "5297db8cecb5ff4ee0d95ee8152fdca1b7262c57"
+  ],
+  "failure": "generated_tokens: [[0, 128000, 873, 199, 128052, 4914, 308, 789, 331, 1806, 63, 16, 16, 498, 331, 1314, 789, 331, 1806, 52121, 498, 331, 8405, 789, 331, 65, 4820, 9208, 128053, 199, 128056, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060, 128060",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797472195.510897,
+  "first_seen": "2026-12-17",
+  "key": "52177#huggingface-mic/HyperCLOVAX-SEED-Think-32B-mic|HyperCLOVAX-SEED-Think-32B-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "last_seen": 20804,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52177",
+  "pr_state": "open",
+  "pr_title": "Keep a generic Hub tokenizer_class for model types with an incorrect one",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49953902372%3A1&var-pr=52177&var-gh_run_id=49953902372",
+  "weights": "random"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16",

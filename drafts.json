@@ -1,4 +1,10 @@
 {
+ "afmoe": {
+  "checkpoint": "arcee-ai/trinity-nano-preview",
+  "conclusion": null,
+  "dispatched_at": "2026-12-17T09:04:39Z",
+  "status": "queued"
+ },
  "axk1": {
   "checkpoint": "skt/A.X-K1",
   "conclusion": "failure",
@@ -67,12 +73,10 @@
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/46387547089"
  },
  "cohere2_vision": {
-  "checkpoint": "CohereLabs/command-a-plus-05-2026-bf16",
-  "conclusion": "failure",
-  "dispatched_at": "2026-12-13T09:05:27Z",
-  "run_id": 49090654294,
-  "status": "completed",
-  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49090654294"
+  "checkpoint": "CohereLabs/command-a-vision-07-2025",
+  "conclusion": null,
+  "dispatched_at": "2026-12-17T09:04:39Z",
+  "status": "queued"
  },
  "cohere_compass": {
   "checkpoint": "CohereLabs/North-Micro-Vision-Instruct",
@@ -268,9 +272,11 @@
  },
  "jais2": {
   "checkpoint": "yoriis/JAIS2-IT-0.3",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-16T09:06:51Z",
-  "status": "queued"
+  "run_id": 49760218443,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49760218443"
  },
  "jetmoe": {
   "checkpoint": "jetmoe/jetmoe-8b",
@@ -325,9 +331,11 @@
  },
  "mistral4": {
   "checkpoint": "mistralai/Mistral-Small-4-119B-2603",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-16T09:06:51Z",
-  "status": "queued"
+  "run_id": 49760222839,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/49760222839"
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",

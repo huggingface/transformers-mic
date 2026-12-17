@@ -1658,6 +1658,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#afmoe#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#albert#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2013,6 +2017,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#dory#2026-12-06": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#dots3_note#2026-11-21": {
   "verdict": "not-covered",
   "version": 9
@@ -2038,6 +2046,10 @@
   "version": 9
  },
  "sticky#electra#2026-11-19": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#embedding_gemma2#2026-12-12": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2187,6 +2199,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#gemma3#2026-12-16": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#gemma3n#2026-10-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2209,6 +2225,10 @@
   "version": 9
  },
  "sticky#gemma3n#2026-11-20": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#gemma3n#2026-12-16": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2369,6 +2389,10 @@
   "version": 9
  },
  "sticky#gpt_oss#2026-11-13": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#gpt_oss#2026-12-16": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -2613,6 +2637,10 @@
  "sticky#internvl#2026-11-25": {
   "reason": "the daily CI did not fail it",
   "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#internvl#2026-12-12": {
+  "verdict": "out-of-scope",
   "version": 9
  },
  "sticky#jais2#2026-12-13": {
@@ -3190,6 +3218,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#omniasr_ctc#2026-11-22": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#oneformer#2026-10-18": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3586,6 +3618,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#sam3_tracker_video#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#sapiens2#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
@@ -3707,6 +3743,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#switch_transformers#2026-11-22": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#t5#2026-10-29": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3789,6 +3829,10 @@
   "version": 9
  },
  "sticky#utils#2026-11-15": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#utils#2026-11-20": {
   "verdict": "not-covered",
   "version": 9
  },

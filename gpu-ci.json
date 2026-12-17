@@ -6468,6 +6468,18 @@
    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed"
   ]
  },
+ "sticky#afmoe#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "afmoe",
+  "run_id": "49958876093",
+  "signal": "NameError",
+  "tests": [
+   "tests/models/afmoe/test_modeling_afmoe.py::AfmoeIntegrationTest::test_compile_static_cache"
+  ]
+ },
  "sticky#albert#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
@@ -7565,6 +7577,18 @@
    "tests/models/dory/test_modeling_dory.py::DoryModelTest::test_flash_attention_2_padding_matches_padding_free_with_position_ids"
   ]
  },
+ "sticky#dory#2026-12-06": {
+  "date": "2026-12-06",
+  "day": 20793,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "dory",
+  "run_id": "49958876093",
+  "signal": "NameError",
+  "tests": [
+   "tests/models/dory/test_modeling_dory.py::DoryModelTest::test_generate_with_static_cache"
+  ]
+ },
  "sticky#dots3_note#2026-11-21": {
   "date": "2026-11-21",
   "day": 20778,
@@ -7650,6 +7674,20 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/electra/test_modeling_electra.py::ElectraModelTest::test_sdpa_padding_matches_padding_free_with_position_ids"
+  ]
+ },
+ "sticky#embedding_gemma2#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "embedding_gemma2",
+  "run_id": "49958876093",
+  "signal": "httpx2.ReadTimeout",
+  "tests": [
+   "tests/models/embedding_gemma2/test_processing_embedding_gemma2.py::EmbeddingGemma2ProcessorTest::test_apply_chat_template_video_0",
+   "tests/models/embedding_gemma2/test_processing_embedding_gemma2.py::EmbeddingGemma2ProcessorTest::test_apply_chat_template_video_1",
+   "tests/models/embedding_gemma2/test_processing_embedding_gemma2.py::EmbeddingGemma2ProcessorTest::test_chat_template_audio_from_video"
   ]
  },
  "sticky#eomt_dinov3#2026-11-08": {
@@ -8073,6 +8111,33 @@
    "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_flash_attn_2_can_dispatch_composite_models"
   ]
  },
+ "sticky#gemma3#2026-12-16": {
+  "date": "2026-12-16",
+  "day": 20803,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma3",
+  "run_id": "49992114826",
+  "signal": "NameError",
+  "tests": [
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_generate_with_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3TextModelTest::test_torch_export_generate_static_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_assisted_decoding_matches_greedy_search_0_random",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_generate_with_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/gemma3/test_modeling_gemma3.py::Gemma3Vision2TextModelTest::test_torch_export_generate_static_static_cache"
+  ]
+ },
  "sticky#gemma3n#2026-10-09": {
   "date": "2026-10-09",
   "day": 20735,
@@ -8150,6 +8215,27 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "sticky#gemma3n#2026-12-16": {
+  "date": "2026-12-16",
+  "day": 20803,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma3n",
+  "run_id": "49992114826",
+  "signal": "NameError",
+  "tests": [
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_assisted_decoding_matches_greedy_search_0_random",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_torch_export_generate_static_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nVision2TextModelTest::test_assisted_decoding_matches_greedy_search_0_random",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nVision2TextModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nVision2TextModelTest::test_generate_with_static_cache"
   ]
  },
  "sticky#gemma4#2026-10-10": {
@@ -8649,6 +8735,26 @@
   "tests": [
    "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_bc_cache_name_forward",
    "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_bc_cache_name_generate"
+  ]
+ },
+ "sticky#gpt_oss#2026-12-16": {
+  "date": "2026-12-16",
+  "day": 20803,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gpt_oss",
+  "run_id": "49992114826",
+  "signal": "NameError",
+  "tests": [
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_assisted_decoding_matches_greedy_search_0_random",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_generate_from_inputs_embeds_with_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_generate_with_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/gpt_oss/test_modeling_gpt_oss.py::GptOssModelTest::test_torch_export_generate_static_static_cache"
   ]
  },
  "sticky#gpt_sw3#2026-12-13": {
@@ -9364,6 +9470,19 @@
   "tests": [
    "tests/models/internvl/test_modeling_internvl.py::InternVLLlamaIntegrationTest::test_llama_small_model_integration_forward",
    "tests/models/internvl/test_modeling_internvl.py::InternVLLlamaIntegrationTest::test_llama_small_model_integration_generate_text_only"
+  ]
+ },
+ "sticky#internvl#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "internvl",
+  "run_id": "49992114826",
+  "signal": "httpx2.ReadTimeout",
+  "tests": [
+   "tests/models/internvl/test_processing_internvl.py::InternVLProcessorTest::test_apply_chat_template_video_frame_sampling",
+   "tests/models/internvl/test_processing_internvl.py::InternVLProcessorTest::test_apply_chat_template_video_0"
   ]
  },
  "sticky#jais2#2026-12-13": {
@@ -11057,6 +11176,18 @@
    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic"
   ]
  },
+ "sticky#omniasr_ctc#2026-11-22": {
+  "date": "2026-11-22",
+  "day": 20779,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "omniasr_ctc",
+  "run_id": "49447332824",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+  ]
+ },
  "sticky#oneformer#2026-10-18": {
   "date": "2026-10-18",
   "day": 20744,
@@ -12240,6 +12371,18 @@
    "tests/models/sam3_tracker/test_modeling_sam3_tracker.py::Sam3TrackerModelTest::test_openvino_export_dynamic"
   ]
  },
+ "sticky#sam3_tracker_video#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "sam3_tracker_video",
+  "run_id": "49958876093",
+  "signal": "httpx2.ReadTimeout",
+  "tests": [
+   "tests/models/sam3_tracker_video/test_modeling_sam3_tracker_video.py::Sam3TrackerVideoModelIntegrationTest::test_inference_mask_generation_video_one_bb"
+  ]
+ },
  "sticky#sapiens2#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -12581,6 +12724,18 @@
    "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
   ]
  },
+ "sticky#switch_transformers#2026-11-22": {
+  "date": "2026-11-22",
+  "day": 20779,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "switch_transformers",
+  "run_id": "49700923395",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+  ]
+ },
  "sticky#t5#2026-10-29": {
   "date": "2026-10-29",
   "day": 20755,
@@ -12850,6 +13005,18 @@
   "signal": "OSError",
   "tests": [
    "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_conversion_private",
+   "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion"
+  ]
+ },
+ "sticky#utils#2026-11-20": {
+  "date": "2026-11-20",
+  "day": 20777,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "49958876093",
+  "signal": "OSError",
+  "tests": [
    "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion"
   ]
  },

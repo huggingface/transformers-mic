@@ -1206,6 +1206,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "49444": {
+  "blocked": [],
+  "head": "6dc15a5be4b07a663109692b2850f364f69f056c",
+  "labels": [],
+  "merge_commit": "5175b6a740f930bbd9680d3a4918649d8a4f321b",
+  "merged_at": "2026-12-17T00:35:05Z",
+  "pr": "49444",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "b9a96c4537fb37d5eb471b059df460d7dd9ced67",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49401345998,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49401345998",
+  "source": "gate",
+  "title": "Use 32-row flex attention blocks for head_dim > 256",
+  "verdict": "clear",
+  "version": 1
+ },
  "49459": {
   "blocked": [],
   "head": "bba8c43e2b5aa40760c149bd3499960ec860bd51",
@@ -8315,6 +8339,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50542": {
+  "blocked": [],
+  "head": "f9cf53c5e73c1b38f51ab6716c33d6e03d59d5b9",
+  "labels": [],
+  "merge_commit": "46d849f242250819ec330e7d636592a82b72db62",
+  "merged_at": "2026-12-16T11:33:30Z",
+  "pr": "50542",
+  "red": [],
+  "run_id": 49561092357,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49561092357",
+  "source": "gate",
+  "title": "Fix eager torchao import initializing CUDA",
+  "verdict": "clear",
+  "version": 1
+ },
  "50547": {
   "blocked": [],
   "head": "9fcf529284c171384143d1dce4ba94c83133bb88",
@@ -13822,6 +13861,38 @@
   "verdict": "clear",
   "version": 1
  },
+ "51179": {
+  "blocked": [],
+  "head": "ad4d9443b1ffd86479efe13ae912179bd7e5a294",
+  "labels": [],
+  "merge_commit": "28477b081466cdd4ddc1748e1c1c1ab5abc8ef36",
+  "merged_at": "2026-12-17T02:09:44Z",
+  "pr": "51179",
+  "red": [
+   {
+    "contract": "Mistral3",
+    "failure": "Traceback (most recent call last):",
+    "fleet": "prototypes",
+    "fleet_revision": "c6e6c786544eecaac1220d9b736df07529077b96",
+    "target": "Ministral-3-3B-Instruct-2512-mic",
+    "variant": "bfloat16"
+   },
+   {
+    "contract": "mic-mistral3",
+    "failure": "predicted_tokens: [']', ']'] != ['', '']",
+    "fleet": "prototypes",
+    "fleet_revision": "c6e6c786544eecaac1220d9b736df07529077b96",
+    "target": "mistral3-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 45850116818,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/45850116818",
+  "source": "gate",
+  "title": "Get unset add_bos_token / add_eos_token from the tokenizer.json post-processor",
+  "verdict": "clear",
+  "version": 1
+ },
  "51180": {
   "blocked": [],
   "head": "23c2bb19280e7516ec7849f1a254fca55e4d3592",
@@ -14114,7 +14185,7 @@
   "run_id": 47153838354,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47153838354",
   "source": "gate",
-  "still_broken": 1,
+  "still_broken": 0,
   "still_seen": 1,
   "title": ":rotating_light: [`Indexer`] Refactor Indexers",
   "verdict": "blocked",
@@ -14889,6 +14960,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51322": {
+  "blocked": [],
+  "head": "65c6600fc986193bdbf9d3590a8d3e2fc2222bf0",
+  "labels": [],
+  "merge_commit": "f4c9cb8e391246238f8ced0250986c2ec864ae95",
+  "merged_at": "2026-12-16T10:01:56Z",
+  "pr": "51322",
+  "red": [],
+  "run_id": 49765899968,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49765899968",
+  "source": "gate",
+  "title": "[CB] Register all the blocks of a split prefill with async batching",
+  "verdict": "clear",
+  "version": 1
+ },
  "51323": {
   "blocked": [],
   "head": "4fcf1255bb0d37539a6c3e652662025365172055",
@@ -15263,6 +15349,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48393062956",
   "source": "gate",
   "title": "Move Inkling 2's relative bias and dynamic conv into named functions",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51375": {
+  "blocked": [],
+  "head": "1c53e026dd70cf394b71329631ee57441515a144",
+  "labels": [],
+  "merge_commit": "3e06ed6d5c1a05d2424c0c9b43c2d078ec3f8d83",
+  "merged_at": "2026-12-17T06:12:13Z",
+  "pr": "51375",
+  "red": [],
+  "run_id": 49979952372,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49979952372",
+  "source": "gate",
+  "title": "Continuous batching: switch only the language model of a multimodal model to flash",
   "verdict": "clear",
   "version": 1
  },
@@ -15950,6 +16051,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51500": {
+  "blocked": [],
+  "head": "79619533f72008b76871a44a6f40cac378cf9e16",
+  "labels": [],
+  "merge_commit": "6829bfa6a398c5c0cfab26a4f652586c2a2641c2",
+  "merged_at": "2026-12-17T00:57:11Z",
+  "pr": "51500",
+  "red": [],
+  "run_id": 49926100545,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49926100545",
+  "source": "gate",
+  "title": "\ud83d\udea8 [PR2.2] follow up on modular cleanup pr 2, *Norm canonicals",
+  "verdict": "clear",
+  "version": 1
+ },
  "51502": {
   "blocked": [],
   "head": "3d77f4fb4276e9588e149e8378fd10e951360913",
@@ -16168,6 +16284,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47164020782",
   "source": "not-run",
   "title": "[docs] Fix the code blocks in the video classification guide",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51537": {
+  "blocked": [],
+  "head": "dda6a6b8dbcaf6a7daafe830ab5c8824cda78c55",
+  "labels": [],
+  "merge_commit": "11bdab8bc2c8cea8bd7d34eb3fdc4e64f969333d",
+  "merged_at": "2026-12-16T17:38:27Z",
+  "pr": "51537",
+  "red": [],
+  "run_id": 49850873118,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49850873118",
+  "source": "gate",
+  "title": "Saturate FP8 KV cache updates on older PyTorch versions",
   "verdict": "clear",
   "version": 1
  },
@@ -16682,6 +16813,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51607": {
+  "blocked": [],
+  "head": "b934e070d9fe9ebb73073db2e457d72bf2fc5587",
+  "labels": [],
+  "merge_commit": "6426e34ef5d9b9e31cc349a0c57b8b94699df651",
+  "merged_at": "2026-12-17T08:55:14Z",
+  "pr": "51607",
+  "red": [],
+  "run_id": 50010015820,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50010015820",
+  "source": "gate",
+  "title": "Fix device alignment in the Qwen3-ASR audio encoder when `device_map=\u2026",
+  "verdict": "clear",
+  "version": 1
+ },
  "51609": {
   "blocked": [],
   "head": "286d01485757c5bcb7453219c8f7aba5f9272fea",
@@ -17034,6 +17180,22 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47162176946",
   "source": "gate",
   "title": "[Atlas Inference] Re-enable the Atlas GDN hub kernels cache rename and backward fixed",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51668": {
+  "blocked": [],
+  "head": "4187c2aaf80419c3a42800a575fd6558e3abe951",
+  "labels": [],
+  "merge_commit": "c80967434387f78418780fc33d63c1873ab99c4a",
+  "merged_at": "2026-12-16T11:18:53Z",
+  "pr": "51668",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49777023277,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49777023277",
+  "source": "not-run",
+  "title": "Add XPU Gen 5 model test expectations",
   "verdict": "clear",
   "version": 1
  },
@@ -17596,6 +17758,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51737": {
+  "blocked": [],
+  "head": "a7217a0a3b6e4176db7eac0db9f0f9c4c162ba0b",
+  "labels": [],
+  "merge_commit": "82f1bd8f5a7c7407010d77613d0a92b9bca6a87a",
+  "merged_at": "2026-12-16T16:28:44Z",
+  "pr": "51737",
+  "red": [],
+  "run_id": 47986863898,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47986863898",
+  "source": "gate",
+  "title": "Keep `legacy` in the saved config of `LlamaTokenizer`",
+  "verdict": "clear",
+  "version": 1
+ },
  "51738": {
   "blocked": [],
   "head": "c371a77189afa51a07fb31617f27136200fb640a",
@@ -17699,6 +17876,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "51749": {
+  "blocked": [],
+  "head": "d0ed426efcfce3201c0e9156179f72c7d91e4aac",
+  "labels": [],
+  "merge_commit": "87fb05e80cf4547b794c6f53254c668e31bbd541",
+  "merged_at": "2026-12-16T22:52:08Z",
+  "pr": "51749",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49887774669,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49887774669",
+  "source": "not-run",
+  "title": "[Docs] Remove the pipeline web server guide",
+  "verdict": "clear",
+  "version": 1
+ },
  "51751": {
   "blocked": [],
   "head": "eac40469b17bf5999f13cf16347a18d80efe382e",
@@ -17751,6 +17944,30 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48280573686",
   "source": "gate",
   "title": "Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51759": {
+  "blocked": [],
+  "head": "731d049cb9dcf2e35b4bf7a016d0d270d8edc403",
+  "labels": [],
+  "merge_commit": "f9f2ebeb9acfead6575f3b591f564e5eb30bc1f3",
+  "merged_at": "2026-12-16T16:27:12Z",
+  "pr": "51759",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "0993ca9dd9a29771067c47e1808292c5620a87cd",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 47973292522,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/47973292522",
+  "source": "gate",
+  "title": "Return overflowing tokens for every item of a `PythonBackend` batch",
   "verdict": "clear",
   "version": 1
  },
@@ -17911,6 +18128,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51804": {
+  "blocked": [],
+  "head": "0d356347d7128d296d5ebd8911bdd27ebf74c878",
+  "labels": [],
+  "merge_commit": "e29a6910a9197592ecd352851a46495322da84f3",
+  "merged_at": "2026-12-16T10:41:12Z",
+  "pr": "51804",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49589065939,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49589065939",
+  "source": "gate",
+  "title": "Remove deprecated image_processor and PyAV path from VideoClassificationPipeline",
+  "verdict": "clear",
+  "version": 1
+ },
  "51805": {
   "blocked": [],
   "head": "42059c2bb918342c2c92636a38f44fd183f5e5ba",
@@ -18031,6 +18272,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51824": {
+  "blocked": [],
+  "head": "626ef9164e0cad325f277a5ae9b68499dd266d9c",
+  "labels": [],
+  "merge_commit": "101c485fcbea3e92ec87fd40f9c0285b117fae1a",
+  "merged_at": "2026-12-16T14:29:19Z",
+  "pr": "51824",
+  "red": [],
+  "run_id": 48076267547,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/48076267547",
+  "source": "gate",
+  "title": "Shard the Mllama decoder under tensor parallelism",
+  "verdict": "clear",
+  "version": 1
+ },
  "51825": {
   "blocked": [],
   "head": "03ba69bf04d2bfabd53a34a602e62307b9307ff7",
@@ -18092,6 +18348,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47816007075",
   "source": "gate",
   "title": "[Masking] Avoid int32 intermediate allocation in build_selection_mask",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51831": {
+  "blocked": [],
+  "head": "b03741431b73ebb95338c676a1300c9c1eb31237",
+  "labels": [],
+  "merge_commit": "f5809b814fbe145f992efac14afba82e42c5c3e6",
+  "merged_at": "2026-12-16T13:37:47Z",
+  "pr": "51831",
+  "red": [],
+  "run_id": 49780825286,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49780825286",
+  "source": "gate",
+  "title": "Fix loading tied weights when the TP plan shards only one of them",
   "verdict": "clear",
   "version": 1
  },
@@ -18199,6 +18470,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/47874029538",
   "source": "gate",
   "title": "Update dev",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51844": {
+  "blocked": [],
+  "head": "16dadfbc05580023365effff9a7982bb6ebdc086",
+  "labels": [],
+  "merge_commit": "2c43ed3aacd2a3891531b3309b8288c808a7c192",
+  "merged_at": "2026-12-16T16:04:29Z",
+  "pr": "51844",
+  "red": [],
+  "run_id": 49832603373,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49832603373",
+  "source": "gate",
+  "title": "Move each indexer's scoring and selection into a selector layer",
   "verdict": "clear",
   "version": 1
  },
@@ -18892,6 +19178,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51960": {
+  "blocked": [],
+  "head": "9f5189a39d065c306066a3a80110d8add8adfe73",
+  "labels": [],
+  "merge_commit": "a1aa7def60bd76dd9f272a73d583ed8af6a84f1a",
+  "merged_at": "2026-12-17T08:34:46Z",
+  "pr": "51960",
+  "red": [],
+  "run_id": 49898144954,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49898144954",
+  "source": "gate",
+  "title": "OpenVINO exporter: drop unused `_patch_fftn` and `_patch_ifftn`",
+  "verdict": "clear",
+  "version": 1
+ },
  "51961": {
   "blocked": [],
   "head": "c866b7b53f543e986bab8b10412a4ec55cec4966",
@@ -18991,6 +19292,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48564467452",
   "source": "gate",
   "title": "Fix pad token in beam search",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51974": {
+  "blocked": [],
+  "head": "ab8117a7eeda70ae865933323b36a88f52deceeb",
+  "labels": [],
+  "merge_commit": "0d589c3e5aab96f44d93a4712c453b3967dac433",
+  "merged_at": "2026-12-17T06:27:27Z",
+  "pr": "51974",
+  "red": [],
+  "run_id": 49985951120,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49985951120",
+  "source": "gate",
+  "title": "[CB] Yield queued results when the manager stops and terminate the docs example loop",
   "verdict": "clear",
   "version": 1
  },
@@ -19183,6 +19499,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "52001": {
+  "blocked": [],
+  "head": "fbf60f6de8d68738940fdbacea8ee6d5eab8e7c1",
+  "labels": [],
+  "merge_commit": "4b25af83c68fb4faeadf9ece1316b71da2058fee",
+  "merged_at": "2026-12-16T15:06:51Z",
+  "pr": "52001",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "b97eb5bba6acad37c2afcd44af190489a06ae351",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 48762080335,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/48762080335",
+  "source": "gate",
+  "title": "Fix trainer in-place loss",
+  "verdict": "clear",
+  "version": 1
+ },
  "52002": {
   "blocked": [],
   "head": "c22cde210f14a652187eb4f69b9d3c65d449f1b1",
@@ -19236,6 +19576,45 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48772290449",
   "source": "gate",
   "title": "Deprecate creating a cache without config",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52013": {
+  "blocked": [],
+  "head": "974cc618a7960c0a13b7c9b39e114a45eec42c1a",
+  "labels": [],
+  "merge_commit": "e048ff1e762579436d43cb6bc3b736d0702dad7c",
+  "merged_at": "2026-12-16T19:25:27Z",
+  "pr": "52013",
+  "red": [],
+  "run_id": 49860886603,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49860886603",
+  "source": "gate",
+  "title": "Static sliding-window cache as a ring buffer",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52017": {
+  "blocked": [],
+  "head": "1e741dc98f3c9bb6a90a10b61df51a28608c32dc",
+  "labels": [],
+  "merge_commit": "5e504a35c65b6116a4fc0e63597f186efa1b12ab",
+  "merged_at": "2026-12-16T13:41:53Z",
+  "pr": "52017",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "6a3173642575325304d4bfd9a419706f4f281ae2",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49616534286,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49616534286",
+  "source": "gate",
+  "title": "Fall back to the PyTorch implementation when the Hub cannot be reached while loading kernels",
   "verdict": "clear",
   "version": 1
  },
@@ -19596,6 +19975,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52095": {
+  "blocked": [],
+  "head": "dc1315bf070429a79e51b3f36fa55c71221cf75d",
+  "labels": [],
+  "merge_commit": "ef7a7a5819c63b99c8b1c418b07527fff217160f",
+  "merged_at": "2026-12-16T10:00:28Z",
+  "pr": "52095",
+  "red": [],
+  "run_id": 49564591460,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49564591460",
+  "source": "gate",
+  "title": "Support a `longest_edge`-only size in DETR image processors (Table Transformer v1.1)",
+  "verdict": "clear",
+  "version": 1
+ },
  "52099": {
   "blocked": [],
   "head": "bcdbacbda8e36f8d6b45ef9ea853887586de0a7f",
@@ -19695,6 +20089,82 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49594257064",
   "source": "gate",
   "title": "[Kernels] Use the current model device when refreshing kernels",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52133": {
+  "blocked": [],
+  "head": "2ddbade9d22a44b6f3aef269ca4a72a58688cde9",
+  "labels": [],
+  "merge_commit": "6e791ae90babe0982dc694c7763772427804178e",
+  "merged_at": "2026-12-16T13:23:43Z",
+  "pr": "52133",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49769527274,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49769527274",
+  "source": "not-run",
+  "title": "expectations adjusted",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52139": {
+  "blocked": [],
+  "head": "f3ac1c93526889672f6881816b0f54642b05c54e",
+  "labels": [],
+  "merge_commit": "222a87eb33743255d92a77c31b74dfb444e13cfe",
+  "merged_at": "2026-12-16T15:15:32Z",
+  "pr": "52139",
+  "red": [],
+  "run_id": 49786897647,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49786897647",
+  "source": "gate",
+  "title": "Drop Detr partial backbone freeze",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52143": {
+  "blocked": [],
+  "head": "704199f5b3d8ef7c9b4cf554a1b11f217a9f839c",
+  "labels": [],
+  "merge_commit": "f9782f815cf4a249e87d844910a41b206690b3e3",
+  "merged_at": "2026-12-16T14:32:33Z",
+  "pr": "52143",
+  "red": [],
+  "run_id": 49791756319,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49791756319",
+  "source": "gate",
+  "title": "Stop warning that PhiMoE's short_mscale and long_mscale RoPE keys are unrecognized",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52144": {
+  "blocked": [],
+  "head": "68ba3b1e897bb7481aea1acb8b9d0d1cb70418db",
+  "labels": [],
+  "merge_commit": "409eccc750169e0f43f8cb75ab1080d2c13dfb44",
+  "merged_at": "2026-12-16T14:31:10Z",
+  "pr": "52144",
+  "red": [],
+  "run_id": 49792861531,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49792861531",
+  "source": "gate",
+  "title": "Fix stop string matching for Python byte-level tokenizers",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52165": {
+  "blocked": [],
+  "head": "ba3b8eb0e33112ea22a106d6603cbf9818012185",
+  "labels": [],
+  "merge_commit": "8b0808c487008ece0047464fc250569054dbc5e2",
+  "merged_at": "2026-12-16T17:37:22Z",
+  "pr": "52165",
+  "red": [],
+  "run_id": 49854925462,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49854925462",
+  "source": "gate",
+  "title": "Small BC config fix",
   "verdict": "clear",
   "version": 1
  }
