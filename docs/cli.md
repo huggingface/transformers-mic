@@ -993,8 +993,11 @@ the new block into each workspace lock before its next export. `tmic retire NAME
 removing one contract (and its known failures), for example one replaced by a
 build from a trained checkpoint; `--execute` uploads it. Preview first, then use `--execute` to upload. A concurrent
 Hub update rejects the commit; rerun to review the new state.
-`--transformers-checkout PATH` writes only `tests/contracts.lock` after upload.
-Neither command commits or opens a framework PR.
+Neither command writes to a Transformers checkout, commits or opens a framework PR:
+Transformers CI and `make run-mic` check against the fleet's `main`, with each
+contract at the values the checked commit contains (fleet history and merged
+record-mic overlays), so an executed export applies to the next run.
+`--transformers-checkout` is still accepted and ignored.
 
 To adopt an existing dataset revision without exporting a workspace:
 

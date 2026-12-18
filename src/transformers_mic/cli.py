@@ -496,7 +496,7 @@ No Git commit or framework PR is created automatically.""",
     )
     export.add_argument(
         "--transformers-checkout",
-        help="Write tests/contracts.lock after a successful upload",
+        help="Deprecated and ignored: Transformers checks against the fleet's main and keeps no tests/contracts.lock",
     )
     export.add_argument("--fleet", choices=tuple(fleet.FILES), default="control")
     export.add_argument("--expected-revision", help="Reject upload if the dataset changed since preview")

@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Transformers no longer pins the fleet in `tests/contracts.lock` (transformers#52129): `tmic export --execute`
+  no longer writes that file, `--transformers-checkout` is accepted and ignored, and the selector no longer
+  selects the whole fleet when the file changes. `tmic pin` still writes it on request.
+
 ### Added
 
 - `known_failures` entries can be scoped to integrations (`"integrations": ["vllm"]`), like `variants` and
