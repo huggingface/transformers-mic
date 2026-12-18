@@ -161,6 +161,13 @@ jobs:
             echo "| --- | --- | --- | --- |"
             jq -r '"| \(.target) | \(.status) | \(.selected_by // "not selected") | \((.failures // []) | join("; ") | .[0:300] | gsub("\\|"; "\\\\|") | gsub("\n"; " ")) |"' "$OUT/results.jsonl"
           } >> "$GITHUB_STEP_SUMMARY"
+          # No record at all means run.py died before any contract ran (an import
+          # error, a broken install): say so, or the summary is just an empty table.
+          if [[ ! -s "$OUT/results.jsonl" ]]; then
+            { echo; echo "**No contract ran.** Last lines of \`run.err\`:"; echo; echo '```'
+              tail -5 "$OUT/run.err" 2> /dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            echo "::error::no fixture contract ran on $REF ($SHA): $(tail -1 "$OUT/run.err" 2> /dev/null)"
+          fi
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
