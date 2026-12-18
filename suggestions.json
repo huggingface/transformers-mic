@@ -1693,6 +1693,18 @@
    ]
   },
   {
+   "checkpoint": "eustlb/higgs-audio-v2-generation-3B-base",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "higgs_audio_v2",
+   "other": 2,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length",
+    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_generate_continue_from_cache"
+   ]
+  },
+  {
    "checkpoint": "skt/A.X-K1",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1770,17 +1782,6 @@
    "tests": [
     "tests/models/fsmt/test_modeling_fsmt.py::FSMTModelTest::test_torch_export_generate_dynamic",
     "tests/models/fsmt/test_modeling_fsmt.py::FSMTModelTest::test_torch_export_generate_static"
-   ]
-  },
-  {
-   "checkpoint": "eustlb/higgs-audio-v2-generation-3B-base",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "higgs_audio_v2",
-   "other": 1,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length"
    ]
   },
   {
@@ -2495,6 +2496,20 @@
    ]
   },
   {
+   "checkpoint": "trl-internal-testing/tiny-Qwen3ForCausalLM",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "tensor_parallel",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_0_equal",
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_1_different",
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelLayer::test_norm_grad_with_and_without_kernels",
+    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_sharded_differently"
+   ]
+  },
+  {
    "checkpoint": "facebook/blenderbot-90M",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2630,19 +2645,6 @@
     "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic",
     "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_dynamic_static_cache",
     "tests/models/t5gemma/test_modeling_t5gemma.py::T5GemmaModelTest::test_torch_export_generate_static"
-   ]
-  },
-  {
-   "checkpoint": "trl-internal-testing/tiny-Qwen3ForCausalLM",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "tensor_parallel",
-   "other": 2,
-   "shrinkable": false,
-   "tests": [
-    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_0_equal",
-    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_matches_tp1_1_different",
-    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelLayer::test_norm_grad_with_and_without_kernels"
    ]
   },
   {

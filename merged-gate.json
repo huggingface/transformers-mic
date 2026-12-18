@@ -3540,6 +3540,24 @@
   "verdict": "clear",
   "version": 1
  },
+ "50107": {
+  "blocked": [],
+  "head": "6f3f0906eeffc5317027d0d7fe3bccebf85a3596",
+  "labels": [
+   "Audio",
+   "New model"
+  ],
+  "merge_commit": "7d5317c9285435ae0ccac2b686d1111d6ed77de1",
+  "merged_at": "2026-12-17T12:53:51Z",
+  "pr": "50107",
+  "red": [],
+  "run_id": 50033763943,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50033763943",
+  "source": "gate",
+  "title": "[Yue2] Add acoustic tokenizer",
+  "verdict": "clear",
+  "version": 1
+ },
  "50117": {
   "blocked": [],
   "head": "c1354887147978889e95656f04a09da618b02e04",
@@ -14687,6 +14705,30 @@
   "verdict": "clear",
   "version": 1
  },
+ "51260": {
+  "blocked": [],
+  "head": "61d8dd4d3cd96f844a53075588f7f6eb16da0ed5",
+  "labels": [],
+  "merge_commit": "65c6e7878dcb134785d0df73ff9aad12236590d2",
+  "merged_at": "2026-12-17T11:30:35Z",
+  "pr": "51260",
+  "red": [
+   {
+    "contract": "DeepSeek-V4-Flash",
+    "failure": "next_token_ids: [93593, 3725] != [14714, 3725]",
+    "fleet": "prototypes",
+    "fleet_revision": "b97eb5bba6acad37c2afcd44af190489a06ae351",
+    "target": "DeepSeek-V4-Flash-0731-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 49192491300,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49192491300",
+  "source": "gate",
+  "title": "Fix activation-checkpointing leak of shared KV states",
+  "verdict": "clear",
+  "version": 1
+ },
  "51265": {
   "blocked": [],
   "head": "7269801fe1c430f105785e5c82d00260856e049d",
@@ -16196,6 +16238,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/46462772104",
   "source": "not-run",
   "title": "[docs] Rollback cache",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51521": {
+  "blocked": [],
+  "head": "b3c08440b455316418081ed201b41bf7ab3dc93f",
+  "labels": [],
+  "merge_commit": "af060611f1a6e3714c5ee13e45a9178868df7412",
+  "merged_at": "2026-12-17T17:37:41Z",
+  "pr": "51521",
+  "red": [],
+  "run_id": 50107679547,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50107679547",
+  "source": "gate",
+  "title": "Compute the MiniMax-M2, MiniMax-M3 and Step-3.7 routers in float32",
   "verdict": "clear",
   "version": 1
  },
@@ -18667,6 +18724,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51877": {
+  "blocked": [],
+  "head": "a8e4b1ddfff8a4a8652a500b812820c9eee4e76b",
+  "labels": [],
+  "merge_commit": "8d0291fbb9d34aaa705c43616fbf7988740ee75d",
+  "merged_at": "2026-12-17T14:07:10Z",
+  "pr": "51877",
+  "red": [],
+  "run_id": 50029705045,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50029705045",
+  "source": "gate",
+  "title": "GC and caching",
+  "verdict": "clear",
+  "version": 1
+ },
  "51878": {
   "blocked": [],
   "head": "317100fe90a1740fc8521f7411a3baeae44f2358",
@@ -18743,6 +18815,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48125427080",
   "source": "gate",
   "title": "fix(kernels): Fall back to the PyTorch implementation when the hub kernels can't be loaded offline",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51889": {
+  "blocked": [],
+  "head": "d1b650ee6c3b0134c839d09a5338420985f38067",
+  "labels": [],
+  "merge_commit": "618d7e35238e142306e4a607cc7e2cf39db03fa5",
+  "merged_at": "2026-12-17T16:29:01Z",
+  "pr": "51889",
+  "red": [],
+  "run_id": 50065066000,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50065066000",
+  "source": "gate",
+  "title": "Cast the unquantized weights merged by a model converter to the param dtype when loading FP8 checkpoints",
   "verdict": "clear",
   "version": 1
  },
@@ -19124,6 +19211,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51953": {
+  "blocked": [],
+  "head": "fe14316928fe60beeea528a1d0918574c652e1f5",
+  "labels": [],
+  "merge_commit": "200faa6b24586b38d3884a57744983d4c148d090",
+  "merged_at": "2026-12-17T11:20:53Z",
+  "pr": "51953",
+  "red": [],
+  "run_id": 49209989759,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49209989759",
+  "source": "gate",
+  "title": "Install hooks early for csm with generate",
+  "verdict": "clear",
+  "version": 1
+ },
  "51954": {
   "blocked": [],
   "head": "1e19b8c9aa7c958013fc81e494be1e3a06c9506b",
@@ -19136,6 +19238,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49196285282",
   "source": "gate",
   "title": "Fix model parallel bug for molmo3 and ovis2_5",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51955": {
+  "blocked": [],
+  "head": "c3ec7d34178f400dacc197f96361b2c099af8e1d",
+  "labels": [],
+  "merge_commit": "260ff4cbf5dffd77e001d4fd5f09fea2bd662dd7",
+  "merged_at": "2026-12-17T13:08:30Z",
+  "pr": "51955",
+  "red": [],
+  "run_id": 49965667514,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49965667514",
+  "source": "gate",
+  "title": "Fix `torch.compile` of SAM2-video models",
   "verdict": "clear",
   "version": 1
  },
@@ -19347,6 +19464,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48584382674",
   "source": "gate",
   "title": "Exporters: NNCFTorchFXQuantizer requires torchao, so do its tests",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51978": {
+  "blocked": [],
+  "head": "c393c85fb4699c45eb06e1a16e5af251d19d9b39",
+  "labels": [],
+  "merge_commit": "b09f216491b79987169aaea4bc176f2ab813e82a",
+  "merged_at": "2026-12-17T14:27:32Z",
+  "pr": "51978",
+  "red": [],
+  "run_id": 50071694911,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50071694911",
+  "source": "gate",
+  "title": "Fix StaticCache overflow in MTP and DFlash candidate generators",
   "verdict": "clear",
   "version": 1
  },
@@ -19990,6 +20122,22 @@
   "verdict": "clear",
   "version": 1
  },
+ "52098": {
+  "blocked": [],
+  "head": "46bd10aa03ee69245ab9d333ecdef7a0a0f5e97d",
+  "labels": [],
+  "merge_commit": "142d60f16f83571a1704572afc3d257931da55d0",
+  "merged_at": "2026-12-17T12:30:29Z",
+  "pr": "52098",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50014266314,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50014266314",
+  "source": "not-run",
+  "title": "[DeepSpeed] Only keep used weight conversions on ZeRO-3 load",
+  "verdict": "clear",
+  "version": 1
+ },
  "52099": {
   "blocked": [],
   "head": "bcdbacbda8e36f8d6b45ef9ea853887586de0a7f",
@@ -20092,6 +20240,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52112": {
+  "blocked": [],
+  "head": "5117b8465d2cc22c594b2e4ac4b454b90702bfbf",
+  "labels": [],
+  "merge_commit": "ee3e864edae097f0341245dcd172e7d504e668ad",
+  "merged_at": "2026-12-17T15:14:35Z",
+  "pr": "52112",
+  "red": [],
+  "run_id": 49820553980,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49820553980",
+  "source": "gate",
+  "title": "[serve] Fix loading custom model architectures with --trust-remote-code",
+  "verdict": "clear",
+  "version": 1
+ },
  "52133": {
   "blocked": [],
   "head": "2ddbade9d22a44b6f3aef269ca4a72a58688cde9",
@@ -20105,6 +20268,22 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49769527274",
   "source": "not-run",
   "title": "expectations adjusted",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52134": {
+  "blocked": [],
+  "head": "6c903feea8e9cb7fc1ce42607965dd8e4589ce16",
+  "labels": [],
+  "merge_commit": "123372edf85b624e952e3720df1d5ea2a502fce9",
+  "merged_at": "2026-12-18T06:37:31Z",
+  "pr": "52134",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 49771377145,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/49771377145",
+  "source": "not-run",
+  "title": "Fix flaky Ergo FSDP2 mixed-dtype training test",
   "verdict": "clear",
   "version": 1
  },
@@ -20153,6 +20332,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52155": {
+  "blocked": [],
+  "head": "d9876eaee2493ca92c3a4c8576a632525c8c6e4f",
+  "labels": [],
+  "merge_commit": "c2934cb8cb5ef93b16283836ed812d187ed6a18c",
+  "merged_at": "2026-12-17T17:35:15Z",
+  "pr": "52155",
+  "red": [],
+  "run_id": 50106767276,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50106767276",
+  "source": "gate",
+  "title": "Fix RoPE warnings when loading Qwen2-VL and Qwen2.5-VL checkpoints saved with v4",
+  "verdict": "clear",
+  "version": 1
+ },
  "52165": {
   "blocked": [],
   "head": "ba3b8eb0e33112ea22a106d6603cbf9818012185",
@@ -20165,6 +20359,53 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49854925462",
   "source": "gate",
   "title": "Small BC config fix",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52189": {
+  "blocked": [],
+  "head": "3f008f79b1d104bc612ea06e763a45f8902c2663",
+  "labels": [],
+  "merge_commit": "9aa379702219a1041c426d11b7fefda5a750564e",
+  "merged_at": "2026-12-17T11:06:44Z",
+  "pr": "52189",
+  "red": [],
+  "run_id": 50031340639,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50031340639",
+  "source": "gate",
+  "title": "Fix the static ring buffer under a second compile and in OpenVINO export",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52208": {
+  "blocked": [],
+  "head": "312f5f4a0b37ad2604988bb45279ceb403c4940d",
+  "labels": [],
+  "merge_commit": "24ef3b5a4d669d99a6eb9d31f631c04d5c4313ce",
+  "merged_at": "2026-12-17T16:29:26Z",
+  "pr": "52208",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50094487330,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50094487330",
+  "source": "not-run",
+  "title": "Fix `assistant_confidence_threshold` docstring: the adjusted value resets on each generate call",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52212": {
+  "blocked": [],
+  "head": "e93f6fa8fb7a61f1829c875ca83b38e486699d9b",
+  "labels": [],
+  "merge_commit": "bf24d72bac06bfc853f12117e27c45e99627cec6",
+  "merged_at": "2026-12-17T19:11:49Z",
+  "pr": "52212",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50133883751,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50133883751",
+  "source": "not-run",
+  "title": "SGLang CI: allow SGLang's `DeepseekVLV2Config` registration",
   "verdict": "clear",
   "version": 1
  }

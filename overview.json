@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 365,
+ "awaiting_verdict": 368,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -15,10 +15,10 @@
  },
  "drafts_per_day": 2,
  "false_alarms": {
-  "false_positive_cases": 307,
-  "false_positive_prs": 23,
+  "false_positive_cases": 308,
+  "false_positive_prs": 24,
   "prs_not_their_fault": 364,
-  "prs_with_failure": 445
+  "prs_with_failure": 446
  },
  "merged_gate": {
   "blocked": 5,
@@ -27,7 +27,7 @@
    "real": 5,
    "to-review": 0
   },
-  "merged": 582,
+  "merged": 562,
   "pending": 0,
   "rows": [
    {
@@ -105,10 +105,10 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-17",
-   "2026-12-17"
+   "2026-11-18",
+   "2026-12-18"
   ],
-  "with_red": 163
+  "with_red": 164
  },
  "missed": {
   "awaiting_verdict": 92,
@@ -202,25 +202,25 @@
   },
   {
    "checkpoint": "arcee-ai/trinity-nano-preview",
-   "draft": "queued",
+   "draft": "failure",
    "model": "afmoe",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50016556427",
    "shrink": "",
    "shrinkable": true
   },
   {
    "checkpoint": "CohereLabs/command-a-vision-07-2025",
-   "draft": "queued",
+   "draft": "failure",
    "model": "cohere2_vision",
    "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50016559604",
    "shrink": "",
    "shrinkable": true
   },
@@ -274,9 +274,9 @@
   },
   {
    "checkpoint": "inceptionai/Jais-2-8B-Chat",
-   "draft": "",
+   "draft": "queued",
    "model": "jais2",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -310,9 +310,9 @@
   },
   {
    "checkpoint": "adept/persimmon-8b-base",
-   "draft": "",
+   "draft": "queued",
    "model": "persimmon",
-   "next_batch": true,
+   "next_batch": false,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -324,7 +324,7 @@
    "checkpoint": "OpenGVLab/pvt_v2_b0",
    "draft": "",
    "model": "pvt_v2",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -336,7 +336,7 @@
    "checkpoint": "facebook/regnet-y-040",
    "draft": "",
    "model": "regnet",
-   "next_batch": false,
+   "next_batch": true,
    "other": 0,
    "real_checkpoint": 1,
    "regressions": 1,
@@ -5424,7 +5424,7 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 429,
+  "not-covered": 431,
   "not-reproduced": 23,
   "out-of-scope": 347,
   "pending": 0,
@@ -5432,6 +5432,6 @@
  },
  "window": [
   "2026-10-20",
-  "2026-12-17"
+  "2026-12-18"
  ]
 }

@@ -1634,6 +1634,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "51877#higgs_audio_v2": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "51924#shared": {
   "verdict": "not-covered",
   "version": 9
@@ -3781,6 +3785,10 @@
   "version": 9
  },
  "sticky#tensor_parallel#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#tensor_parallel#2026-12-17": {
   "verdict": "not-covered",
   "version": 9
  },

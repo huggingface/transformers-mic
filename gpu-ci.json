@@ -6402,6 +6402,18 @@
    "tests/models/qwen4_moe/test_modeling_qwen4_moe.py::Qwen4MoeVisionText2TextModelTest::test_generate_with_mtp"
   ]
  },
+ "51877#higgs_audio_v2": {
+  "bad_commit": "8d0291fbb9d34aaa705c43616fbf7988740ee75d",
+  "date": "2026-12-18",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50208936588/job/154856688499",
+  "mic": "not-covered",
+  "model": "higgs_audio_v2",
+  "pr": "51877",
+  "tests": [
+   "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_generate_continue_from_cache"
+  ]
+ },
  "51924#shared": {
   "bad_commit": "517f63f36e4859b2351df4030abc6065b4442189",
   "date": "2026-12-10",
@@ -12855,6 +12867,18 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelLayer::test_norm_grad_with_and_without_kernels"
+  ]
+ },
+ "sticky#tensor_parallel#2026-12-17": {
+  "date": "2026-12-17",
+  "day": 20804,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "tensor_parallel",
+  "run_id": "50208936588",
+  "signal": "ConnectionResetError",
+  "tests": [
+   "tests/tensor_parallel/test_tensor_parallel.py::TestTensorParallelTiedWeights::test_checkpoint_with_both_tied_keys_sharded_differently"
   ]
  },
  "sticky#udop#2026-10-16": {
