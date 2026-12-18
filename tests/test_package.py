@@ -322,7 +322,7 @@ def exported(call, name):
     return fleet.from_tables({Path(path).stem: value for path, value in files.items()})
 
 
-def test_export_publishes_dataset_and_writes_only_sha(workspace, dataset, tmp_path):
+def test_export_publishes_dataset_and_never_writes_the_checkout(workspace, dataset, tmp_path, capsys):
     approve_receipts(workspace)
     target = tmp_path / "transformers"
     args = SimpleNamespace(workspace=workspace.root, transformers_checkout=target, execute=False)
@@ -339,11 +339,9 @@ def test_export_publishes_dataset_and_writes_only_sha(workspace, dataset, tmp_pa
     assert lock["contracts"]["Other"] == read(dataset[0])["contracts"]["Other"]
     assert "path" not in lock["contracts"]["BERT"]["integration"]
     assert all("path" not in p for p in lock["contracts"]["BERT"]["fixtures"].values())
-    assert list(target.rglob("*")) == [
-        target / "tests",
-        target / "tests/contracts.lock",
-    ]
-    assert (target / "tests/contracts.lock").read_text() == "b" * 40 + "\n"
+    # --transformers-checkout is ignored: Transformers checks against the fleet's main, with no pin.
+    assert not target.exists()
+    assert "contracts.lock" not in capsys.readouterr().out
     assert "BERT" not in read(dataset[0])["contracts"]  # cached download is never edited
 
 
@@ -543,7 +541,8 @@ def test_contract_infrastructure_and_baseline_changes_select_cases():
     selector = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(selector)
     cases = {"BERT": ["bert"], "mic-vit": ["vit"]}
-    assert set(selector.select(["tests/contracts.lock"], cases)) == set(cases)
+    # Transformers keeps no fleet pin any more: its old pin file selects nothing.
+    assert selector.select(["tests/contracts.lock"], cases) == {}
     assert set(selector.select(["tests/contracts/prototype-fleet.lock"], cases)) == set(cases)
     assert set(selector.select(["tests/contracts/expectations/mic-vit/cpu-x86_64/a.json"], cases)) == {"mic-vit"}
 

@@ -2422,7 +2422,6 @@ def export(args):
         rows = fleet.with_history(fleet.download_history(fleet_name, revision), history)
         files[fleet.table_path(fleet_name, fleet.HISTORY)] = fleet.history_csv(rows)
     executed = getattr(args, "execute", False)
-    checkout = getattr(args, "transformers_checkout", None)
     if executed:
         commit = HfApi().create_commit(
             repo_id=fleet.REPOSITORY,
@@ -2434,8 +2433,6 @@ def export(args):
             commit_message=f"Update {destination_name} in the {fleet_name} fleet",
         )
         revision = commit.oid
-        if checkout:
-            fleet.pin(checkout, revision)
     print(
         json.dumps(
             {
@@ -2446,7 +2443,8 @@ def export(args):
                 "execute": executed,
                 "history": history,
                 "contracts": old["contracts"],
-                "next": "Review the dataset update and the tests/contracts.lock diff."
+                "next": "Review the dataset update. Transformers CI checks against the fleet's main, so it "
+                "applies to the next run; there is no pin to update."
                 if executed
                 else "Review this preview, then repeat with --execute to upload."
                 + (" This export moves pins: --execute needs --since." if history and not since else ""),
