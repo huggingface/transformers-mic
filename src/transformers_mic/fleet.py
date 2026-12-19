@@ -122,7 +122,7 @@ def to_tables(lock, framework=FRAMEWORK):
     for key, entry in lock.get("known_failures", {}).items():
         contract, _, target = key.partition("/")
         entry = {"issue": entry} if isinstance(entry, str) else entry
-        if not target or set(entry) - {"issue", "match", "skip_outputs"}:
+        if not target or isinstance(entry, list) or set(entry) - {"issue", "match", "skip_outputs"}:
             raise ValueError(f"known_failures[{key}] cannot be stored in the fleet tables")
         known.append(
             {
