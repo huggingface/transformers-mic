@@ -276,9 +276,11 @@
  },
  "jais2": {
   "checkpoint": "inceptionai/Jais-2-8B-Chat",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-18T09:06:32Z",
-  "status": "queued"
+  "run_id": 50262936130,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/50262936130"
  },
  "jetmoe": {
   "checkpoint": "jetmoe/jetmoe-8b",
@@ -431,9 +433,11 @@
  },
  "persimmon": {
   "checkpoint": "adept/persimmon-8b-base",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-18T09:06:32Z",
-  "status": "queued"
+  "run_id": 50262939211,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/50262939211"
  },
  "plbart": {
   "checkpoint": "uclanlp/plbart-java-cs",
@@ -470,6 +474,12 @@
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/43398433481"
  },
+ "pvt_v2": {
+  "checkpoint": "OpenGVLab/pvt_v2_b0",
+  "conclusion": null,
+  "dispatched_at": "2026-12-19T09:05:48Z",
+  "status": "queued"
+ },
  "qianfan_ocr": {
   "checkpoint": "bairongz/QianfanOCR",
   "conclusion": "success",
@@ -487,6 +497,12 @@
   "shrink": "shrink/41626641849/shrink-Qwen3.5-0.8B-mic.html",
   "status": "completed",
   "url": "https://github.com/huggingface/transformers-mic/actions/runs/41626641849"
+ },
+ "regnet": {
+  "checkpoint": "facebook/regnet-y-040",
+  "conclusion": null,
+  "dispatched_at": "2026-12-19T09:05:48Z",
+  "status": "queued"
  },
  "sapiens2": {
   "checkpoint": "facebook/sapiens2-pretrain-0.4b",

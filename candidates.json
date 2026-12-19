@@ -13564,7 +13564,8 @@
  "52158#huggingface-mic/mask2former-swin-tiny-coco-instance-mic|mask2former-swin-tiny-coco-instance-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mask2former-swin-tiny-coco-instance-mic|mask2former-swin-tiny-coco-instance-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
-   "d1bb32fb0c41d82ada2844e90791add65b5ccdec"
+   "d1bb32fb0c41d82ada2844e90791add65b5ccdec",
+   "5e5dc6077594f9494fdf435aa31a14e5bd7ab775"
   ],
   "failure": "training.loss: max delta 0.052 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13572,7 +13573,7 @@
   "first_seen": "2026-12-18",
   "key": "52158#huggingface-mic/mask2former-swin-tiny-coco-instance-mic|mask2former-swin-tiny-coco-instance-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20805,
+  "last_seen": 20806,
   "merged_at": null,
   "outcome": "open",
   "pr": "52158",
@@ -13585,7 +13586,8 @@
   "case": "huggingface-mic/yolos-small-mic|yolos-small-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "8cb417a831bd14f55823ec1da19ffc74bb2820de",
-   "d1bb32fb0c41d82ada2844e90791add65b5ccdec"
+   "d1bb32fb0c41d82ada2844e90791add65b5ccdec",
+   "5e5dc6077594f9494fdf435aa31a14e5bd7ab775"
   ],
   "failure": "training.loss: max delta 0.00021 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -13593,7 +13595,7 @@
   "first_seen": "2026-12-17",
   "key": "52158#huggingface-mic/yolos-small-mic|yolos-small-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20805,
+  "last_seen": 20806,
   "merged_at": null,
   "outcome": "open",
   "pr": "52158",
@@ -13622,6 +13624,69 @@
   "pr_title": "Keep a generic Hub tokenizer_class for model types with an incorrect one",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=49953902372%3A1&var-pr=52177&var-gh_run_id=49953902372",
   "weights": "random"
+ },
+ "52253#huggingface-mic/whisper-mic|whisper-mic|bfloat16|": {
+  "case": "huggingface-mic/whisper-mic|whisper-mic|bfloat16|",
+  "commits": [
+   "3874a1650d71bc19e0cc62f977b9aecbc3c6417d"
+  ],
+  "failure": ", in _generate_candidates\n    assistant_output = self.assistant_model.generate(**generation_args, **self.assistant_kwargs)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/deprecation.py\", l",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1797616125.828336,
+  "first_seen": "2026-12-19",
+  "key": "52253#huggingface-mic/whisper-mic|whisper-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20806,
+  "merged_at": null,
+  "outcome": "fixed-by-push",
+  "pr": "52253",
+  "pr_state": "open",
+  "pr_title": "Fix logits processors being applied twice if provided manually",
+  "recovered": "after-push",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50352486848%3A1&var-pr=52253&var-gh_run_id=50352486848",
+  "weights": "overfit"
+ },
+ "52253#huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|bfloat16|": {
+  "case": "huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|bfloat16|",
+  "commits": [
+   "3874a1650d71bc19e0cc62f977b9aecbc3c6417d"
+  ],
+  "failure": ", in _generate_candidates\n    assistant_output = self.assistant_model.generate(**generation_args, **self.assistant_kwargs)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/deprecation.py\", l",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1797616125.828336,
+  "first_seen": "2026-12-19",
+  "key": "52253#huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20806,
+  "merged_at": null,
+  "outcome": "fixed-by-push",
+  "pr": "52253",
+  "pr_state": "open",
+  "pr_title": "Fix logits processors being applied twice if provided manually",
+  "recovered": "after-push",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50352486848%3A1&var-pr=52253&var-gh_run_id=50352486848",
+  "weights": "overfit"
+ },
+ "52253#huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|default|": {
+  "case": "huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|default|",
+  "commits": [
+   "3874a1650d71bc19e0cc62f977b9aecbc3c6417d"
+  ],
+  "failure": ", in _generate_candidates\n    assistant_output = self.assistant_model.generate(**generation_args, **self.assistant_kwargs)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/deprecation.py\", l",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1797616125.828336,
+  "first_seen": "2026-12-19",
+  "key": "52253#huggingface-mic/whisper-tiny-mic|mic-whisper-tiny-slim|default|",
+  "kind": "fixture",
+  "last_seen": 20806,
+  "merged_at": null,
+  "outcome": "fixed-by-push",
+  "pr": "52253",
+  "pr_state": "open",
+  "pr_title": "Fix logits processors being applied twice if provided manually",
+  "recovered": "after-push",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50352486848%3A1&var-pr=52253&var-gh_run_id=50352486848",
+  "weights": "overfit"
  },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16",
@@ -13677,6 +13742,62 @@
   "pr": "gh-readonly-queue/main/pr-52014-af060611f1a6e3714c5ee13e45a9178868df7412",
   "pr_title": "Part 3 ",
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50112187074%3A1&var-pr=gh-readonly-queue%2Fmain%2Fpr-52014-af060611f1a6e3714c5ee13e45a9178868df7412&var-gh_run_id=50112187074",
+  "weights": "random"
+ },
+ "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [],
+  "failure": "training.loss: max delta 0.0266 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797599900.433252,
+  "first_seen": "2026-12-19",
+  "key": "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "pr": "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50302440402%3A1&var-pr=gh-readonly-queue%2Fmain%2Fpr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d&var-gh_run_id=50302440402",
+  "weights": "random"
+ },
+ "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [],
+  "failure": "training.loss: max delta 0.0075 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797599900.433252,
+  "first_seen": "2026-12-19",
+  "key": "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "pr": "gh-readonly-queue/main/pr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50302440402%3A1&var-pr=gh-readonly-queue%2Fmain%2Fpr-52114-96b513c3e7079de111768b5b3bfec7c424114d5d&var-gh_run_id=50302440402",
+  "weights": "random"
+ },
+ "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [],
+  "failure": "training.loss: max delta 0.0266 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797601039.46341,
+  "first_seen": "2026-12-19",
+  "key": "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733#huggingface-mic/detr-mic|detr-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "pr": "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50305922981%3A1&var-pr=gh-readonly-queue%2Fmain%2Fpr-52114-f1041c680756c61476ae716dfda82def6a5c7733&var-gh_run_id=50305922981",
+  "weights": "random"
+ },
+ "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16": {
+  "case": "huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "commits": [],
+  "failure": "training.loss: max delta 0.0075 over tolerance",
+  "failure_kind": "Baseline assertion",
+  "first_fail_at": 1797601039.46341,
+  "first_seen": "2026-12-19",
+  "key": "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733#huggingface-mic/table_transformer-mic|table_transformer-mic|bfloat16|cpu-x86_64-bf16",
+  "kind": "fixture",
+  "pr": "gh-readonly-queue/main/pr-52114-f1041c680756c61476ae716dfda82def6a5c7733",
+  "pr_title": "\ud83d\udea8 Remove Detr encoder dropout",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50305922981%3A1&var-pr=gh-readonly-queue%2Fmain%2Fpr-52114-f1041c680756c61476ae716dfda82def6a5c7733&var-gh_run_id=50305922981",
   "weights": "random"
  }
 }

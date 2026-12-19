@@ -1700,8 +1700,8 @@
    "other": 2,
    "shrinkable": true,
    "tests": [
-    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length",
-    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_generate_continue_from_cache"
+    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_generate_continue_from_cache",
+    "tests/models/higgs_audio_v2/test_modeling_higgs_audio_v2.py::HiggsAudioV2ModelTest::test_static_cache_no_recompile_with_smaller_length"
    ]
   },
   {
@@ -1999,6 +1999,21 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 2,
+   "model": "dots3_note",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_audio_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_image_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_text_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteTextModelTest::test_static_cache_no_recompile_with_smaller_length"
+   ]
+  },
+  {
    "checkpoint": "meituan-longcat/LongCat-Flash-Chat",
    "checkpoint_source": "failing test",
    "integration": 2,
@@ -2008,20 +2023,6 @@
    "tests": [
     "tests/models/longcat_flash/test_modeling_longcat_flash.py::LongcatFlashIntegrationTest::test_shortcat_generation",
     "tests/models/longcat_flash/test_modeling_longcat_flash.py::LongcatFlashModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": null,
-   "checkpoint_source": null,
-   "integration": 2,
-   "model": "dots3_note",
-   "other": 0,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_audio_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_image_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_text_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
    ]
   },
   {
@@ -2330,6 +2331,18 @@
    ]
   },
   {
+   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "omniasr_ctc",
+   "other": 5,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+   ]
+  },
+  {
    "checkpoint": "facebook/w2v-bert-2.0",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2384,18 +2397,6 @@
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "omniasr_ctc",
-   "other": 4,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
    ]
   },
   {

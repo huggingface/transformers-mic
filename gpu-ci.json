@@ -5695,6 +5695,18 @@
    "tests/models/whisper/test_modeling_whisper.py::WhisperModelIntegrationTests::test_speculative_decoding_distil"
   ]
  },
+ "51249#shared": {
+  "bad_commit": "92441104e79b6668c03956ae52bef6941d7a67d4",
+  "date": "2026-12-19",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50431176470/job/155606462099",
+  "mic": "not-covered",
+  "model": null,
+  "pr": "51249",
+  "tests": [
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_cancel_request_in_running_batch"
+  ]
+ },
  "51485#bailing_hybrid": {
   "bad_commit": "be00f81ff8314de0a17a52402d42b7667e3e04da",
   "date": "2026-12-03",
@@ -7616,6 +7628,18 @@
    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
   ]
  },
+ "sticky#dots3_note#2026-12-18": {
+  "date": "2026-12-18",
+  "day": 20805,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "dots3_note",
+  "run_id": "50431176470",
+  "signal": "torch.AcceleratorError",
+  "tests": [
+   "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteTextModelTest::test_static_cache_no_recompile_with_smaller_length"
+  ]
+ },
  "sticky#edgetam#2026-12-01": {
   "date": "2026-12-01",
   "day": 20788,
@@ -8225,6 +8249,18 @@
   "model": "gemma3n",
   "run_id": "47145750038",
   "signal": "AssertionError",
+  "tests": [
+   "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
+  ]
+ },
+ "sticky#gemma3n#2026-11-27": {
+  "date": "2026-11-27",
+  "day": 20784,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "gemma3n",
+  "run_id": "49992114826",
+  "signal": "NameError",
   "tests": [
    "tests/models/gemma3n/test_modeling_gemma3n.py::Gemma3nTextModelTest::test_generate_with_static_cache"
   ]
@@ -11198,6 +11234,18 @@
   "signal": "AssertionError",
   "tests": [
    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#omniasr_ctc#2026-11-29": {
+  "date": "2026-11-29",
+  "day": 20786,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "omniasr_ctc",
+  "run_id": "49700923395",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic"
   ]
  },
  "sticky#oneformer#2026-10-18": {

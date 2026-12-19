@@ -2143,5 +2143,10 @@
   "closed_at": "2026-12-17T20:16:41Z",
   "merged_at": null,
   "state": "closed"
+ },
+ "52253": {
+  "closed_at": null,
+  "merged_at": null,
+  "state": "open"
  }
 }

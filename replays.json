@@ -1434,6 +1434,10 @@
   "verdict": "caught",
   "version": 9
  },
+ "51249#shared": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "51485#bailing_hybrid": {
   "verdict": "not-covered",
   "version": 9
@@ -2029,6 +2033,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#dots3_note#2026-12-18": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#edgetam#2026-12-01": {
   "verdict": "not-covered",
   "version": 9
@@ -2229,6 +2237,10 @@
   "version": 9
  },
  "sticky#gemma3n#2026-11-20": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#gemma3n#2026-11-27": {
   "verdict": "out-of-scope",
   "version": 9
  },
@@ -3223,6 +3235,10 @@
   "version": 9
  },
  "sticky#omniasr_ctc#2026-11-22": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#omniasr_ctc#2026-11-29": {
   "verdict": "not-covered",
   "version": 9
  },
