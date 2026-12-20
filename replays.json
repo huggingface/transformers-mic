@@ -2033,6 +2033,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#dots3_note#2026-12-17": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#dots3_note#2026-12-18": {
   "verdict": "not-covered",
   "version": 9
@@ -2296,6 +2300,10 @@
   "version": 9
  },
  "sticky#generation#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#generation#2026-12-19": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3872,6 +3880,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#utils#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#utils#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
@@ -4003,6 +4015,10 @@
   "version": 9
  },
  "sticky#zoedepth#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#zonos3_mini#2026-12-19": {
   "verdict": "not-covered",
   "version": 9
  }

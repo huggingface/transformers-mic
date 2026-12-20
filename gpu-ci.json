@@ -7628,6 +7628,18 @@
    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
   ]
  },
+ "sticky#dots3_note#2026-12-17": {
+  "date": "2026-12-17",
+  "day": 20804,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "dots3_note",
+  "run_id": "49958876093",
+  "signal": "httpx2.ReadTimeout",
+  "tests": [
+   "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation"
+  ]
+ },
  "sticky#dots3_note#2026-12-18": {
   "date": "2026-12-18",
   "day": 20805,
@@ -8448,6 +8460,18 @@
   "tests": [
    "tests/generation/test_utils.py::GenerationIntegrationTests::test_beam_search_early_stop_heuristic",
    "tests/generation/test_utils.py::GenerationIntegrationTests::test_cache_device_map_with_vision_layer_device_map"
+  ]
+ },
+ "sticky#generation#2026-12-19": {
+  "date": "2026-12-19",
+  "day": 20806,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "generation",
+  "run_id": "50569995703",
+  "signal": "MemoryError",
+  "tests": [
+   "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_cancel_request_in_running_batch"
   ]
  },
  "sticky#glm4#2026-10-07": {
@@ -13129,6 +13153,18 @@
    "tests/utils/test_backbone_utils.py::BackboneUtilsTester::test_consolidate_backbone_kwargs_to_config_with_null_backbone_kwargs"
   ]
  },
+ "sticky#utils#2026-12-08": {
+  "date": "2026-12-08",
+  "day": 20795,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "50569995703",
+  "signal": "OSError",
+  "tests": [
+   "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_conversion"
+  ]
+ },
  "sticky#utils#2026-12-13": {
   "date": "2026-12-13",
   "day": 20800,
@@ -13546,6 +13582,18 @@
   "signal": "openvino._pyopenvino.OpConversionFailure",
   "tests": [
    "tests/models/zoedepth/test_modeling_zoedepth.py::ZoeDepthModelTest::test_openvino_export_dynamic"
+  ]
+ },
+ "sticky#zonos3_mini#2026-12-19": {
+  "date": "2026-12-19",
+  "day": 20806,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "zonos3_mini",
+  "run_id": "50569995703",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/zonos3_mini/test_modeling_zonos3_mini.py::Zonos3MiniSpeakerEncoderModelTest::test_model_parallelism"
   ]
  }
 }

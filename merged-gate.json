@@ -20918,5 +20918,36 @@
   "title": "smth smth",
   "verdict": "clear",
   "version": 1
+ },
+ "52260": {
+  "blocked": [],
+  "head": "9aa22e5172719cd51824f4334083c8f37bc8535a",
+  "labels": [],
+  "merge_commit": "be298fb8854d068d0f0eeeba29bbeedafb02b909",
+  "merged_at": "2026-12-19T10:38:59Z",
+  "pr": "52260",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50378699462,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50378699462",
+  "source": "not-run",
+  "title": "vLLM CI: deselect CPU-only failures, fix stale siglip2-giant deselect IDs",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52270": {
+  "blocked": [],
+  "head": "e9c852f0e43233fb80a78c940caadbee9b79bd44",
+  "labels": [],
+  "merge_commit": "cf82933a315976907510084fbd937499f5341c7a",
+  "merged_at": "2026-12-19T18:36:56Z",
+  "pr": "52270",
+  "red": [],
+  "run_id": 50513534122,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50513534122",
+  "source": "gate",
+  "title": "fix CI",
+  "verdict": "clear",
+  "version": 1
  }
 }

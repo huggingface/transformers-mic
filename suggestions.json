@@ -1956,6 +1956,21 @@
    ]
   },
   {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 3,
+   "model": "dots3_note",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_audio_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_image_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_text_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation",
+    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteTextModelTest::test_static_cache_no_recompile_with_smaller_length"
+   ]
+  },
+  {
    "checkpoint": "facebook/cwm",
    "checkpoint_source": "failing test",
    "integration": 3,
@@ -1973,7 +1988,7 @@
    "checkpoint_source": "failing test",
    "integration": 2,
    "model": "generation",
-   "other": 2,
+   "other": 3,
    "shrinkable": false,
    "tests": [
     "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
@@ -1996,21 +2011,6 @@
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_model_parallelism",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_dynamic",
     "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7ModelTest::test_openvino_export_generate_dynamic"
-   ]
-  },
-  {
-   "checkpoint": null,
-   "checkpoint_source": null,
-   "integration": 2,
-   "model": "dots3_note",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_audio_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_image_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_text_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteHubIntegrationTest::test_video_generation",
-    "tests/models/dots3_note/test_modeling_dots3_note.py::Dots3NoteTextModelTest::test_static_cache_no_recompile_with_smaller_length"
    ]
   },
   {
@@ -2106,7 +2106,7 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "utils",
-   "other": 10,
+   "other": 11,
    "shrinkable": false,
    "tests": [
     "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations",
@@ -3014,6 +3014,17 @@
    "tests": [
     "tests/models/xlstm/test_modeling_xlstm.py::xLSTMModelTest::test_openvino_export_generate_dynamic",
     "tests/models/xlstm/test_modeling_xlstm.py::xLSTMModelTest::test_openvino_export_generate_static"
+   ]
+  },
+  {
+   "checkpoint": "Zyphra/ZONOS3-Mini",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "zonos3_mini",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/zonos3_mini/test_modeling_zonos3_mini.py::Zonos3MiniSpeakerEncoderModelTest::test_model_parallelism"
    ]
   }
  ],
