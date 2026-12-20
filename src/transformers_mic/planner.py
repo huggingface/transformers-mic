@@ -355,6 +355,12 @@ not memory:
   tokenized target text (SeamlessM4T).
 - The training step runs its own forward with gradients: never build the loss
   from tensors computed under torch.no_grad() in the inference block.
+- Exercise auxiliary losses on the training forward when the head supports
+  them. For MoE language models returning aux_loss, pass output_router_logits=True
+  alongside labels. For DETR-style heads returning auxiliary_outputs with an
+  auxiliary_loss switch, set model.config.auxiliary_loss = True after inference
+  and before training. Check that the auxiliary output is present. Backpropagate
+  the model's returned loss once: it already includes the weighted auxiliary term.
 - Read only the model output fields context.output_fields lists for the class you
   call (nested fields as a.b): a field that sounds right may not exist (vjepa2's
   VJEPA2Model has predictor_output.last_hidden_state, not predictor_embeddings).

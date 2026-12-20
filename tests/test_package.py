@@ -1556,6 +1556,53 @@ def test_create_rejects_unknown_override_fields_and_adds_missing_requires():
     assert plan["manifest"]["integrations"]["transformers"]["requires"][-1] == "accelerate"
 
 
+@pytest.mark.requires_runtime
+@pytest.mark.parametrize(
+    "model_type, cls, switch",
+    [("mixtral", "AutoModelForCausalLM", "output_router_logits"), ("detr", "DetrForObjectDetection", "auxiliary_loss")],
+)
+def test_training_drafts_enable_auxiliary_loss(model_type, cls, switch):
+    integration = {"training": True}
+
+    def check(step, *, load="", **config):
+        usage = f"""```py runnable:example
+model = {cls}.from_pretrained(model_id{load}).to(device)
+model.eval()
+prediction = model(**batch, labels=labels)
+model.train()
+{step}
+```"""
+        plan = {"manifest": {"integrations": {"transformers": integration}}, "usage": usage}
+        commands.check_config_facts(plan, {"model_type": model_type, **config})
+
+    plain = "loss = model(**batch, labels=labels).loss"
+    with pytest.raises(ValueError, match=switch):
+        check(plain)
+    if model_type == "mixtral":
+        check("loss = model(**batch, labels=labels, output_router_logits=True).loss")
+        with pytest.raises(ValueError, match=switch):
+            check("model(**batch, labels=labels, output_router_logits=False)", output_router_logits=True)
+    else:
+        check("with torch.autocast(device):\n    model.config.auxiliary_loss = True\n    " + plain)
+    with pytest.raises(ValueError, match=switch):
+        check(f"model.config.{switch} = True\nmodel.config.{switch} = False\n" + plain)
+    check(plain, **{switch: True})
+    check(plain, load=f", {switch}=True")
+    integration["training"] = False
+    check(plain)
+
+
+@pytest.mark.requires_runtime
+def test_router_config_does_not_imply_the_head_has_an_auxiliary_loss():
+    usage = """```py runnable:classifier
+model = MixtralForSequenceClassification.from_pretrained(model_id)
+model.train()
+loss = model(**batch, labels=labels).loss
+```"""
+    plan = {"manifest": {"integrations": {"transformers": {"training": True}}}, "usage": usage}
+    commands.check_config_facts(plan, {"model_type": "mixtral"})
+
+
 def test_overrides_never_shrink_the_checkpoint_vocabulary():
     fields = {"hidden_size": 64, "vocab_size": 1024, "text_config.vocab_size": 512}
     plan = {
