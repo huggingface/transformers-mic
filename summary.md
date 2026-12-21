@@ -8,12 +8,12 @@ Each PR failure is classified on the day it first failed: **infra** (setup error
 
 Each regression of Transformers' daily GPU CI (`hf-internal-testing/transformers_daily_ci`) — bisected to a commit, or a sticky failure's first day — is replayed with the model's fixture contracts as Transformers PR CI runs them (today's fleets; control in the default and bfloat16 variants, prototypes in bfloat16; `run-model-contracts` on the same runner and image) on the commit before it and on the commit that broke it. When that commit added the model, only its side runs.
 
-**Catch rate: 12 of 16** (75%) — caught / (caught + missed).
+**Catch rate: 12 of 20** (60%) — caught / (caught + missed).
 
 | verdict | regressions | meaning |
 |---|---|---|
 | caught | 12 | the contracts' result changes between the two commits: green to red, or red to green when the baseline was recorded after the change |
-| missed | 4 | green on both |
+| missed | 8 | green on both |
 | not-a-regression | 8 | a human reproduced the failing test on both sides of the range: the failure is not from these commits (the environment, a Hub checkpoint, a tokenizer); see the note |
 | already-red | 10 | red on both: says nothing about this regression |
 | no-code-change | 9 | nothing between the two commits changes code the model runs (the same commit, or only CI images, docs, tests or other models): nothing for a contract to catch |
@@ -26,11 +26,14 @@ Each regression of Transformers' daily GPU CI (`hf-internal-testing/transformers
 | broken | 0 | the replay could not measure it (commit, install, fixture or baseline setup) |
 | out-of-scope | 349 | no failing *IntegrationTest a CPU fixture contract mirrors: GPU-only (by name, body, or a trace that is out of memory or multi-GPU only), or a feature contracts do not call (export, offloading, parallelism, processors) |
 | not-covered | 439 | no contract for the model |
-| pending | 4 | not replayed yet |
 
 | date | model | regression | verdict | at the bad commit |
 |---|---|---|---|---|
 | 2026-12-21 | qwen3 | sticky onset | duplicate | same regression as 52253#qwen3 |
+| 2026-12-21 | qwen3 | [PR #52253](https://github.com/huggingface/transformers/pull/52253) | [missed](https://github.com/huggingface/transformers-mic/actions/runs/50765747500) |  |
+| 2026-12-21 | qwen2_moe | [PR #52253](https://github.com/huggingface/transformers/pull/52253) | [missed](https://github.com/huggingface/transformers-mic/actions/runs/50765747500) |  |
+| 2026-12-21 | qwen2 | [PR #52253](https://github.com/huggingface/transformers/pull/52253) | [missed](https://github.com/huggingface/transformers-mic/actions/runs/50765747500) |  |
+| 2026-12-21 | mistral | [PR #52253](https://github.com/huggingface/transformers/pull/52253) | [missed](https://github.com/huggingface/transformers-mic/actions/runs/50765747500) |  |
 | 2026-12-16 | gpt_oss | sticky onset | out-of-scope |  |
 | 2026-12-16 | gemma3n | sticky onset | out-of-scope |  |
 | 2026-12-16 | gemma3 | sticky onset | out-of-scope |  |

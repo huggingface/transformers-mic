@@ -1666,6 +1666,54 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "52253#mistral": {
+  "bad": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "commits": 1,
+  "contracts": [
+   "huggingface-mic/Mistral-7B-Instruct-v0.2-mic"
+  ],
+  "failures": [],
+  "parent": "3949eb255d59da5fcc314d7a328934064b588446",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
+  "verdict": "missed",
+  "version": 9
+ },
+ "52253#qwen2": {
+  "bad": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "commits": 1,
+  "contracts": [
+   "huggingface-mic/qwen2-mic"
+  ],
+  "failures": [],
+  "parent": "3949eb255d59da5fcc314d7a328934064b588446",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
+  "verdict": "missed",
+  "version": 9
+ },
+ "52253#qwen2_moe": {
+  "bad": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "commits": 1,
+  "contracts": [
+   "huggingface-mic/Qwen1.5-MoE-A2.7B-mic"
+  ],
+  "failures": [],
+  "parent": "3949eb255d59da5fcc314d7a328934064b588446",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
+  "verdict": "missed",
+  "version": 9
+ },
+ "52253#qwen3": {
+  "bad": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "commits": 1,
+  "contracts": [
+   "huggingface-mic/Qwen3-0.6B-mic"
+  ],
+  "failures": [],
+  "parent": "3949eb255d59da5fcc314d7a328934064b588446",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
+  "verdict": "missed",
+  "version": 9
+ },
  "sticky#afmoe#2026-12-12": {
   "verdict": "not-covered",
   "version": 9

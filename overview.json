@@ -393,9 +393,9 @@
    "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203275",
    "model": "qwen3",
    "pr": "52253",
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-21",
@@ -404,9 +404,9 @@
    "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203249",
    "model": "qwen2_moe",
    "pr": "52253",
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-21",
@@ -415,9 +415,9 @@
    "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492201797",
    "model": "qwen2",
    "pr": "52253",
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-21",
@@ -426,9 +426,9 @@
    "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492216435",
    "model": "mistral",
    "pr": "52253",
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/50765747500",
    "tests": 1,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-16",
@@ -5476,14 +5476,14 @@
   "caught": 12,
   "duplicate": 10,
   "flaky": 2,
-  "missed": 4,
+  "missed": 8,
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
   "not-covered": 439,
   "not-reproduced": 23,
   "out-of-scope": 349,
-  "pending": 4,
+  "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
