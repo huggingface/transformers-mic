@@ -2381,3 +2381,45 @@ def test_output_fields_include_the_class_forward_builds():
     assert "logits" in fields["CLIPSegImageSegmentationOutput"]
     fields = commands.describe_output_fields(transformers.VJEPA2Model)
     assert "predictor_output.last_hidden_state" in fields["VJEPA2WithMaskedInputModelOutput"]
+
+
+@pytest.mark.requires_runtime
+@pytest.mark.parametrize("head", ["DetrForObjectDetection", "AutoModelForObjectDetection"])
+def test_detr_inference_needs_a_post_processor_call(head):
+    def check(probe, model=head, before=""):
+        usage = f"""```py runnable:detect
+model = {model}.from_pretrained(model_id).to(device)
+model.eval()
+{before}
+with torch.no_grad():
+    prediction = model(**inputs)
+{probe}
+model.train()
+loss = model(**inputs, labels=labels).loss
+```"""
+        commands.check_output_attributes({"usage": usage}, {"model_type": "detr"})
+
+    for probe in (
+        "boxes = prediction.pred_boxes",
+        "# processor.post_process_object_detection(prediction)",
+        "method = processor.post_process_object_detection",
+        "processor.post_process_object_detection(other)",
+    ):
+        with pytest.raises(ValueError, match="post_process_object_detection"):
+            check(probe)
+    with pytest.raises(ValueError, match="post_process_object_detection"):
+        check("", before="processor.post_process_object_detection(prediction)")
+    check("boxes = processor.post_process_object_detection(prediction, threshold=0.0)")
+    check("detector.post_process_object_detection(outputs=prediction)")
+    check("features = prediction.last_hidden_state", model="DetrModel")
+
+
+@pytest.mark.requires_runtime
+def test_detr_training_output_does_not_require_post_processing():
+    usage = """```py runnable:train
+model = DetrForObjectDetection.from_pretrained(model_id)
+model.train()
+result = model(**inputs, labels=labels)
+result.loss.backward()
+```"""
+    commands.check_output_attributes({"usage": usage}, {"model_type": "detr"})

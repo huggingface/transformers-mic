@@ -1315,6 +1315,25 @@ def other_bindings(tree):
     return names
 
 
+def check_detr_post_processing(tree, predictions):
+    """A DETR draft can read valid logits and boxes but never exercise the image processor."""
+    if not predictions:
+        return
+    for node in ast.walk(tree):
+        if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)):
+            continue
+        if node.func.attr != "post_process_object_detection":
+            continue
+        value = node.args[0] if node.args else next((kw.value for kw in node.keywords if kw.arg == "outputs"), None)
+        if isinstance(value, ast.Name) and value.id in predictions and node.lineno >= predictions[value.id]:
+            return
+    raise ValueError(
+        "During DETR inference call processor.post_process_object_detection("
+        f"{sorted(predictions)[0]}, threshold=0.0, target_sizes=...) with each original (height, width) "
+        "and report a few resulting boxes and scores per image alongside the raw probes."
+    )
+
+
 def check_output_attributes(plan, config):
     """Reject usage that reads a field the model's output class does not have.
 
@@ -1336,6 +1355,7 @@ def check_output_attributes(plan, config):
         return
     # Output variables: every binding is a call of one model variable (model(...) or model.forward(...)).
     outputs, unknown = {}, other_bindings(tree)
+    detections = {}
     for node in ast.walk(tree):
         if not isinstance(node, ast.Assign):
             continue
@@ -1347,8 +1367,14 @@ def check_output_attributes(plan, config):
         model = func.id if isinstance(func, ast.Name) and func.id in models else None
         if model and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
             outputs.setdefault(names[0], set()).update(models[model])
+            if all(cls.__name__ == "DetrForObjectDetection" for cls in models[model]) and not any(
+                kw.arg == "labels" for kw in call.keywords
+            ):
+                detections.setdefault(names[0], node.lineno)
         else:
             unknown.update(names)
+    if detections:
+        check_detr_post_processing(tree, {name: line for name, line in detections.items() if name not in unknown})
     common = {name for name in dir(ModelOutput) if not name.startswith("_")}
     problems = []
     for variable, classes in sorted(outputs.items()):
