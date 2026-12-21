@@ -6492,6 +6492,78 @@
    "tests/models/minicpmv4_7/test_modeling_minicpmv4_7.py::MiniCPMV4_7IntegrationTest::test_small_model_vision_generation_batch_mixed"
   ]
  },
+ "52253#mistral": {
+  "bad_commit": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "culprit_files": [
+   "src/transformers/generation/logits_process.py",
+   "src/transformers/generation/utils.py",
+   "tests/generation/test_candidate_generator.py",
+   "tests/generation/test_utils.py"
+  ],
+  "date": "2026-12-21",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492216435",
+  "mic": "missed",
+  "model": "mistral",
+  "pr": "52253",
+  "tests": [
+   "tests/models/mistral/test_modeling_mistral.py::MistralIntegrationTest::test_speculative_generation"
+  ]
+ },
+ "52253#qwen2": {
+  "bad_commit": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "culprit_files": [
+   "src/transformers/generation/logits_process.py",
+   "src/transformers/generation/utils.py",
+   "tests/generation/test_candidate_generator.py",
+   "tests/generation/test_utils.py"
+  ],
+  "date": "2026-12-21",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492201797",
+  "mic": "missed",
+  "model": "qwen2",
+  "pr": "52253",
+  "tests": [
+   "tests/models/qwen2/test_modeling_qwen2.py::Qwen2IntegrationTest::test_speculative_generation"
+  ]
+ },
+ "52253#qwen2_moe": {
+  "bad_commit": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "culprit_files": [
+   "src/transformers/generation/logits_process.py",
+   "src/transformers/generation/utils.py",
+   "tests/generation/test_candidate_generator.py",
+   "tests/generation/test_utils.py"
+  ],
+  "date": "2026-12-21",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203249",
+  "mic": "missed",
+  "model": "qwen2_moe",
+  "pr": "52253",
+  "tests": [
+   "tests/models/qwen2_moe/test_modeling_qwen2_moe.py::Qwen2MoeIntegrationTest::test_speculative_generation"
+  ]
+ },
+ "52253#qwen3": {
+  "bad_commit": "47bceb7b3250af0cdbb5fb9460464cf11cddeeee",
+  "culprit_files": [
+   "src/transformers/generation/logits_process.py",
+   "src/transformers/generation/utils.py",
+   "tests/generation/test_candidate_generator.py",
+   "tests/generation/test_utils.py"
+  ],
+  "date": "2026-12-21",
+  "integration": true,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203275",
+  "mic": "missed",
+  "model": "qwen3",
+  "pr": "52253",
+  "tests": [
+   "tests/models/qwen3/test_modeling_qwen3.py::Qwen3IntegrationTest::test_speculative_generation"
+  ]
+ },
  "sticky#afmoe#2026-12-12": {
   "date": "2026-12-12",
   "day": 20799,
@@ -10525,6 +10597,18 @@
    "tests/models/ministral/test_modeling_ministral.py::MinistralIntegrationTest::test_past_sliding_window_generation"
   ]
  },
+ "sticky#mistral#2026-11-27": {
+  "date": "2026-11-27",
+  "day": 20784,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "mistral",
+  "run_id": "50714236245",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/mistral/test_modeling_mistral.py::MistralIntegrationTest::test_speculative_generation"
+  ]
+ },
  "sticky#mistral#2026-11-29": {
   "date": "2026-11-29",
   "day": 20786,
@@ -10811,6 +10895,18 @@
   "tests": [
    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static"
+  ]
+ },
+ "sticky#moonshine_streaming#2026-12-15": {
+  "date": "2026-12-15",
+  "day": 20802,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "moonshine_streaming",
+  "run_id": "50714147679",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_flash_attn_2_encoder_sliding_windows"
   ]
  },
  "sticky#moshi#2026-10-06": {
@@ -11908,6 +12004,18 @@
    "tests/models/qwen2/test_modeling_qwen2.py::Qwen2ModelTest::test_bc_cache_name_generate"
   ]
  },
+ "sticky#qwen2#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "qwen2",
+  "run_id": "50714236245",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/qwen2/test_modeling_qwen2.py::Qwen2IntegrationTest::test_speculative_generation"
+  ]
+ },
  "sticky#qwen2_5_omni#2026-11-13": {
   "date": "2026-11-13",
   "day": 20770,
@@ -11994,6 +12102,18 @@
   "tests": [
    "tests/models/qwen2_moe/test_modeling_qwen2_moe.py::Qwen2MoeIntegrationTest::test_model_a2_7b_logits",
    "tests/models/qwen2_moe/test_modeling_qwen2_moe.py::Qwen2MoeIntegrationTest::test_speculative_generation"
+  ]
+ },
+ "sticky#qwen3#2026-12-21": {
+  "date": "2026-12-21",
+  "day": 20808,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "qwen3",
+  "run_id": "50714236245",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/qwen3/test_modeling_qwen3.py::Qwen3IntegrationTest::test_speculative_generation"
   ]
  },
  "sticky#qwen3_5#2026-10-12": {
@@ -12815,6 +12935,18 @@
   "mic": "green-on-main",
   "model": "switch_transformers",
   "run_id": "49700923395",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+  ]
+ },
+ "sticky#switch_transformers#2026-11-25": {
+  "date": "2026-11-25",
+  "day": 20782,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "switch_transformers",
+  "run_id": "50208936588",
   "signal": "AssertionError",
   "tests": [
    "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"

@@ -2996,6 +2996,11 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#mistral#2026-11-27": {
+  "reason": "same regression as 51180#mistral",
+  "verdict": "duplicate",
+  "version": 9
+ },
  "sticky#mistral#2026-11-29": {
   "reason": "upstream's bisect saw its tests pass and fail on the same commit",
   "verdict": "flaky",
@@ -3103,6 +3108,10 @@
   "version": 9
  },
  "sticky#moonshine_streaming#2026-12-01": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#moonshine_streaming#2026-12-15": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3455,6 +3464,11 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#qwen2#2026-12-12": {
+  "reason": "same regression as 52253#qwen2",
+  "verdict": "duplicate",
+  "version": 9
+ },
  "sticky#qwen2_5_omni#2026-11-13": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3484,6 +3498,11 @@
  "sticky#qwen2_moe#2026-12-12": {
   "reason": "the daily CI did not fail it",
   "verdict": "not-reproduced",
+  "version": 9
+ },
+ "sticky#qwen3#2026-12-21": {
+  "reason": "same regression as 52253#qwen3",
+  "verdict": "duplicate",
   "version": 9
  },
  "sticky#qwen3_5#2026-10-12": {
@@ -3772,6 +3791,10 @@
   "version": 9
  },
  "sticky#switch_transformers#2026-11-22": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#switch_transformers#2026-11-25": {
   "verdict": "out-of-scope",
   "version": 9
  },

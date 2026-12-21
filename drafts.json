@@ -343,9 +343,11 @@
  },
  "mlcd": {
   "checkpoint": "DeepGlint-AI/mlcd-vit-bigG-patch14-448",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-20T09:04:07Z",
-  "status": "queued"
+  "run_id": 50605271828,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/50605271828"
  },
  "mobilevitv2": {
   "checkpoint": "shehan97/mobilevitv2-1.0-voc-deeplabv3",
@@ -591,9 +593,11 @@
  },
  "xglm": {
   "checkpoint": "facebook/xglm-564M",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-20T09:04:07Z",
-  "status": "queued"
+  "run_id": 50605273615,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/50605273615"
  },
  "xlnet": {
   "checkpoint": "xlnet/xlnet-large-cased",

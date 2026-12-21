@@ -21,13 +21,13 @@
   "prs_with_failure": 449
  },
  "merged_gate": {
-  "blocked": 4,
+  "blocked": 2,
   "flags": {
    "false-positive": 0,
-   "real": 4,
+   "real": 2,
    "to-review": 0
   },
-  "merged": 545,
+  "merged": 519,
   "pending": 0,
   "rows": [
    {
@@ -58,47 +58,19 @@
     "still_broken": "no",
     "title": "\ud83d\udea8 Rework slightly subprocessor loading",
     "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "GLM5Next/GLM-5.3-Flash-mic [bfloat16]"
-    ],
-    "failure": "answer_logits: max delta 0.00781 over tolerance",
-    "flag": "real",
-    "merged": "2026-11-20",
-    "pr": "50975",
-    "run": "https://github.com/huggingface/transformers/actions/runs/44575416194",
-    "source": "replay",
-    "still_broken": "no",
-    "title": "Always ensure correct dtype for _keep_in_fp32_modules_strict",
-    "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "Llama4/Llama-4-Scout-17B-16E-Instruct-mic [bfloat16]"
-    ],
-    "failure": "kend/run.py\", line 349, in execute_inline",
-    "flag": "real",
-    "merged": "2026-11-20",
-    "pr": "50379",
-    "run": "https://github.com/huggingface/transformers/actions/runs/44676135620",
-    "source": "replay",
-    "still_broken": "no",
-    "title": ":rotating_light: Multimodal Model Output for generative LMs",
-    "why": "red on main after the merge"
    }
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-20",
-   "2026-12-20"
+   "2026-11-21",
+   "2026-12-21"
   ],
-  "with_red": 163
+  "with_red": 150
  },
  "missed": {
-  "awaiting_verdict": 92,
+  "awaiting_verdict": 99,
   "not_covered": 82,
-  "real_checkpoint": 94
+  "real_checkpoint": 101
  },
  "next": [
   {
@@ -404,6 +376,61 @@
  ],
  "regressions": [
   {
+   "date": "2026-12-21",
+   "detail": "same regression as 52253#qwen3",
+   "integration": true,
+   "job": "",
+   "model": "qwen3",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "duplicate"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203275",
+   "model": "qwen3",
+   "pr": "52253",
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492203249",
+   "model": "qwen2_moe",
+   "pr": "52253",
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492201797",
+   "model": "qwen2",
+   "pr": "52253",
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "integration": true,
+   "job": "https://github.com/huggingface/transformers/actions/runs/50714236245/job/156492216435",
+   "model": "mistral",
+   "pr": "52253",
+   "run": "",
+   "tests": 1,
+   "verdict": "pending"
+  },
+  {
    "date": "2026-12-16",
    "detail": "",
    "integration": false,
@@ -699,6 +726,17 @@
    "run": "",
    "tests": 1,
    "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-12",
+   "detail": "same regression as 52253#qwen2",
+   "integration": true,
+   "job": "",
+   "model": "qwen2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "duplicate"
   },
   {
    "date": "2026-12-12",
@@ -1802,6 +1840,17 @@
   },
   {
    "date": "2026-11-27",
+   "detail": "same regression as 51180#mistral",
+   "integration": true,
+   "job": "",
+   "model": "mistral",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "duplicate"
+  },
+  {
+   "date": "2026-11-27",
    "detail": "",
    "integration": false,
    "job": "",
@@ -1894,6 +1943,17 @@
    "integration": false,
    "job": "",
    "model": "idefics2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-25",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "switch_transformers",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5414,16 +5474,16 @@
   "already-red": 10,
   "broken": 0,
   "caught": 12,
-  "duplicate": 7,
+  "duplicate": 10,
   "flaky": 2,
   "missed": 4,
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 438,
+  "not-covered": 439,
   "not-reproduced": 23,
-  "out-of-scope": 348,
-  "pending": 0,
+  "out-of-scope": 349,
+  "pending": 4,
   "unrelated-culprit": 16
  },
  "window": [

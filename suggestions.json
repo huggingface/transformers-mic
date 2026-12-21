@@ -1288,6 +1288,12 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+   },
+   {
+    "date": "2026-11-25",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
    }
   ],
   "t5": [
@@ -1705,6 +1711,19 @@
    ]
   },
   {
+   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "moonshine_streaming",
+   "other": 2,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
+    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static",
+    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_flash_attn_2_encoder_sliding_windows"
+   ]
+  },
+  {
    "checkpoint": "skt/A.X-K1",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -1816,18 +1835,6 @@
    "tests": [
     "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_dynamic",
     "tests/models/mobilevitv2/test_modeling_mobilevitv2.py::MobileViTV2ModelTest::test_openvino_export_static"
-   ]
-  },
-  {
-   "checkpoint": "UsefulSensors/moonshine-streaming-tiny",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "moonshine_streaming",
-   "other": 1,
-   "shrinkable": true,
-   "tests": [
-    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_dynamic",
-    "tests/models/moonshine_streaming/test_modeling_moonshine_streaming.py::MoonshineStreamingModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -3333,7 +3340,9 @@
   ],
   "test_speculative_generation": [
    "mistral",
+   "qwen2",
    "qwen2_moe",
+   "qwen3",
    "qwen3_moe"
   ],
   "test_torch_export_generate_dynamic": [
