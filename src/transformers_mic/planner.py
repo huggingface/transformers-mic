@@ -396,10 +396,16 @@ not memory:
   checkpoint's own tokenizer, so real token and pad ids must stay in range) or
   quantization_config, and never num_hidden_layers when the config lists per-layer
   types (layer_types, linear_attn_config layers): their lengths must match.
+- When the processor has a post_process_* method for the inference task, call
+  it on the model outputs and add a compact probe of the result for each batch
+  row to the JSON and manifest. Keep the raw probes too. For DETR use
+  processor.post_process_object_detection(outputs, threshold=0.0,
+  target_sizes=[(height, width), ...]) with each original image's size. A slim
+  fixture can score below the default threshold. Probe a few pixel-space boxes
+  and scores per image in query order, not every detection.
 - A detection head with no loss in Transformers (Owlv2ForObjectDetection) trains on
   an explicit loss from its outputs (match each target box to its nearest predicted
-  box: class BCE + box L1). Report at most the top few detections per image, never
-  every post-processed box.
+  box: class BCE + box L1). Report at most the top few detections per image.
 - Some heads raise NotImplementedError when given labels (DPTForDepthEstimation:
   "Training is not implemented yet"): compute the loss from the outputs instead
   (L1 between predicted_depth and targets resized to its shape).
