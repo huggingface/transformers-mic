@@ -1300,7 +1300,13 @@ def usage_model_classes(tree, config):
             elif cls != variable:
                 found.setdefault(variable, set()).add(cls)
         else:
-            unknown |= {n.id for t in node.targets for n in ast.walk(t) if isinstance(n, ast.Name)}
+            # Assigning model.config.auxiliary_loss reads model; it does not rebind it.
+            unknown |= {
+                n.id
+                for t in node.targets
+                for n in ast.walk(t)
+                if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Store)
+            }
     return {name: classes for name, classes in found.items() if name not in unknown}
 
 
@@ -1398,6 +1404,101 @@ def check_output_attributes(plan, config):
         )
 
 
+def check_auxiliary_loss(plan, config):
+    """Require the auxiliary loss on a known head's labelled training call."""
+    switches = {"output_router_logits": "aux_loss", "auxiliary_loss": "auxiliary_outputs"}
+    if not switches.keys() & config.keys():
+        return
+    tree = ast.parse("\n".join(re.findall(r"```(?:py|python) runnable:[^\n]*\n(.*?)```", plan["usage"], re.S)))
+    try:
+        models = usage_model_classes(tree, config)
+    except ImportError:  # No runtime installed.
+        return
+    for name, classes in models.items():
+        if len(classes) != 1:
+            continue
+        # A classifier can share the MoE config without returning an auxiliary loss.
+        (cls,) = classes
+        fields = output_fields(cls)
+        for flag, field in switches.items():
+            if flag in config and any(field in names for names in fields.values()):
+                check_training_switch(tree, name, flag, config[flag], field)
+
+
+def call_keywords(call):
+    """Keep the value nodes, including dynamic values in literal **kwargs."""
+
+    def items(mapping):
+        # Later entries in a dict override earlier ones, including nested spreads.
+        if isinstance(mapping, ast.Dict):
+            for key, value in zip(mapping.keys, mapping.values):
+                if key is None:
+                    yield from items(value)
+                elif isinstance(key, ast.Constant) and isinstance(key.value, str):
+                    yield key.value, value
+
+    kwargs = {}
+    for kw in call.keywords:
+        if kw.arg is None:
+            kwargs.update(items(kw.value))
+        else:
+            kwargs[kw.arg] = kw.value
+    return kwargs
+
+
+def training_mode(call):
+    if call.func.attr == "eval":
+        return False
+    if not call.args and not call.keywords:
+        return True
+    mode = call.args[0] if call.args else call_keywords(call).get("mode")
+    return isinstance(mode, ast.Constant) and mode.value is True
+
+
+def check_training_switch(tree, name, flag, default, field):
+    """Follow the standard MIC training block. Leave dynamic settings to execution."""
+    training = False
+    enabled = ast.Constant(default)
+    # A training forward may be inside an autocast block. ast.walk alone is breadth-first.
+    nodes = (n for n in ast.walk(tree) if isinstance(n, (ast.Assign, ast.Call)))
+    for node in sorted(nodes, key=lambda n: (n.lineno, n.col_offset)):
+        if isinstance(node, ast.Assign):
+            targets = {ast.unparse(t) for t in node.targets}
+            if f"{name}.config.{flag}" in targets:
+                enabled = node.value
+            if name in targets:
+                # A fresh load starts in eval mode with its own config. A move
+                # like model = model.to(device) keeps the existing model state.
+                call = node.value
+                mode = None
+                while isinstance(call, ast.Call) and isinstance(call.func, ast.Attribute):
+                    if call.func.attr == "from_pretrained":
+                        enabled = call_keywords(call).get(flag, ast.Constant(default))
+                        training = mode if mode is not None else False
+                        break
+                    if call.func.attr in ("train", "eval") and mode is None:
+                        mode = training_mode(call)
+                    call = call.func.value
+            continue
+        func = ast.unparse(node.func)
+        if func in (f"{name}.train", f"{name}.eval"):
+            training = training_mode(node)
+        if not training or func not in (name, f"{name}.forward"):
+            continue
+        kwargs = call_keywords(node)
+        if "labels" not in kwargs or ast.unparse(kwargs["labels"]) == "None":
+            continue
+        router = flag == "output_router_logits"
+        value = kwargs.get(flag, enabled) if router else enabled
+        if isinstance(value, ast.Constant) and (value.value is False or value.value is None):
+            action = (
+                f"pass {flag}=True on the labelled forward"
+                if router
+                else f"set {name}.config.{flag} = True before training"
+            )
+            raise ValueError(f"{name}: {action} to exercise {field}. Backpropagate the returned loss once.")
+
+
 def check_config_facts(plan, config):
     """Overrides must name real config fields; requires gains the model's imports."""
     full = config
@@ -1428,6 +1529,8 @@ def check_config_facts(plan, config):
             if isinstance(node, int) and fields[path] < node:
                 del fields[path]
     integration = plan["manifest"]["integrations"]["transformers"]
+    if integration.get("training"):
+        check_auxiliary_loss(plan, full)
     requires = " ".join(integration.get("requires", []))
     text = json.dumps(config)
     needed = [
