@@ -1593,6 +1593,50 @@ model.train()
 
 
 @pytest.mark.requires_runtime
+@pytest.mark.parametrize(
+    "step, needs_fix",
+    [
+        ("model.eval()\nmodel.train(True)\nmodel(labels=ids)", True),
+        ("model.eval()\nmodel.train(mode=True)\nmodel(labels=ids)", True),
+        ("model.train(False)\nmodel(labels=ids)", False),
+        ("model.train(mode=False)\nmodel(labels=ids)", False),
+        ("model(labels=ids, output_router_logits=None)", True),
+        ("model.config.output_router_logits = True\nmodel(labels=ids, output_router_logits=None)", True),
+        ('model(labels=ids, **{"output_router_logits": True})', False),
+        ('model(**{"labels": ids, "output_router_logits": False})', True),
+        ('model(**{"labels": ids, **{"output_router_logits": True}})', False),
+        ('model(labels=ids, **{"output_router_logits": True, **{"output_router_logits": False}})', True),
+        ('model(labels=ids, **{"output_router_logits": enabled})', False),
+        ("model.config.output_router_logits = True\nmodel = model.to(device)\nmodel(labels=ids)", False),
+        ("model = AutoModelForCausalLM.from_pretrained(model_id)\nmodel(labels=ids)", False),
+        ("model = AutoModelForCausalLM.from_pretrained(model_id).train()\nmodel(labels=ids)", True),
+        (
+            'model = AutoModelForCausalLM.from_pretrained(model_id, **{"output_router_logits": True}).train()\nmodel(labels=ids)',
+            False,
+        ),
+        (
+            "model.config.output_router_logits = True\n"
+            "model = AutoModelForCausalLM.from_pretrained(model_id).to(device)\n"
+            "model.train()\nmodel(labels=ids)",
+            True,
+        ),
+    ],
+)
+def test_router_loss_follows_the_active_model_and_call(step, needs_fix):
+    usage = f"""```py runnable:example
+model = AutoModelForCausalLM.from_pretrained(model_id)
+model.train()
+{step}
+```"""
+    plan = {"manifest": {"integrations": {"transformers": {"training": True}}}, "usage": usage}
+    if needs_fix:
+        with pytest.raises(ValueError, match="output_router_logits"):
+            commands.check_config_facts(plan, {"model_type": "mixtral"})
+    else:
+        commands.check_config_facts(plan, {"model_type": "mixtral"})
+
+
+@pytest.mark.requires_runtime
 def test_router_config_does_not_imply_the_head_has_an_auxiliary_loss():
     usage = """```py runnable:classifier
 model = MixtralForSequenceClassification.from_pretrained(model_id)

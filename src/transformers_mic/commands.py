@@ -1425,6 +1425,36 @@ def check_auxiliary_loss(plan, config):
                 check_training_switch(tree, name, flag, config[flag], field)
 
 
+def call_keywords(call):
+    """Keep the value nodes, including dynamic values in literal **kwargs."""
+
+    def items(mapping):
+        # Later entries in a dict override earlier ones, including nested spreads.
+        if isinstance(mapping, ast.Dict):
+            for key, value in zip(mapping.keys, mapping.values):
+                if key is None:
+                    yield from items(value)
+                elif isinstance(key, ast.Constant) and isinstance(key.value, str):
+                    yield key.value, value
+
+    kwargs = {}
+    for kw in call.keywords:
+        if kw.arg is None:
+            kwargs.update(items(kw.value))
+        else:
+            kwargs[kw.arg] = kw.value
+    return kwargs
+
+
+def training_mode(call):
+    if call.func.attr == "eval":
+        return False
+    if not call.args and not call.keywords:
+        return True
+    mode = call.args[0] if call.args else call_keywords(call).get("mode")
+    return isinstance(mode, ast.Constant) and mode.value is True
+
+
 def check_training_switch(tree, name, flag, default, field):
     """Follow the standard MIC training block. Leave dynamic settings to execution."""
     training = False
@@ -1436,22 +1466,31 @@ def check_training_switch(tree, name, flag, default, field):
             targets = {ast.unparse(t) for t in node.targets}
             if f"{name}.config.{flag}" in targets:
                 enabled = node.value
-            if name in targets:  # from_pretrained can override the checkpoint default
-                for kw in ast.walk(node.value):
-                    if isinstance(kw, ast.keyword) and kw.arg == flag:
-                        enabled = kw.value
+            if name in targets:
+                # A fresh load starts in eval mode with its own config. A move
+                # like model = model.to(device) keeps the existing model state.
+                call = node.value
+                mode = None
+                while isinstance(call, ast.Call) and isinstance(call.func, ast.Attribute):
+                    if call.func.attr == "from_pretrained":
+                        enabled = call_keywords(call).get(flag, ast.Constant(default))
+                        training = mode if mode is not None else False
+                        break
+                    if call.func.attr in ("train", "eval") and mode is None:
+                        mode = training_mode(call)
+                    call = call.func.value
             continue
         func = ast.unparse(node.func)
         if func in (f"{name}.train", f"{name}.eval"):
-            training = func == f"{name}.train" and not node.args and not node.keywords
+            training = training_mode(node)
         if not training or func not in (name, f"{name}.forward"):
             continue
-        kwargs = {k.arg: k.value for k in node.keywords}
+        kwargs = call_keywords(node)
         if "labels" not in kwargs or ast.unparse(kwargs["labels"]) == "None":
             continue
         router = flag == "output_router_logits"
         value = kwargs.get(flag, enabled) if router else enabled
-        if isinstance(value, ast.Constant) and value.value is False:
+        if isinstance(value, ast.Constant) and (value.value is False or value.value is None):
             action = (
                 f"pass {flag}=True on the labelled forward"
                 if router
