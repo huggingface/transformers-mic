@@ -431,6 +431,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "46386": {
+  "blocked": [],
+  "head": "7aded2ee2ff282007112345485859ff16b6af9f4",
+  "labels": [],
+  "merge_commit": "e4a15d19b8a6f957390020b8e00b3df49bc73642",
+  "merged_at": "2026-12-21T14:52:20Z",
+  "pr": "46386",
+  "red": [],
+  "run_id": 50820898947,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50820898947",
+  "source": "gate",
+  "title": "HF Buckets integration to Trainer",
+  "verdict": "clear",
+  "version": 1
+ },
  "46395": {
   "blocked": [],
   "head": "5ef845919b5d263b4bdd616d7ad9e2425123eecd",
@@ -1732,6 +1747,21 @@
   "source": "replay",
   "title": "\ud83d\udea8 [serve][breaking] update attn for mac users ",
   "verdict": "unmeasured",
+  "version": 1
+ },
+ "49732": {
+  "blocked": [],
+  "head": "b9b8d56106bdeaf9c5db530acee256ce69d0d325",
+  "labels": [],
+  "merge_commit": "0012fdd57534259b2415c32ae0b7430bdf6bc4ea",
+  "merged_at": "2026-12-21T15:31:27Z",
+  "pr": "49732",
+  "red": [],
+  "run_id": 50827670622,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50827670622",
+  "source": "gate",
+  "title": "[serve] Fix sampling not enabled for positive temperature",
+  "verdict": "clear",
   "version": 1
  },
  "49733": {
@@ -9996,6 +10026,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50713": {
+  "blocked": [],
+  "head": "0ce105148f3d8a6a182c56696231190f9bee67e1",
+  "labels": [],
+  "merge_commit": "efa01b6f742084e262ffa1ddd5452e4a767a03ca",
+  "merged_at": "2026-12-21T15:04:04Z",
+  "pr": "50713",
+  "red": [],
+  "run_id": 50822543801,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50822543801",
+  "source": "gate",
+  "title": "Fix `generation_config` in hyperparameter search with `Seq2SeqTrainer`",
+  "verdict": "clear",
+  "version": 1
+ },
  "50714": {
   "blocked": [],
   "head": "59b75e2bb12c21c2c4818535fae66c04d3219edf",
@@ -13778,6 +13823,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/45367216333",
   "source": "gate",
   "title": "[tests] Fix SpeechT5 coverage and TPU device selection",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51173": {
+  "blocked": [],
+  "head": "d1334231f86238975a1c9e71482614feefd51729",
+  "labels": [],
+  "merge_commit": "aac47011a3a89f8ab6e69b77fefb534512e210b4",
+  "merged_at": "2026-12-21T14:53:34Z",
+  "pr": "51173",
+  "red": [],
+  "run_id": 50808802960,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50808802960",
+  "source": "gate",
+  "title": "Add Qwen3 to the GGUF loading path",
   "verdict": "clear",
   "version": 1
  },
@@ -19756,6 +19816,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52007": {
+  "blocked": [],
+  "head": "1a9b99d19f038dd2cdd1f6866be16e2d927e1c27",
+  "labels": [],
+  "merge_commit": "686b2359a1d06ad295afa08cd6f6751ce9b579e0",
+  "merged_at": "2026-12-21T10:28:54Z",
+  "pr": "52007",
+  "red": [],
+  "run_id": 50776377861,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50776377861",
+  "source": "gate",
+  "title": "Processor prepare dummy inputs",
+  "verdict": "clear",
+  "version": 1
+ },
  "52013": {
   "blocked": [],
   "head": "974cc618a7960c0a13b7c9b39e114a45eec42c1a",
@@ -20604,6 +20679,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52204": {
+  "blocked": [],
+  "head": "ad1e7f7df5c827419f9bed283bb345a22a38e308",
+  "labels": [],
+  "merge_commit": "8baeebb3a58b8f6798141dbc0cfd1eca3352c7d6",
+  "merged_at": "2026-12-21T11:42:16Z",
+  "pr": "52204",
+  "red": [],
+  "run_id": 50785282003,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50785282003",
+  "source": "gate",
+  "title": "Use native bincount in supported OpenVINO exports",
+  "verdict": "clear",
+  "version": 1
+ },
  "52208": {
   "blocked": [],
   "head": "312f5f4a0b37ad2604988bb45279ceb403c4940d",
@@ -20950,6 +21040,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52269": {
+  "blocked": [],
+  "head": "96c39a07780ef08a7abcb45907e576ed5bc790c1",
+  "labels": [],
+  "merge_commit": "a2b1f58c0e9a3d1762799cdb9b7a511976db0309",
+  "merged_at": "2026-12-21T11:20:47Z",
+  "pr": "52269",
+  "red": [],
+  "run_id": 50784792088,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50784792088",
+  "source": "gate",
+  "title": "Use native bool cumsum promotion on OpenVINO 2026.5+",
+  "verdict": "clear",
+  "version": 1
+ },
  "52270": {
   "blocked": [],
   "head": "e9c852f0e43233fb80a78c940caadbee9b79bd44",
@@ -21010,6 +21115,38 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/50648612232",
   "source": "not-run",
   "title": "Migrate 67 `VLMModelTest` / `ALMModelTest` classes off `unittest.TestCase` (batch 5)",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52295": {
+  "blocked": [],
+  "head": "d7092ec1507b506c46c040538b4a2616f0aee88a",
+  "labels": [],
+  "merge_commit": "3b5b7625599237a61aff9a1c1ab39aa9f415b913",
+  "merged_at": "2026-12-21T10:33:00Z",
+  "pr": "52295",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50772430023,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50772430023",
+  "source": "not-run",
+  "title": "Migrate 38 model test classes with CLIP-family / TP-EP / Backbone / Reformer / VideoPrism bases off `unittest.TestCase` (batch 6)",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52301": {
+  "blocked": [],
+  "head": "72c98659614465070d570ea6ecc91846a3181dcc",
+  "labels": [],
+  "merge_commit": "754e1028a570708e15b43873c0e4417910abe262",
+  "merged_at": "2026-12-21T13:18:13Z",
+  "pr": "52301",
+  "reason": "MIC selected no contract",
+  "red": [],
+  "run_id": 50797789528,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50797789528",
+  "source": "not-run",
+  "title": "Fix speculative decoding tests",
   "verdict": "clear",
   "version": 1
  }

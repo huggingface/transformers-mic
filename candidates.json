@@ -10775,7 +10775,8 @@
   "case": "huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [
    "3a74417aa037b0a4a10b242bdc9997e1f71def6c",
-   "e45d64257f2dc3098f615190effe7f559b90255e"
+   "e45d64257f2dc3098f615190effe7f559b90255e",
+   "e273a3d708c03ad0e69c2a7530f67760d7866137"
   ],
   "failure": "training.loss: max delta 0.0298 over tolerance",
   "failure_kind": "Baseline assertion",
@@ -10783,7 +10784,7 @@
   "first_seen": "2026-11-06",
   "key": "50313#huggingface-mic/switch-base-8-mic|switch-base-8-mic|bfloat16|cpu-x86_64-bf16",
   "kind": "fixture",
-  "last_seen": 20764,
+  "last_seen": 20809,
   "merged_at": null,
   "outcome": "open",
   "pr": "50313",

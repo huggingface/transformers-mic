@@ -27,7 +27,7 @@
    "real": 2,
    "to-review": 0
   },
-  "merged": 519,
+  "merged": 526,
   "pending": 0,
   "rows": [
    {
@@ -62,14 +62,14 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-21",
-   "2026-12-21"
+   "2026-11-22",
+   "2026-12-22"
   ],
-  "with_red": 150
+  "with_red": 149
  },
  "missed": {
   "awaiting_verdict": 99,
-  "not_covered": 82,
+  "not_covered": 83,
   "real_checkpoint": 101
  },
  "next": [
@@ -5480,7 +5480,7 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 439,
+  "not-covered": 442,
   "not-reproduced": 23,
   "out-of-scope": 349,
   "pending": 0,
@@ -5488,6 +5488,6 @@
  },
  "window": [
   "2026-10-20",
-  "2026-12-19"
+  "2026-12-22"
  ]
 }

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-22",
+ "rows": [
+  {
+   "class": "pr-only",
+   "commit_sha": "e273a3d708c03ad0e69c2a7530f67760d7866137",
+   "contract": "huggingface-mic/switch-base-8-mic",
+   "failure": "training.loss: max delta 0.0298 over tolerance",
+   "failure_kind": "Baseline assertion",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "fail",
+   "platform": "cpu-x86_64-bf16",
+   "pr": "50313",
+   "pr_title": "Normalize moe loss ",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50833827500%3A1&var-pr=50313&var-gh_run_id=50833827500",
+   "selected_by": "shared code (src/transformers/loss/loss_utils.py)",
+   "target": "switch-base-8-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=3ef280c18475d88b942bc884e471f446&var-test_nodeid=tests%2Fcontracts%3A%3ASwitchTransformers%3A%3Aswitch-base-8-mic%5Bbfloat16%5D&var-run_id=50833827500%3A1&var-pr=50313&var-gh_run_id=50833827500&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "random"
+  }
+ ]
+}

@@ -1948,6 +1948,21 @@
    ]
   },
   {
+   "checkpoint": "sshleifer/bart-tiny-random",
+   "checkpoint_source": "failing test",
+   "integration": 3,
+   "model": "generation",
+   "other": 3,
+   "shrinkable": false,
+   "tests": [
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
+    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_00",
+    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_01"
+   ]
+  },
+  {
    "checkpoint": "thinkingmachines/Inkling-2-Small-MXFP8",
    "checkpoint_source": "failing test",
    "integration": 3,
@@ -1988,21 +2003,6 @@
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_generation_20_tokens",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_sliding_window_long_sequence",
     "tests/models/cwm/test_modeling_cwm.py::CwmIntegrationTest::test_cwm_integration"
-   ]
-  },
-  {
-   "checkpoint": "sshleifer/bart-tiny-random",
-   "checkpoint_source": "failing test",
-   "integration": 2,
-   "model": "generation",
-   "other": 3,
-   "shrinkable": false,
-   "tests": [
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
-    "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting",
-    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it",
-    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_00",
-    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_config_combinations_no_compile_01"
    ]
   },
   {
@@ -2113,7 +2113,7 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "utils",
-   "other": 11,
+   "other": 12,
    "shrinkable": false,
    "tests": [
     "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations",
@@ -2616,6 +2616,17 @@
    "checkpoint": null,
    "checkpoint_source": null,
    "integration": 0,
+   "model": "paligemma2",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/paligemma2/test_modeling_paligemma2.py::PaliGemma2ForConditionalGenerationModelTest::test_model_parallel_beam_search"
+   ]
+  },
+  {
+   "checkpoint": null,
+   "checkpoint_source": null,
+   "integration": 0,
    "model": "pe_video",
    "other": 2,
    "shrinkable": false,
@@ -2842,17 +2853,6 @@
    "shrinkable": false,
    "tests": [
     "tests/models/ovis2_5/test_modeling_ovis2_5.py::Ovis2_5ModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": null,
-   "checkpoint_source": null,
-   "integration": 0,
-   "model": "paligemma2",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/paligemma2/test_modeling_paligemma2.py::PaliGemma2ForConditionalGenerationModelTest::test_model_parallel_beam_search"
    ]
   },
   {

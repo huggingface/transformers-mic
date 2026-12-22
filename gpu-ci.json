@@ -8505,6 +8505,19 @@
    "tests/generation/test_continuous_batching.py::ContinuousBatchingWithAcceleratorTest::test_continuous_batching_diverse_models_3_google_gemma_2_2b_it"
   ]
  },
+ "sticky#generation#2026-12-03": {
+  "date": "2026-12-03",
+  "day": 20790,
+  "integration": true,
+  "mic": "not-covered",
+  "model": "generation",
+  "run_id": "50953691114",
+  "signal": "ValueError",
+  "tests": [
+   "tests/generation/test_utils.py::GenerationIntegrationTests::test_generate_multi_accelerator_causal_mask",
+   "tests/generation/test_utils.py::GenerationIntegrationTests::test_mtp_use_correct_device_when_drafting"
+  ]
+ },
  "sticky#generation#2026-12-07": {
   "date": "2026-12-07",
   "day": 20794,
@@ -11617,6 +11630,18 @@
    "tests/models/paligemma2/test_modeling_paligemma2.py::PaliGemma2ForConditionalGenerationModelTest::test_model_parallel_beam_search"
   ]
  },
+ "sticky#paligemma2#2026-12-13": {
+  "date": "2026-12-13",
+  "day": 20800,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "paligemma2",
+  "run_id": "50953691114",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/paligemma2/test_modeling_paligemma2.py::PaliGemma2ForConditionalGenerationModelTest::test_model_parallel_beam_search"
+  ]
+ },
  "sticky#parakeet#2026-12-01": {
   "date": "2026-12-01",
   "day": 20788,
@@ -13283,6 +13308,18 @@
   "signal": "AssertionError",
   "tests": [
    "tests/utils/test_backbone_utils.py::BackboneUtilsTester::test_consolidate_backbone_kwargs_to_config_with_null_backbone_kwargs"
+  ]
+ },
+ "sticky#utils#2026-11-27": {
+  "date": "2026-11-27",
+  "day": 20784,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "50714236245",
+  "signal": "OSError",
+  "tests": [
+   "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion"
   ]
  },
  "sticky#utils#2026-12-08": {
