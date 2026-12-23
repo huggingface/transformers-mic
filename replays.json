@@ -3095,6 +3095,19 @@
   "verdict": "not-reproduced",
   "version": 9
  },
+ "sticky#mistral3#2026-12-13": {
+  "bad": "fe275240f1d891e3411c1d688cfeb14dab5f3a6e",
+  "commits": 146,
+  "contracts": [
+   "huggingface-mic/Ministral-3-3B-Instruct-2512-mic",
+   "huggingface-mic/mistral3-mic"
+  ],
+  "failures": [],
+  "parent": "228fb4590c2bb124b01671631881fe1e2b120884",
+  "run": "https://github.com/huggingface/transformers-mic/actions/runs/51293070944",
+  "verdict": "missed",
+  "version": 9
+ },
  "sticky#mistral4#2026-12-13": {
   "verdict": "not-covered",
   "version": 9

@@ -586,14 +586,14 @@
   },
   {
    "date": "2026-12-13",
-   "detail": "",
+   "detail": "146 commits in range; ",
    "integration": true,
    "job": "",
    "model": "mistral3",
    "pr": null,
-   "run": "",
+   "run": "https://github.com/huggingface/transformers-mic/actions/runs/51293070944",
    "tests": 3,
-   "verdict": "pending"
+   "verdict": "missed"
   },
   {
    "date": "2026-12-13",
@@ -5498,14 +5498,14 @@
   "caught": 12,
   "duplicate": 10,
   "flaky": 2,
-  "missed": 8,
+  "missed": 9,
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
   "not-covered": 443,
   "not-reproduced": 23,
   "out-of-scope": 350,
-  "pending": 1,
+  "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
