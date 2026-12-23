@@ -10710,6 +10710,20 @@
    "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_batched_generate"
   ]
  },
+ "sticky#mistral3#2026-12-13": {
+  "date": "2026-12-13",
+  "day": 20800,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "mistral3",
+  "run_id": "51227652269",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_batched_generate_multi_image",
+   "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate",
+   "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate_text_only"
+  ]
+ },
  "sticky#mistral4#2026-12-13": {
   "date": "2026-12-13",
   "day": 20800,
@@ -13188,6 +13202,18 @@
    "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
   ]
  },
+ "sticky#unlimited_ocr#2026-11-29": {
+  "date": "2026-11-29",
+  "day": 20786,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "unlimited_ocr",
+  "run_id": "51227652269",
+  "signal": "torch._inductor.exc.InductorError",
+  "tests": [
+   "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
+  ]
+ },
  "sticky#utils#2026-10-14": {
   "date": "2026-10-14",
   "day": 20740,
@@ -13332,6 +13358,18 @@
   "signal": "OSError",
   "tests": [
    "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_conversion"
+  ]
+ },
+ "sticky#utils#2026-12-11": {
+  "date": "2026-12-11",
+  "day": 20798,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "51227652269",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations"
   ]
  },
  "sticky#utils#2026-12-13": {

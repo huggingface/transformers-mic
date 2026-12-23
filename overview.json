@@ -27,7 +27,7 @@
    "real": 2,
    "to-review": 0
   },
-  "merged": 526,
+  "merged": 529,
   "pending": 0,
   "rows": [
    {
@@ -62,15 +62,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-22",
-   "2026-12-22"
+   "2026-11-23",
+   "2026-12-23"
   ],
   "with_red": 149
  },
  "missed": {
-  "awaiting_verdict": 99,
+  "awaiting_verdict": 100,
   "not_covered": 83,
-  "real_checkpoint": 101
+  "real_checkpoint": 102
  },
  "next": [
   {
@@ -583,6 +583,17 @@
    "run": "",
    "tests": 2,
    "verdict": "no-code-change"
+  },
+  {
+   "date": "2026-12-13",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "mistral3",
+   "pr": null,
+   "run": "",
+   "tests": 3,
+   "verdict": "pending"
   },
   {
    "date": "2026-12-13",
@@ -1646,6 +1657,17 @@
    "integration": false,
    "job": "",
    "model": "swin",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-29",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "unlimited_ocr",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5480,10 +5502,10 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 442,
+  "not-covered": 443,
   "not-reproduced": 23,
-  "out-of-scope": 349,
-  "pending": 0,
+  "out-of-scope": 350,
+  "pending": 1,
   "unrelated-culprit": 16
  },
  "window": [

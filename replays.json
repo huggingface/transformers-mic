@@ -3919,6 +3919,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#unlimited_ocr#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#utils#2026-10-14": {
   "verdict": "not-covered",
   "version": 9
@@ -3964,6 +3968,10 @@
   "version": 9
  },
  "sticky#utils#2026-12-08": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#utils#2026-12-11": {
   "verdict": "not-covered",
   "version": 9
  },

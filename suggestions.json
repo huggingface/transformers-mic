@@ -768,6 +768,12 @@
     "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_batched_generate_multi_image"
    },
    {
+    "date": "2026-12-13",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_batched_generate_multi_image"
+   },
+   {
     "date": "2026-10-19",
     "gpu_only": false,
     "integration": true,
@@ -780,7 +786,19 @@
     "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate"
    },
    {
+    "date": "2026-12-13",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate"
+   },
+   {
     "date": "2026-11-24",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate_text_only"
+   },
+   {
+    "date": "2026-12-13",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/mistral3/test_modeling_mistral3.py::Mistral3IntegrationTest::test_mistral3_integration_generate_text_only"
@@ -1319,6 +1337,12 @@
    },
    {
     "date": "2026-11-24",
+    "gpu_only": true,
+    "integration": false,
+    "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
+   },
+   {
+    "date": "2026-11-29",
     "gpu_only": true,
     "integration": false,
     "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
@@ -2113,7 +2137,7 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "utils",
-   "other": 12,
+   "other": 13,
    "shrinkable": false,
    "tests": [
     "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations",

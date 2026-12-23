@@ -2160,6 +2160,23 @@
   "verdict": "clear",
   "version": 1
  },
+ "49882": {
+  "blocked": [],
+  "head": "63c85413ba281a0da0ac7af631e6bdb3c670cb5e",
+  "labels": [
+   "for patch"
+  ],
+  "merge_commit": "4e8ef1340c02b58cb706b748da08c19b20f3d08b",
+  "merged_at": "2026-12-22T20:33:40Z",
+  "pr": "49882",
+  "red": [],
+  "run_id": 51151965236,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51151965236",
+  "source": "gate",
+  "title": "fix(fp8): support partial blocks and non-divisible scale grids in Fp8Dequantize",
+  "verdict": "clear",
+  "version": 1
+ },
  "49886": {
   "blocked": [
    {
@@ -15170,6 +15187,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51327": {
+  "blocked": [],
+  "head": "7a1ccd7a71fb3c81c5b7e9df726abfae94ac24d4",
+  "labels": [],
+  "merge_commit": "e991a6579a58e80c45d00d6ef9b9bd0730c3bf75",
+  "merged_at": "2026-12-22T18:01:16Z",
+  "pr": "51327",
+  "red": [],
+  "run_id": 51118687747,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51118687747",
+  "source": "gate",
+  "title": "Forward optimizer_cls_and_kwargs in Seq2SeqTrainer",
+  "verdict": "clear",
+  "version": 1
+ },
  "51329": {
   "blocked": [],
   "head": "9e3a79369f57556b60e529ae6087a4fcd1b9298a",
@@ -19238,6 +19270,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51933": {
+  "blocked": [],
+  "head": "e196af9374a388b6c1d5b099f36a82c8f70ba6c5",
+  "labels": [],
+  "merge_commit": "22a44c7aec9f62e79f2d8c259dc4507acb762ccb",
+  "merged_at": "2026-12-22T18:26:01Z",
+  "pr": "51933",
+  "red": [],
+  "run_id": 51128688646,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51128688646",
+  "source": "gate",
+  "title": "[CB] Do not switch models with heads above 256 to flash attention",
+  "verdict": "clear",
+  "version": 1
+ },
  "51936": {
   "blocked": [],
   "head": "75ee1504930113b8b1c9ede16ca4983bdf3d299e",
@@ -20421,6 +20468,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52127": {
+  "blocked": [],
+  "head": "fd7656ce0ca55feb9f1f4a86e6d903ea74b39974",
+  "labels": [],
+  "merge_commit": "d21dedb0b9e270a24da1f0df4cc169510b54dd8d",
+  "merged_at": "2026-12-22T09:28:46Z",
+  "pr": "52127",
+  "red": [],
+  "run_id": 50791421549,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/50791421549",
+  "source": "gate",
+  "title": "\ud83d\udea8 Fix HY-V4-VL video timestamps, frame delimiters, and M-RoPE positions",
+  "verdict": "clear",
+  "version": 1
+ },
  "52129": {
   "blocked": [],
   "head": "a313b7c1001778bab6c63fba2bda38af61dec1a7",
@@ -21134,6 +21196,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52300": {
+  "blocked": [],
+  "head": "8371ac1702b6bec11979d49910d380b768c443b3",
+  "labels": [],
+  "merge_commit": "89689b21a16861bbd882ecca963f0111020ddd13",
+  "merged_at": "2026-12-22T17:49:31Z",
+  "pr": "52300",
+  "red": [],
+  "run_id": 51046888182,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51046888182",
+  "source": "gate",
+  "title": "Avoid NumPy 2.0 `__array__` copy-keyword deprecation in the GLM-4V and Ernie 4.5 VL MoE processors",
+  "verdict": "clear",
+  "version": 1
+ },
  "52301": {
   "blocked": [],
   "head": "72c98659614465070d570ea6ecc91846a3181dcc",
@@ -21147,6 +21224,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/50797789528",
   "source": "not-run",
   "title": "Fix speculative decoding tests",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52324": {
+  "blocked": [],
+  "head": "b1036ea8eb598d6683a15c34f55396da602fb71a",
+  "labels": [],
+  "merge_commit": "fe275240f1d891e3411c1d688cfeb14dab5f3a6e",
+  "merged_at": "2026-12-23T01:08:18Z",
+  "pr": "52324",
+  "red": [],
+  "run_id": 51205713683,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51205713683",
+  "source": "gate",
+  "title": "Update zonos3-small",
   "verdict": "clear",
   "version": 1
  }
