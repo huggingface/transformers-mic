@@ -506,6 +506,35 @@
   "verdict": "clear",
   "version": 1
  },
+ "47297": {
+  "blocked": [],
+  "head": "2fa23f3b46bb65f75bd31d46be550e4334fa3a2a",
+  "labels": [],
+  "merge_commit": "3de0e1cd853e76d8188d5c2badfce5f39607fba5",
+  "merged_at": "2026-12-23T16:22:23Z",
+  "pr": "47297",
+  "reason": "no PR CI run on the merged head",
+  "red": [],
+  "source": "no-pr-ci",
+  "title": "[DeepSpeed] Initialize parameters of nested child modules under ZeRO-3",
+  "verdict": "clear",
+  "version": 1
+ },
+ "47370": {
+  "blocked": [],
+  "head": "8c1b212ad3f514d374f6fbe81c3b5f35febaab14",
+  "labels": [],
+  "merge_commit": "f40ef932957bd779680247e645620491798ccbf9",
+  "merged_at": "2026-12-23T16:51:46Z",
+  "pr": "47370",
+  "red": [],
+  "run_id": 51380621940,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51380621940",
+  "source": "gate",
+  "title": "Preserve exception cause when hub kernel loading fails",
+  "verdict": "clear",
+  "version": 1
+ },
  "47616": {
   "blocked": [],
   "head": "12776f6b2999dfd41898486faa5232113ca292a3",
@@ -726,6 +755,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/34579150201",
   "source": "not-run",
   "title": "Key the doc build concurrency group on the pull request number",
+  "verdict": "clear",
+  "version": 1
+ },
+ "48713": {
+  "blocked": [],
+  "head": "db86b1a764796011a7c274dbd49356bfa0de6ca7",
+  "labels": [],
+  "merge_commit": "67ab3aa51a2008440d8612babb15383ea541c9cc",
+  "merged_at": "2026-12-23T14:50:44Z",
+  "pr": "48713",
+  "red": [],
+  "run_id": 51352033512,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51352033512",
+  "source": "gate",
+  "title": "Support mass-preserving label smoothing for multi-label classification",
   "verdict": "clear",
   "version": 1
  },
@@ -5840,6 +5884,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/41851314415",
   "source": "replay",
   "title": "Rename FP8 `modules_to_not_convert` entries like weight names",
+  "verdict": "clear",
+  "version": 1
+ },
+ "50355": {
+  "blocked": [],
+  "head": "9ab32333a5ed31312405a117950abd9d2fbd2c57",
+  "labels": [],
+  "merge_commit": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70",
+  "merged_at": "2026-12-23T17:02:39Z",
+  "pr": "50355",
+  "red": [],
+  "run_id": 51379331014,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51379331014",
+  "source": "gate",
+  "title": "Propagate fsdp_config['ignored_modules'] to accelerate FSDP plugin",
   "verdict": "clear",
   "version": 1
  },
@@ -11944,8 +12003,8 @@
   "run_id": 44575416194,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/44575416194",
   "source": "replay",
-  "still_broken": 0,
-  "still_seen": 1,
+  "still_broken": null,
+  "still_seen": 0,
   "title": "Always ensure correct dtype for _keep_in_fp32_modules_strict",
   "verdict": "blocked",
   "version": 1
@@ -18268,6 +18327,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51772": {
+  "blocked": [],
+  "head": "468a91105c8bd33460f7ef4b585b220953bd075c",
+  "labels": [],
+  "merge_commit": "b486c733bb3f5c921c3121ad123d7ea4ce727b98",
+  "merged_at": "2026-12-23T15:22:54Z",
+  "pr": "51772",
+  "red": [],
+  "run_id": 51353497496,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51353497496",
+  "source": "gate",
+  "title": "Add Qwen2 to the GGUF loading path",
+  "verdict": "clear",
+  "version": 1
+ },
  "51774": {
   "blocked": [],
   "head": "042492e057518966f31011d9ca10c6d09d56828b",
@@ -20203,6 +20277,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52080": {
+  "blocked": [],
+  "head": "5e3be3857dd6e0e52bb2b2dbe31ed1db6db56673",
+  "labels": [],
+  "merge_commit": "183aca6cc35093c471fa2962a7085d7d9a7b4e82",
+  "merged_at": "2026-12-23T16:34:42Z",
+  "pr": "52080",
+  "red": [],
+  "run_id": 51375407369,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51375407369",
+  "source": "gate",
+  "title": "[serve] Fetch image and audio URLs with safehttpx",
+  "verdict": "clear",
+  "version": 1
+ },
  "52081": {
   "blocked": [],
   "head": "90a5f1f0b5b4c0d944dec63993a0276d6dcc2f54",
@@ -20861,6 +20950,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/50268558712",
   "source": "gate",
   "title": "Cast the unquantized weights Fp8Dequantize passes through to the model's dtype",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52225": {
+  "blocked": [],
+  "head": "98739ccb07dca786806b40edbf4c61d38f9290e9",
+  "labels": [],
+  "merge_commit": "659218e436505c743f4297e278e1d51023d1cbfc",
+  "merged_at": "2026-12-23T15:25:33Z",
+  "pr": "52225",
+  "red": [],
+  "run_id": 51359427809,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51359427809",
+  "source": "gate",
+  "title": "Warn when Trainer's background Hub uploads fail",
   "verdict": "clear",
   "version": 1
  },

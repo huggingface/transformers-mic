@@ -18,7 +18,7 @@
   "false_positive_cases": 308,
   "false_positive_prs": 24,
   "prs_not_their_fault": 364,
-  "prs_with_failure": 449
+  "prs_with_failure": 450
  },
  "merged_gate": {
   "blocked": 2,
@@ -27,7 +27,7 @@
    "real": 2,
    "to-review": 0
   },
-  "merged": 529,
+  "merged": 510,
   "pending": 0,
   "rows": [
    {
@@ -62,15 +62,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-23",
-   "2026-12-23"
+   "2026-11-24",
+   "2026-12-24"
   ],
-  "with_red": 149
+  "with_red": 138
  },
  "missed": {
-  "awaiting_verdict": 100,
+  "awaiting_verdict": 101,
   "not_covered": 83,
-  "real_checkpoint": 102
+  "real_checkpoint": 103
  },
  "next": [
   {
@@ -1476,6 +1476,17 @@
    "verdict": "out-of-scope"
   },
   {
+   "date": "2026-12-02",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "switch_transformers",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
    "date": "2026-12-01",
    "detail": "",
    "integration": false,
@@ -1652,11 +1663,33 @@
    "verdict": "out-of-scope"
   },
   {
+   "date": "2026-12-01",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "distilbert",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
    "date": "2026-11-30",
    "detail": "",
    "integration": false,
    "job": "",
    "model": "swin",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-11-30",
+   "detail": "",
+   "integration": true,
+   "job": "",
+   "model": "deepseek_v3",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5502,14 +5535,14 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 443,
+  "not-covered": 447,
   "not-reproduced": 23,
-  "out-of-scope": 350,
+  "out-of-scope": 353,
   "pending": 0,
   "unrelated-culprit": 16
  },
  "window": [
   "2026-10-20",
-  "2026-12-22"
+  "2026-12-24"
  ]
 }

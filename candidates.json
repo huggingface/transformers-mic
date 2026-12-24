@@ -13689,6 +13689,26 @@
   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=50352486848%3A1&var-pr=52253&var-gh_run_id=50352486848",
   "weights": "overfit"
  },
+ "52382#huggingface-mic/recurrentgemma-2b-mic|recurrentgemma-2b-mic|bfloat16|": {
+  "case": "huggingface-mic/recurrentgemma-2b-mic|recurrentgemma-2b-mic|bfloat16|",
+  "commits": [
+   "e5b37bb88bf04e20a09b01b6028e74c4041fcf01"
+  ],
+  "failure": "*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers",
+  "failure_kind": "Runtime traceback",
+  "first_fail_at": 1798098859.546318,
+  "first_seen": "2026-12-24",
+  "key": "52382#huggingface-mic/recurrentgemma-2b-mic|recurrentgemma-2b-mic|bfloat16|",
+  "kind": "fixture",
+  "last_seen": 20811,
+  "merged_at": null,
+  "outcome": "open",
+  "pr": "52382",
+  "pr_state": "open",
+  "pr_title": "Don't keep compiled graph outputs in module state",
+  "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=51539832387%3A2&var-pr=52382&var-gh_run_id=51539832387",
+  "weights": "random"
+ },
  "gh-readonly-queue/main/pr-49886-a4f362742ba4846882fd0bc9636461ef3a5e3f34#huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16": {
   "case": "huggingface-mic/mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|mm_grounding_dino_tiny_o365v1_goldg_v3det-mic|bfloat16|cpu-x86_64-bf16",
   "commits": [],

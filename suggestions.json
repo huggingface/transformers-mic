@@ -132,6 +132,12 @@
     "gpu_only": true,
     "integration": true,
     "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+   },
+   {
+    "date": "2026-11-30",
+    "gpu_only": true,
+    "integration": true,
+    "test": "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
    }
   ],
   "deepseek_v32": [
@@ -1312,6 +1318,12 @@
     "gpu_only": false,
     "integration": false,
     "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+   },
+   {
+    "date": "2026-12-02",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
    }
   ],
   "t5": [
@@ -2416,6 +2428,21 @@
    ]
   },
   {
+   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "cli",
+   "other": 4,
+   "shrinkable": false,
+   "tests": [
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
+    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process",
+    "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
+    "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming"
+   ]
+  },
+  {
    "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2428,19 +2455,6 @@
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "cli",
-   "other": 3,
-   "shrinkable": false,
-   "tests": [
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
-    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process"
    ]
   },
   {
@@ -2637,6 +2651,18 @@
    ]
   },
   {
+   "checkpoint": "ylacombe/musicgen-melody",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "musicgen_melody",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/musicgen_melody/test_modeling_musicgen_melody.py::MusicgenMelodyTest::test_sdpa_can_dispatch_on_flash",
+    "tests/models/musicgen_melody/test_modeling_musicgen_melody.py::MusicgenMelodyDecoderTest::test_flash_attn_2_inference_equivalence_right_padding"
+   ]
+  },
+  {
    "checkpoint": null,
    "checkpoint_source": null,
    "integration": 0,
@@ -2726,6 +2752,21 @@
     "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_torch_export_generate_static",
     "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_dynamic",
     "tests/models/zamba2/test_modeling_zamba2.py::Zamba2ModelTest::test_openvino_export_generate_dynamic"
+   ]
+  },
+  {
+   "checkpoint": "Zyphra/ZONOS3-Small",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "zonos3_small",
+   "other": 2,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_sdpa_can_dispatch_on_flash",
+    "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_dynamic",
+    "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic",
+    "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic_static_cache",
+    "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_static"
    ]
   },
   {
@@ -2844,17 +2885,6 @@
     "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_compile_model_forward_fullgraph",
     "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/lfm3_vl/test_modeling_lfm3_vl.py::Lfm3VlModelTest::test_generate_with_static_cache"
-   ]
-  },
-  {
-   "checkpoint": "ylacombe/musicgen-melody",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "musicgen_melody",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/musicgen_melody/test_modeling_musicgen_melody.py::MusicgenMelodyTest::test_sdpa_can_dispatch_on_flash"
    ]
   },
   {

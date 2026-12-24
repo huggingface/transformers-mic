@@ -6564,6 +6564,36 @@
    "tests/models/qwen3/test_modeling_qwen3.py::Qwen3IntegrationTest::test_speculative_generation"
   ]
  },
+ "52324#zonos3_small": {
+  "bad_commit": "fe275240f1d891e3411c1d688cfeb14dab5f3a6e",
+  "date": "2026-12-23",
+  "integration": false,
+  "job_link": "https://github.com/huggingface/transformers/actions/runs/51227652269/job/158240181180",
+  "mic": "not-covered",
+  "model": "zonos3_small",
+  "pr": "52324",
+  "tests": [
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_sdpa_can_dispatch_on_flash",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_static"
+  ]
+ },
  "sticky#afmoe#2026-12-12": {
   "date": "2026-12-12",
   "day": 20799,
@@ -7085,6 +7115,20 @@
    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format"
   ]
  },
+ "sticky#cli#2026-12-22": {
+  "date": "2026-12-22",
+  "day": 20809,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "cli",
+  "run_id": "51491103810",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
+   "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming",
+   "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_streaming"
+  ]
+ },
  "sticky#clip#2026-11-09": {
   "date": "2026-11-09",
   "day": 20766,
@@ -7528,6 +7572,18 @@
    "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
   ]
  },
+ "sticky#deepseek_v3#2026-11-30": {
+  "date": "2026-11-30",
+  "day": 20787,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "deepseek_v3",
+  "run_id": "51491103810",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+  ]
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "date": "2026-11-08",
   "day": 20765,
@@ -7656,6 +7712,18 @@
   "mic": "green-on-main",
   "model": "distilbert",
   "run_id": "46561957654",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
+  ]
+ },
+ "sticky#distilbert#2026-12-01": {
+  "date": "2026-12-01",
+  "day": 20788,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "distilbert",
+  "run_id": "51491049952",
   "signal": "AssertionError",
   "tests": [
    "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
@@ -11111,6 +11179,18 @@
    "tests/models/musicgen_melody/test_modeling_musicgen_melody.py::MusicgenMelodyTest::test_sdpa_can_dispatch_on_flash"
   ]
  },
+ "sticky#musicgen_melody#2026-12-16": {
+  "date": "2026-12-16",
+  "day": 20803,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "musicgen_melody",
+  "run_id": "51491049952",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/musicgen_melody/test_modeling_musicgen_melody.py::MusicgenMelodyDecoderTest::test_flash_attn_2_inference_equivalence_right_padding"
+  ]
+ },
  "sticky#mvp#2026-10-30": {
   "date": "2026-10-30",
   "day": 20756,
@@ -12991,6 +13071,18 @@
    "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
   ]
  },
+ "sticky#switch_transformers#2026-12-02": {
+  "date": "2026-12-02",
+  "day": 20789,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "switch_transformers",
+  "run_id": "51227652269",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/switch_transformers/test_modeling_switch_transformers.py::SwitchTransformersModelTest::test_generate_with_cache"
+  ]
+ },
  "sticky#t5#2026-10-29": {
   "date": "2026-10-29",
   "day": 20755,
@@ -13801,6 +13893,36 @@
   "signal": "RuntimeError",
   "tests": [
    "tests/models/zonos3_mini/test_modeling_zonos3_mini.py::Zonos3MiniSpeakerEncoderModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#zonos3_small#2026-12-23": {
+  "date": "2026-12-23",
+  "day": 20810,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "zonos3_small",
+  "run_id": "51491103810",
+  "signal": "torch.fx.experimental.symbolic_shapes.GuardOnDataDependentSymNode",
+  "tests": [
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_onnx_export_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_openvino_export_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_sdpa_can_dispatch_on_flash",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_dynamic",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_dynamic_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_static",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_generate_static_static_cache",
+   "tests/models/zonos3_small/test_modeling_zonos3_small.py::Zonos3SmallForConditionalGenerationTest::test_torch_export_static"
   ]
  }
 }

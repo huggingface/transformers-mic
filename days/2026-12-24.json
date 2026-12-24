@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-24",
+ "rows": [
+  {
+   "class": "pr-only",
+   "commit_sha": "e5b37bb88bf04e20a09b01b6028e74c4041fcf01",
+   "contract": "huggingface-mic/recurrentgemma-2b-mic",
+   "failure": "*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers",
+   "failure_kind": "Runtime traceback",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "error",
+   "platform": "",
+   "pr": "52382",
+   "pr_title": "Don't keep compiled graph outputs in module state",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=51539832387%3A2&var-pr=52382&var-gh_run_id=51539832387",
+   "selected_by": "models/recurrent_gemma (src/transformers/models/recurrent_gemma/modeling_recurrent_gemma.py)",
+   "target": "recurrentgemma-2b-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=387be44ee1337e9f6db1bb02e0c481a5&var-test_nodeid=tests%2Fcontracts%3A%3ARecurrentGemma%3A%3Arecurrentgemma-2b-mic%5Bbfloat16%5D&var-run_id=51539832387%3A2&var-pr=52382&var-gh_run_id=51539832387&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "random"
+  }
+ ]
+}
