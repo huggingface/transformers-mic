@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 375,
+ "awaiting_verdict": 376,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -8,7 +8,7 @@
   ]
  },
  "caught": {
-  "fixed_by_push": 37,
+  "fixed_by_push": 38,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
   "real_checkpoint": 5
@@ -17,8 +17,8 @@
  "false_alarms": {
   "false_positive_cases": 308,
   "false_positive_prs": 24,
-  "prs_not_their_fault": 364,
-  "prs_with_failure": 450
+  "prs_not_their_fault": 366,
+  "prs_with_failure": 452
  },
  "merged_gate": {
   "blocked": 2,
@@ -27,8 +27,8 @@
    "real": 2,
    "to-review": 0
   },
-  "merged": 510,
-  "pending": 0,
+  "merged": 487,
+  "pending": 1,
   "rows": [
    {
     "cases": [
@@ -62,10 +62,10 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-24",
-   "2026-12-24"
+   "2026-11-25",
+   "2026-12-25"
   ],
-  "with_red": 138
+  "with_red": 128
  },
  "missed": {
   "awaiting_verdict": 101,
@@ -5535,7 +5535,7 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 447,
+  "not-covered": 448,
   "not-reproduced": 23,
   "out-of-scope": 353,
   "pending": 0,
@@ -5543,6 +5543,6 @@
  },
  "window": [
   "2026-10-20",
-  "2026-12-24"
+  "2026-12-25"
  ]
 }

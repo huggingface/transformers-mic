@@ -114,6 +114,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "44215": {
+  "blocked": [],
+  "head": "fcdce2b429bc220ed4e3a8d831221b2ff5c89209",
+  "labels": [],
+  "merge_commit": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6",
+  "merged_at": "2026-12-24T16:57:29Z",
+  "pr": "44215",
+  "red": [],
+  "run_id": 51624971761,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51624971761",
+  "source": "gate",
+  "title": "Add sequence classification capability to Granite models",
+  "verdict": "clear",
+  "version": 1
+ },
  "44569": {
   "blocked": [],
   "head": "109d65a62c39c117df4ec3b60bec5a8a85c202be",
@@ -6279,8 +6294,8 @@
   "run_id": 44676135620,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/44676135620",
   "source": "replay",
-  "still_broken": 0,
-  "still_seen": 1,
+  "still_broken": null,
+  "still_seen": 0,
   "title": ":rotating_light: Multimodal Model Output for generative LMs",
   "verdict": "blocked",
   "version": 1
@@ -12436,6 +12451,54 @@
   "source": "gate",
   "title": "Fix M-RoPE position ids in forward() with a cache and the full attention mask",
   "verdict": "clear",
+  "version": 1
+ },
+ "51026": {
+  "blocked": [],
+  "head": "f58626138b4b82e73fc38c80f8e7ce5f499b8956",
+  "labels": [],
+  "merge_commit": "46bde5fccc2b48dded9a51c490dac63f90b5669a",
+  "merged_at": "2026-12-24T15:08:22Z",
+  "pr": "51026",
+  "red": [
+   {
+    "contract": "CodeGen2",
+    "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}",
+    "fleet": "prototypes",
+    "fleet_revision": "3a63e8d7b91367d264af8ba44cf72cf50e04a657",
+    "target": "codegen2-16B_P-mic",
+    "variant": "bfloat16"
+   },
+   {
+    "contract": "GLM5Next",
+    "failure": "answer_logits: max delta 0.00781 over tolerance",
+    "fleet": "prototypes",
+    "fleet_revision": "3a63e8d7b91367d264af8ba44cf72cf50e04a657",
+    "target": "GLM-5.3-Flash-mic",
+    "variant": "bfloat16"
+   },
+   {
+    "contract": "GPT-J",
+    "failure": "runtime: {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'sdpa'} != {'device': 'cpu', 'dtype': 'bfloat16', 'attn_implementation': 'eager'}",
+    "fleet": "prototypes",
+    "fleet_revision": "3a63e8d7b91367d264af8ba44cf72cf50e04a657",
+    "target": "gpt-j-6b-mic",
+    "variant": "bfloat16"
+   },
+   {
+    "contract": "Llama4",
+    "failure": "nd/run.py\", line 323, in execute_inline",
+    "fleet": "prototypes",
+    "fleet_revision": "3a63e8d7b91367d264af8ba44cf72cf50e04a657",
+    "target": "Llama-4-Scout-17B-16E-Instruct-mic",
+    "variant": "bfloat16"
+   }
+  ],
+  "run_id": 44748155791,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/44748155791",
+  "source": "replay",
+  "title": "Don't freeze or sync private Trackio runs to a public static Space",
+  "verdict": "pending",
   "version": 1
  },
  "51027": {
@@ -20394,6 +20457,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52089": {
+  "blocked": [],
+  "head": "3a41f53944492f0b62160cdeb891cc2e7d16b160",
+  "labels": [],
+  "merge_commit": "6629d716b5f4490320184b0e8190fb780f38852f",
+  "merged_at": "2026-12-24T15:46:31Z",
+  "pr": "52089",
+  "red": [],
+  "run_id": 51612727601,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51612727601",
+  "source": "gate",
+  "title": "Restore token_type_ids in tokenizers that lost them in v5",
+  "verdict": "clear",
+  "version": 1
+ },
  "52095": {
   "blocked": [],
   "head": "dc1315bf070429a79e51b3f36fa55c71221cf75d",
@@ -21343,6 +21421,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/51205713683",
   "source": "gate",
   "title": "Update zonos3-small",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52339": {
+  "blocked": [],
+  "head": "cf7ba03f3571367b9db42340f3ec90742f45f626",
+  "labels": [],
+  "merge_commit": "00e4be20f41392d7a48f816d74d3ca75abdbfe67",
+  "merged_at": "2026-12-24T13:24:33Z",
+  "pr": "52339",
+  "red": [],
+  "run_id": 51267076589,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/51267076589",
+  "source": "gate",
+  "title": "[SAM2] Remove unused attention weight computation in `Sam2MultiScaleAttention`",
   "verdict": "clear",
   "version": 1
  }

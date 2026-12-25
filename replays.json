@@ -1738,6 +1738,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#auto#2026-12-12": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#axk1#2026-10-06": {
   "verdict": "out-of-scope",
   "version": 9

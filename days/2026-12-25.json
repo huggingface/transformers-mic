@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-25",
+ "rows": [
+  {
+   "class": "infra",
+   "commit_sha": "eae1751441d630be0dff39a548506729b694d387",
+   "contract": "runner",
+   "failure": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n{\"fleet_repository\": \"huggingface-mic/transformers-fleet\", \"fleet_revision\": \"49e85432cb5d46c7d44a0e279407e61a3b27f79c\", \"fleet_history\": {\"code_revision\": \"eae17",
+   "failure_kind": "Setup error",
+   "kind": "checkpoint",
+   "known_failure": "",
+   "latest": "fail",
+   "platform": "",
+   "pr": "51460",
+   "pr_title": "Add `Mamba2ForTokenClassification`",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=46301088451%3A2&var-pr=51460&var-gh_run_id=46301088451",
+   "selected_by": "",
+   "target": "runner",
+   "trace_url": "/d/pytest-test/test?var-trace_id=683c8c016236665c3533ffa087651d93&var-test_nodeid=tests%2Fcontracts%3A%3Arunner&var-run_id=46301088451%3A2&var-pr=51460&var-gh_run_id=46301088451&from=now-1d&to=now",
+   "variant": "",
+   "weights": "unknown"
+  },
+  {
+   "class": "infra",
+   "commit_sha": "17fc70abc0d24736f12cd3a1d3f7a816216fb92d",
+   "contract": "runner",
+   "failure": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n{\"fleet_repository\": \"huggingface-mic/transformers-fleet\", \"fleet_revision\": \"49e85432cb5d46c7d44a0e279407e61a3b27f79c\", \"fleet_history\": {\"code_revision\": \"17fc7",
+   "failure_kind": "Setup error",
+   "kind": "checkpoint",
+   "known_failure": "",
+   "latest": "fail",
+   "platform": "",
+   "pr": "51538",
+   "pr_title": "Export SuperPoint with a finite keypoint limit",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=47006565228%3A2&var-pr=51538&var-gh_run_id=47006565228",
+   "selected_by": "",
+   "target": "runner",
+   "trace_url": "/d/pytest-test/test?var-trace_id=4eee180c6fc0891ff8cdcfdbf68912df&var-test_nodeid=tests%2Fcontracts%3A%3Arunner&var-run_id=47006565228%3A2&var-pr=51538&var-gh_run_id=47006565228&from=now-1d&to=now",
+   "variant": "",
+   "weights": "unknown"
+  },
+  {
+   "class": "pr-only",
+   "commit_sha": "cd87c108437b9e2af869206e1b882c336033bdff",
+   "contract": "huggingface-mic/recurrentgemma-2b-mic",
+   "failure": "*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers",
+   "failure_kind": "Runtime traceback",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "pass",
+   "platform": "",
+   "pr": "52382",
+   "pr_title": "Don't keep compiled graph outputs in module state",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=51557195177%3A2&var-pr=52382&var-gh_run_id=51557195177",
+   "selected_by": "models/recurrent_gemma (src/transformers/models/recurrent_gemma/modeling_recurrent_gemma.py)",
+   "target": "recurrentgemma-2b-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=5159c9ed2d842878da12efdc22a7684e&var-test_nodeid=tests%2Fcontracts%3A%3ARecurrentGemma%3A%3Arecurrentgemma-2b-mic%5Bbfloat16%5D&var-run_id=51557195177%3A2&var-pr=52382&var-gh_run_id=51557195177&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "random"
+  }
+ ]
+}

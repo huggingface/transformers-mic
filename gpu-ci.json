@@ -6652,6 +6652,18 @@
    "tests/models/auto/test_modeling_auto.py::AutoModelTest::test_adapter_path_not_overwritten_for_complete_model"
   ]
  },
+ "sticky#auto#2026-12-12": {
+  "date": "2026-12-12",
+  "day": 20799,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "auto",
+  "run_id": "51629588025",
+  "signal": "OSError",
+  "tests": [
+   "tests/models/auto/test_image_processing_auto.py::AutoImageProcessorTest::test_from_pretrained_dynamic_image_processor"
+  ]
+ },
  "sticky#axk1#2026-10-06": {
   "date": "2026-10-06",
   "day": 20732,
