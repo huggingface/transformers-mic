@@ -504,7 +504,7 @@ Every PR merged into main 2026-11-25 → 2026-12-25, put through the contracts g
 
 - Merged PRs looked up: **487**; with a red MIC case in their last run: 128.
 - Would have been blocked: **2** — real 2, false positive 0, to review 0.
-- Waiting for the replay: 1; could not be measured: 0.
+- Waiting for the replay: 0; could not be measured: 0.
 
 | flag | meaning |
 |---|---|

@@ -12460,6 +12460,7 @@
   "merge_commit": "46bde5fccc2b48dded9a51c490dac63f90b5669a",
   "merged_at": "2026-12-24T15:08:22Z",
   "pr": "51026",
+  "reason": "1 green when replayed; 3 red on the base too",
   "red": [
    {
     "contract": "CodeGen2",
@@ -12494,11 +12495,12 @@
     "variant": "bfloat16"
    }
   ],
+  "replay_run": "https://github.com/huggingface/transformers-mic/actions/runs/51759667660",
   "run_id": 44748155791,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/44748155791",
   "source": "replay",
   "title": "Don't freeze or sync private Trackio runs to a public static Space",
-  "verdict": "pending",
+  "verdict": "clear",
   "version": 1
  },
  "51027": {
