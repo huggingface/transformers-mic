@@ -1657,7 +1657,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "layoutlmv3",
-   "other": 6,
+   "other": 7,
    "shrinkable": true,
    "tests": [
     "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
@@ -2149,7 +2149,7 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "utils",
-   "other": 13,
+   "other": 14,
    "shrinkable": false,
    "tests": [
     "tests/utils/test_modeling_utils.py::GradientCheckpointingOffloadTest::test_frees_exactly_the_saved_activations",

@@ -11929,8 +11929,8 @@
   "run_id": 44557888468,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/44557888468",
   "source": "replay",
-  "still_broken": 0,
-  "still_seen": 2,
+  "still_broken": null,
+  "still_seen": 0,
   "title": "Move GPT-J and CodeGen onto the attention interface with modular files",
   "verdict": "blocked",
   "version": 1

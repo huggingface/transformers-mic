@@ -10060,6 +10060,18 @@
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
   ]
  },
+ "sticky#layoutlmv3#2026-11-29": {
+  "date": "2026-11-29",
+  "day": 20786,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "layoutlmv3",
+  "run_id": "51491103810",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
  "sticky#lfm2#2026-12-03": {
   "date": "2026-12-03",
   "day": 20790,
@@ -13494,6 +13506,18 @@
    "tests/utils/test_modeling_utils.py::ModelUtilsTest::test_from_pretrained_non_contiguous_checkpoint",
    "tests/utils/test_modeling_utils.py::ModelUtilsTest::test_loading_is_fast_on_gpu_1_meta_llama_Llama_2_7b_chat_hf",
    "tests/utils/test_modeling_utils.py::ModelUtilsTest::test_model_from_pretrained"
+  ]
+ },
+ "sticky#utils#2026-12-17": {
+  "date": "2026-12-17",
+  "day": 20804,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "utils",
+  "run_id": "51491103810",
+  "signal": "OSError",
+  "tests": [
+   "tests/utils/test_modeling_utils.py::ModelOnTheFlyConversionTester::test_safetensors_on_the_fly_sharded_conversion"
   ]
  },
  "sticky#videomae#2026-12-12": {

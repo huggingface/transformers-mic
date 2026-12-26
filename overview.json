@@ -27,7 +27,7 @@
    "real": 2,
    "to-review": 0
   },
-  "merged": 487,
+  "merged": 460,
   "pending": 0,
   "rows": [
    {
@@ -62,10 +62,10 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-25",
-   "2026-12-25"
+   "2026-11-26",
+   "2026-12-26"
   ],
-  "with_red": 128
+  "with_red": 122
  },
  "missed": {
   "awaiting_verdict": 101,
@@ -318,9 +318,9 @@
    "draft": "failure",
    "model": "layoutlmv3",
    "next_batch": false,
-   "other": 6,
+   "other": 7,
    "real_checkpoint": 0,
-   "regressions": 6,
+   "regressions": 7,
    "run": "https://github.com/huggingface/transformers-mic/actions/runs/42590668418",
    "shrink": "",
    "shrinkable": true
@@ -5535,7 +5535,7 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 448,
+  "not-covered": 450,
   "not-reproduced": 23,
   "out-of-scope": 353,
   "pending": 0,
