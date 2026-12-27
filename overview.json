@@ -21,13 +21,13 @@
   "prs_with_failure": 452
  },
  "merged_gate": {
-  "blocked": 2,
+  "blocked": 1,
   "flags": {
    "false-positive": 0,
-   "real": 2,
+   "real": 1,
    "to-review": 0
   },
-  "merged": 460,
+  "merged": 424,
   "pending": 0,
   "rows": [
    {
@@ -43,29 +43,14 @@
     "still_broken": "no",
     "title": ":rotating_light: [`Indexer`] Refactor Indexers",
     "why": "red on main after the merge"
-   },
-   {
-    "cases": [
-     "Mistral3/Ministral-3-3B-Instruct-2512-mic [bfloat16]",
-     "mic-mistral3/mistral3-mic [bfloat16]"
-    ],
-    "failure": "ValueError: Mismatch in `image` token count between text and `input_ids`. Got ids=[0, 0] and text=[9, 9]. Likely due to `truncation='max_length'`. Please disable truncation or increase `max_length`.",
-    "flag": "real",
-    "merged": "2026-11-26",
-    "pr": "50428",
-    "run": "https://github.com/huggingface/transformers/actions/runs/45762544835",
-    "source": "gate",
-    "still_broken": "no",
-    "title": "\ud83d\udea8 Rework slightly subprocessor loading",
-    "why": "red on main after the merge"
    }
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-26",
-   "2026-12-26"
+   "2026-11-27",
+   "2026-12-27"
   ],
-  "with_red": 122
+  "with_red": 106
  },
  "missed": {
   "awaiting_verdict": 101,
@@ -5535,7 +5520,7 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 450,
+  "not-covered": 451,
   "not-reproduced": 23,
   "out-of-scope": 353,
   "pending": 0,

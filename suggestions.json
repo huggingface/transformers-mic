@@ -2164,13 +2164,14 @@
    "checkpoint_source": "failing test",
    "integration": 1,
    "model": "blt",
-   "other": 1,
+   "other": 2,
    "shrinkable": false,
    "tests": [
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_dynamic",
     "tests/models/blt/test_modeling_blt.py::BltModelTest::test_torch_export_generate_static",
     "tests/models/blt/test_modeling_blt.py::BltIntegrationTest::test_model_logits",
-    "tests/models/blt/test_modeling_blt.py::BltIntegrationTest::test_model_logits_bf16"
+    "tests/models/blt/test_modeling_blt.py::BltIntegrationTest::test_model_logits_bf16",
+    "tests/models/blt/test_modeling_blt.py::BltModelTest::test_prompt_lookup_decoding_matches_greedy_search"
    ]
   },
   {

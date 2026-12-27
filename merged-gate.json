@@ -7142,8 +7142,8 @@
   "run_id": 45762544835,
   "run_url": "https://github.com/huggingface/transformers/actions/runs/45762544835",
   "source": "gate",
-  "still_broken": 0,
-  "still_seen": 2,
+  "still_broken": null,
+  "still_seen": 0,
   "title": "\ud83d\udea8 Rework slightly subprocessor loading",
   "verdict": "blocked",
   "version": 1

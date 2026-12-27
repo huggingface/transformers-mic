@@ -7049,6 +7049,18 @@
    "tests/models/blt/test_modeling_blt.py::BltIntegrationTest::test_model_logits_bf16"
   ]
  },
+ "sticky#blt#2026-12-15": {
+  "date": "2026-12-15",
+  "day": 20802,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "blt",
+  "run_id": "52044027777",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/blt/test_modeling_blt.py::BltModelTest::test_prompt_lookup_decoding_matches_greedy_search"
+  ]
+ },
  "sticky#bridgetower#2026-10-17": {
   "date": "2026-10-17",
   "day": 20743,
