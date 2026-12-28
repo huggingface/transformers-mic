@@ -11177,6 +11177,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50874": {
+  "blocked": [],
+  "head": "a92f1ca8da00de108fc4b973cd302a5f2afd3680",
+  "labels": [],
+  "merge_commit": "a4609052430032ce013f16f13701d49009257660",
+  "merged_at": "2026-12-28T02:44:39Z",
+  "pr": "50874",
+  "red": [],
+  "run_id": 52207146310,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52207146310",
+  "source": "gate",
+  "title": "Fix tensor-parallel replicated gradient accumulation",
+  "verdict": "clear",
+  "version": 1
+ },
  "50876": {
   "blocked": [],
   "head": "24cb695043e59f25006c625d4370636239b9162a",

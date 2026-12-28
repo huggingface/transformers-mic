@@ -1358,6 +1358,12 @@
     "gpu_only": true,
     "integration": false,
     "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
+   },
+   {
+    "date": "2026-12-05",
+    "gpu_only": true,
+    "integration": false,
+    "test": "tests/models/unlimited_ocr/test_modeling_unlimited_ocr.py::UnlimitedOcrModelTest::test_sdpa_can_compile_dynamic"
    }
   ],
   "videomae": [
@@ -1851,6 +1857,17 @@
    ]
   },
   {
+   "checkpoint": "facebook/maskformer-swin-small-coco",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "maskformer",
+   "other": 1,
+   "shrinkable": true,
+   "tests": [
+    "tests/models/maskformer/test_modeling_maskformer.py::MaskFormerModelTest::test_onnx_export_dynamic"
+   ]
+  },
+  {
    "checkpoint": "DeepGlint-AI/mlcd-vit-bigG-patch14-448",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2069,6 +2086,21 @@
    ]
   },
   {
+   "checkpoint": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "checkpoint_source": "failing test",
+   "integration": 2,
+   "model": "nemotron_h_omni",
+   "other": 1,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_audio_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_image_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_dynamic",
+    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_generate_dynamic"
+   ]
+  },
+  {
    "checkpoint": "tue-mps/eomt-dinov3-coco-panoptic-large-640",
    "checkpoint_source": "failing test",
    "integration": 2,
@@ -2201,21 +2233,6 @@
     "tests/models/musicgen/test_modeling_musicgen.py::MusicgenIntegrationTests::test_generate_text_prompt_sampling",
     "tests/models/musicgen/test_modeling_musicgen.py::MusicgenIntegrationTests::test_generate_unconditional_sampling",
     "tests/models/musicgen/test_modeling_musicgen.py::MusicgenTest::test_sdpa_can_dispatch_on_flash"
-   ]
-  },
-  {
-   "checkpoint": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
-   "checkpoint_source": "failing test",
-   "integration": 1,
-   "model": "nemotron_h_omni",
-   "other": 1,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_audio_generation",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_image_generation",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronH_Omni_Reasoning_V3IntegrationTest::test_video_generation",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_dynamic",
-    "tests/models/nemotron_h_omni/test_modeling_nemotron_h_omni.py::NemotronHOmniAudio2TextModelTest::test_openvino_export_generate_dynamic"
    ]
   },
   {
@@ -2360,6 +2377,33 @@
    ]
   },
   {
+   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "omniasr_ctc",
+   "other": 6,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+   ]
+  },
+  {
+   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "cli",
+   "other": 5,
+   "shrinkable": false,
+   "tests": [
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
+    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process",
+    "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
+    "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming"
+   ]
+  },
+  {
    "checkpoint": "facebook/data2vec-text-base",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2372,18 +2416,6 @@
     "tests/models/data2vec/test_modeling_data2vec_text.py::Data2VecTextModelTest::test_eager_padding_matches_padding_free_with_position_ids",
     "tests/models/data2vec/test_modeling_data2vec_text.py::Data2VecTextModelTest::test_sdpa_padding_matches_padding_free_with_position_ids",
     "tests/models/data2vec/test_modeling_data2vec_vision.py::Data2VecVisionModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "omniasr_ctc",
-   "other": 5,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
    ]
   },
   {
@@ -2429,21 +2461,6 @@
    ]
   },
   {
-   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "cli",
-   "other": 4,
-   "shrinkable": false,
-   "tests": [
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
-    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process",
-    "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
-    "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming"
-   ]
-  },
-  {
    "checkpoint": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2456,6 +2473,21 @@
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
+   ]
+  },
+  {
+   "checkpoint": "LiquidAI/LFM3-1.7B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lfm3",
+   "other": 4,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
    ]
   },
   {
@@ -2497,21 +2529,6 @@
     "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_generate_with_static_cache",
     "tests/models/lara_mini/test_modeling_lara_mini.py::LaraMiniModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "LiquidAI/LFM3-1.7B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "lfm3",
-   "other": 3,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
    ]
   },
   {

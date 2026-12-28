@@ -1897,6 +1897,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#cli#2026-12-23": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#clip#2026-11-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2697,6 +2701,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#idefics2#2026-12-08": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#idefics2#2026-12-12": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2878,6 +2886,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#lfm3#2026-12-04": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#liquid_codec#2026-12-03": {
   "verdict": "not-covered",
   "version": 9
@@ -2994,6 +3006,10 @@
  },
  "sticky#marian#2026-10-30": {
   "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#maskformer#2026-12-24": {
+  "verdict": "not-covered",
   "version": 9
  },
  "sticky#mbart#2026-10-30": {
@@ -3316,6 +3332,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#nemotron_h_omni#2026-12-13": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#nllb_moe#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
@@ -3353,6 +3373,10 @@
   "version": 9
  },
  "sticky#omniasr_ctc#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#omniasr_ctc#2026-12-14": {
   "verdict": "not-covered",
   "version": 9
  },
@@ -3969,6 +3993,10 @@
   "version": 9
  },
  "sticky#unlimited_ocr#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#unlimited_ocr#2026-12-05": {
   "verdict": "out-of-scope",
   "version": 9
  },

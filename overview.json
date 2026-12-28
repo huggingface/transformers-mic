@@ -27,7 +27,7 @@
    "real": 1,
    "to-review": 0
   },
-  "merged": 424,
+  "merged": 406,
   "pending": 0,
   "rows": [
    {
@@ -47,14 +47,14 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-27",
-   "2026-12-27"
+   "2026-11-28",
+   "2026-12-28"
   ],
-  "with_red": 106
+  "with_red": 104
  },
  "missed": {
   "awaiting_verdict": 101,
-  "not_covered": 83,
+  "not_covered": 84,
   "real_checkpoint": 103
  },
  "next": [
@@ -912,6 +912,17 @@
   },
   {
    "date": "2026-12-08",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "idefics2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-08",
    "detail": "51 commits in range; ",
    "integration": true,
    "job": "",
@@ -960,6 +971,17 @@
    "integration": false,
    "job": "",
    "model": "clip",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-05",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "unlimited_ocr",
    "pr": null,
    "run": "",
    "tests": 1,
@@ -5520,9 +5542,9 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 451,
+  "not-covered": 456,
   "not-reproduced": 23,
-  "out-of-scope": 353,
+  "out-of-scope": 355,
   "pending": 0,
   "unrelated-culprit": 16
  },
