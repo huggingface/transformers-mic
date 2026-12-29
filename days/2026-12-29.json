@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-29",
+ "rows": [
+  {
+   "class": "pr-only",
+   "commit_sha": "fc6110a0eeed4380f0e9c747746eb195dae316a5",
+   "contract": "huggingface-mic/poolformer_s12-mic",
+   "failure": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/transformers_mic/_backend/run.py\", line 372, in execute_inline\n    exec(compile(code, filename, \"exec\"), namespace)\n  File \"/tmp/hf_home/hub/models--huggingface-mic--poolformer_s12-mic/snapshots/a0554706aa63a170838fa7",
+   "failure_kind": "Runtime traceback",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "error",
+   "platform": "",
+   "pr": "48378",
+   "pr_title": "Modernize ConvNextV2, ResNet, RegNet, RTDetrResnet, SwinV2, Swin2SR",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=52367772234%3A2&var-pr=48378&var-gh_run_id=52367772234",
+   "selected_by": "shared code (src/transformers/conversion_mapping.py)",
+   "target": "poolformer_s12-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=99733a7dd3317d8a43e03854594e705a&var-test_nodeid=tests%2Fcontracts%3A%3APoolFormer%3A%3Apoolformer_s12-mic%5Bbfloat16%5D&var-run_id=52367772234%3A2&var-pr=48378&var-gh_run_id=52367772234&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "real"
+  },
+  {
+   "class": "pr-only",
+   "commit_sha": "fc6110a0eeed4380f0e9c747746eb195dae316a5",
+   "contract": "huggingface-mic/swinv2-tiny-patch4-window16-256-mic",
+   "failure": "^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/modeling_layers.py\", line 128, in forward_with_checkpointing\n    return forward(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/models/swinv2/m",
+   "failure_kind": "Runtime traceback",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "error",
+   "platform": "",
+   "pr": "48378",
+   "pr_title": "Modernize ConvNextV2, ResNet, RegNet, RTDetrResnet, SwinV2, Swin2SR",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=52367772234%3A2&var-pr=48378&var-gh_run_id=52367772234",
+   "selected_by": "shared code (src/transformers/conversion_mapping.py)",
+   "target": "swinv2-tiny-patch4-window16-256-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=99733a7dd3317d8a43e03854594e705a&var-test_nodeid=tests%2Fcontracts%3A%3ASwinv2%3A%3Aswinv2-tiny-patch4-window16-256-mic%5Bbfloat16%5D&var-run_id=52367772234%3A2&var-pr=48378&var-gh_run_id=52367772234&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "random"
+  },
+  {
+   "class": "pr-only",
+   "commit_sha": "1e6f56c5bee45379495b0072a1f36f924bd3c29b",
+   "contract": "huggingface-mic/csm-1b-mic",
+   "failure": "^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/output_capturing.py\", line 371, in wrapper\n    outputs = func(self, *args, **kwargs)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/__w/transformers/transformers/src/transformers/utils/deprecation.py\", line 178, in wrapped_func\n",
+   "failure_kind": "Runtime traceback",
+   "kind": "fixture",
+   "known_failure": "",
+   "latest": "pass",
+   "platform": "",
+   "pr": "51874",
+   "pr_title": "Don't create a cache from the config default when training",
+   "run_url": "/d/pytest-observability-by-run/pytest-observability-run?var-run_id=52356049174%3A2&var-pr=51874&var-gh_run_id=52356049174",
+   "selected_by": "shared code (src/transformers/utils/generic.py)",
+   "target": "csm-1b-mic",
+   "trace_url": "/d/pytest-test/test?var-trace_id=f02de8b7e381b9f3dce8efd2fec1e4eb&var-test_nodeid=tests%2Fcontracts%3A%3ACSM%3A%3Acsm-1b-mic%5Bbfloat16%5D&var-run_id=52356049174%3A2&var-pr=51874&var-gh_run_id=52356049174&from=now-1d&to=now",
+   "variant": "bfloat16",
+   "weights": "random"
+  }
+ ]
+}

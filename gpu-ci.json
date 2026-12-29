@@ -7620,6 +7620,18 @@
    "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
   ]
  },
+ "sticky#deepseek_v3#2026-12-10": {
+  "date": "2026-12-10",
+  "day": 20797,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "deepseek_v3",
+  "run_id": "52434386845",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/deepseek_v3/test_modeling_deepseek_v3.py::DeepseekV3IntegrationTest::test_compile_static_cache"
+  ]
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "date": "2026-11-08",
   "day": 20765,
@@ -9599,6 +9611,18 @@
   "mic": "green-on-main",
   "model": "idefics2",
   "run_id": "46340988102",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_torch_export_generate_static"
+  ]
+ },
+ "sticky#idefics2#2026-12-05": {
+  "date": "2026-12-05",
+  "day": 20792,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "idefics2",
+  "run_id": "52434386845",
   "signal": "RuntimeError",
   "tests": [
    "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_torch_export_generate_static"

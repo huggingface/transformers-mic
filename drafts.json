@@ -309,9 +309,11 @@
  },
  "maskformer": {
   "checkpoint": "facebook/maskformer-swin-small-coco",
-  "conclusion": null,
+  "conclusion": "failure",
   "dispatched_at": "2026-12-28T09:04:48Z",
-  "status": "queued"
+  "run_id": 52262410010,
+  "status": "completed",
+  "url": "https://github.com/huggingface/transformers-mic/actions/runs/52262410010"
  },
  "mimo_v2_flash": {
   "checkpoint": "XiaomiMiMo/MiMo-V2-Flash",

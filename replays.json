@@ -2049,6 +2049,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#deepseek_v3#2026-12-10": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#deepseek_v32#2026-11-08": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2698,6 +2702,10 @@
   "version": 9
  },
  "sticky#idefics2#2026-11-29": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
+ "sticky#idefics2#2026-12-05": {
   "verdict": "out-of-scope",
   "version": 9
  },
