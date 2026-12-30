@@ -2101,6 +2101,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#distilbert#2026-12-24": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#dory#2026-11-20": {
   "verdict": "not-covered",
   "version": 9
@@ -3428,6 +3432,11 @@
   "version": 9
  },
  "sticky#oneformer#2026-11-21": {
+  "reason": "the daily CI failed it the day before too",
+  "verdict": "already-failing",
+  "version": 9
+ },
+ "sticky#oneformer#2026-12-06": {
   "reason": "the daily CI failed it the day before too",
   "verdict": "already-failing",
   "version": 9

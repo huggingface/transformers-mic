@@ -7777,6 +7777,18 @@
    "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
   ]
  },
+ "sticky#distilbert#2026-12-24": {
+  "date": "2026-12-24",
+  "day": 20811,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "distilbert",
+  "run_id": "52662557632",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/distilbert/test_modeling_distilbert.py::DistilBertModelTest::test_flash_attn_2_inference_equivalence"
+  ]
+ },
  "sticky#dory#2026-11-20": {
   "date": "2026-11-20",
   "day": 20777,
@@ -11721,6 +11733,19 @@
   "mic": "green-on-main",
   "model": "oneformer",
   "run_id": "49447332824",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head",
+   "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+  ]
+ },
+ "sticky#oneformer#2026-12-06": {
+  "date": "2026-12-06",
+  "day": 20793,
+  "integration": true,
+  "mic": "green-on-main",
+  "model": "oneformer",
+  "run_id": "52662617172",
   "signal": "AssertionError",
   "tests": [
    "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head",

@@ -914,6 +914,12 @@
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
    },
    {
+    "date": "2026-12-06",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_no_head"
+   },
+   {
     "date": "2026-10-20",
     "gpu_only": false,
     "integration": true,
@@ -957,6 +963,12 @@
    },
    {
     "date": "2026-11-21",
+    "gpu_only": false,
+    "integration": true,
+    "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"
+   },
+   {
+    "date": "2026-12-06",
     "gpu_only": false,
     "integration": true,
     "test": "tests/models/oneformer/test_modeling_oneformer.py::OneFormerModelIntegrationTest::test_inference_universal_segmentation_head"

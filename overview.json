@@ -27,7 +27,7 @@
    "real": 1,
    "to-review": 0
   },
-  "merged": 423,
+  "merged": 438,
   "pending": 0,
   "rows": [
    {
@@ -47,15 +47,15 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-29",
-   "2026-12-29"
+   "2026-11-30",
+   "2026-12-30"
   ],
   "with_red": 104
  },
  "missed": {
-  "awaiting_verdict": 102,
+  "awaiting_verdict": 103,
   "not_covered": 84,
-  "real_checkpoint": 104
+  "real_checkpoint": 105
  },
  "next": [
   {
@@ -360,6 +360,17 @@
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-24",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "distilbert",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-21",
    "detail": "same regression as 52253#qwen3",
@@ -986,6 +997,17 @@
    "run": "",
    "tests": 1,
    "verdict": "out-of-scope"
+  },
+  {
+   "date": "2026-12-06",
+   "detail": "the daily CI failed it the day before too",
+   "integration": true,
+   "job": "",
+   "model": "oneformer",
+   "pr": null,
+   "run": "",
+   "tests": 2,
+   "verdict": "already-failing"
   },
   {
    "date": "2026-12-05",
@@ -5554,7 +5576,7 @@
   }
  ],
  "replay": {
-  "already-failing": 12,
+  "already-failing": 13,
   "already-red": 10,
   "broken": 0,
   "caught": 12,
@@ -5566,7 +5588,7 @@
   "not-a-regression": 8,
   "not-covered": 456,
   "not-reproduced": 23,
-  "out-of-scope": 357,
+  "out-of-scope": 358,
   "pending": 0,
   "unrelated-culprit": 16
  },
