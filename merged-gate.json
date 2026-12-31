@@ -4313,6 +4313,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50165": {
+  "blocked": [],
+  "head": "73dd25f8b86ab03a1a03011d2de3e48cf1b60d7a",
+  "labels": [],
+  "merge_commit": "1a69e1c196bdb58e5a0dafcdd508229bec4114ae",
+  "merged_at": "2026-12-30T15:04:17Z",
+  "pr": "50165",
+  "red": [],
+  "run_id": 52762150637,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52762150637",
+  "source": "gate",
+  "title": "Support backend-defined MoE parameter targeting in torchao",
+  "verdict": "clear",
+  "version": 1
+ },
  "50168": {
   "blocked": [],
   "head": "5889317f386d3a1afab29a40febb75201fa2504d",
@@ -12060,6 +12075,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50956": {
+  "blocked": [],
+  "head": "07979c96d1f4ad5213cb106010476116cd0117df",
+  "labels": [],
+  "merge_commit": "2ef84774c2721f3ba81e95a2340ee567becf8454",
+  "merged_at": "2026-12-30T17:18:03Z",
+  "pr": "50956",
+  "red": [],
+  "run_id": 52794693626,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52794693626",
+  "source": "gate",
+  "title": "[serve] Fix output indices for streamed Responses API tool calls",
+  "verdict": "clear",
+  "version": 1
+ },
  "50965": {
   "blocked": [
    {
@@ -15202,6 +15232,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51272": {
+  "blocked": [],
+  "head": "4883f61a566584c99d5b795931613034854fa0f3",
+  "labels": [],
+  "merge_commit": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6",
+  "merged_at": "2026-12-30T18:05:56Z",
+  "pr": "51272",
+  "red": [],
+  "run_id": 52799209391,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52799209391",
+  "source": "gate",
+  "title": "[serve] Unwrap processor.tokenizer before passing tokenizer to model.generate()",
+  "verdict": "clear",
+  "version": 1
+ },
  "51273": {
   "blocked": [],
   "head": "50aaeead99d66b1ebf42d2b6f6ed7ee77b16ebc4",
@@ -15214,6 +15259,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/45786899461",
   "source": "gate",
   "title": "[Qwen4-Exp] Pass the forward's kwargs to the n-gram shift, PLE short conv and QSA token selection",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51275": {
+  "blocked": [],
+  "head": "0980daa32bc09a6c2046896bfc73630bf2a0109c",
+  "labels": [],
+  "merge_commit": "6d3a3155880436e93826663afaefa86f97ed8377",
+  "merged_at": "2026-12-30T17:31:01Z",
+  "pr": "51275",
+  "red": [],
+  "run_id": 52797164199,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52797164199",
+  "source": "gate",
+  "title": "[serve] Accept integer logit_bias values in /v1/chat/completions",
   "verdict": "clear",
   "version": 1
  },
@@ -15285,6 +15345,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/48314247472",
   "source": "gate",
   "title": "Keep frozen parameters frozen when loading a checkpoint",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51288": {
+  "blocked": [],
+  "head": "061d1b4aa6e1f67d026afa919c5fb06c101752f6",
+  "labels": [],
+  "merge_commit": "a5c4288a7b38d6d39c3199ce4920bbd89d699729",
+  "merged_at": "2026-12-30T18:04:58Z",
+  "pr": "51288",
+  "red": [],
+  "run_id": 52800840955,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52800840955",
+  "source": "gate",
+  "title": "[serve] Return 404 instead of 500 for a model that doesn't exist",
   "verdict": "clear",
   "version": 1
  },
@@ -17558,6 +17633,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51639": {
+  "blocked": [],
+  "head": "aa695c3300dcc275061b974fff43ab64d5653912",
+  "labels": [],
+  "merge_commit": "2bf699379f1298050f58eb466bfa5c069d78dd44",
+  "merged_at": "2026-12-30T17:57:09Z",
+  "pr": "51639",
+  "red": [],
+  "run_id": 52801380678,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52801380678",
+  "source": "gate",
+  "title": "[serve] Fix Responses API input classification and reasoning attribution",
+  "verdict": "clear",
+  "version": 1
+ },
  "51640": {
   "blocked": [],
   "head": "1a0c78b37335251ce1ec4142cb5f5d11b4079ca7",
@@ -18550,6 +18640,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/49327412471",
   "source": "gate",
   "title": "Fix token healing ignoring tail tokens that start with a space",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51762": {
+  "blocked": [],
+  "head": "ad5bf2df039e478eb584e2c172306df89b98ed42",
+  "labels": [],
+  "merge_commit": "515b5fd3ae2b72d91a3699948debfc6638142e7c",
+  "merged_at": "2026-12-30T17:32:05Z",
+  "pr": "51762",
+  "red": [],
+  "run_id": 52798806740,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52798806740",
+  "source": "gate",
+  "title": "[serve] Keep indentation and trailing newlines in Qwen 3.5 tool-call arguments",
   "verdict": "clear",
   "version": 1
  },
@@ -21922,6 +22027,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "52468": {
+  "blocked": [],
+  "head": "c54ac0c6170812f4b9da1bd9c2f4bbc53b2ed35b",
+  "labels": [],
+  "merge_commit": "d0e3b5a9721d3df6cf6030de8044e681c8ee9e4b",
+  "merged_at": "2026-12-30T16:15:32Z",
+  "pr": "52468",
+  "red": [],
+  "run_id": 52343006049,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52343006049",
+  "source": "gate",
+  "title": "Fix Trainer imports in marimo without IPython",
+  "verdict": "clear",
+  "version": 1
+ },
  "52470": {
   "blocked": [],
   "head": "21bd799644fd1299bae8672c441e17b4487f2677",
@@ -21979,6 +22099,36 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/52549040689",
   "source": "gate",
   "title": "[Trainer] Preserve precomputed lengths when removing unused columns",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52502": {
+  "blocked": [],
+  "head": "8dc51ab5a84e7d9cce0af05021e43873f1d9c53c",
+  "labels": [],
+  "merge_commit": "8601fd6371bebf92b70f5a116cb6433b4be9726c",
+  "merged_at": "2026-12-30T14:07:26Z",
+  "pr": "52502",
+  "red": [],
+  "run_id": 52668281589,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52668281589",
+  "source": "gate",
+  "title": "[Trainer] Accept BatchFeature when inferring batch_rebalance lengths",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52508": {
+  "blocked": [],
+  "head": "fc3a77334e24a30a8f4693d682d70b3ede17423e",
+  "labels": [],
+  "merge_commit": "368f6c8735123225f2e6fbbaa44ff1a972c4c50e",
+  "merged_at": "2026-12-30T14:20:17Z",
+  "pr": "52508",
+  "red": [],
+  "run_id": 52714421662,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52714421662",
+  "source": "gate",
+  "title": "Fix Trainer training past max_steps when resuming a finished run",
   "verdict": "clear",
   "version": 1
  }

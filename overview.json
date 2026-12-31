@@ -1,5 +1,5 @@
 {
- "awaiting_verdict": 377,
+ "awaiting_verdict": 406,
  "block_merges": {
   "ready": false,
   "unmet": [
@@ -8,7 +8,7 @@
   ]
  },
  "caught": {
-  "fixed_by_push": 39,
+  "fixed_by_push": 68,
   "labelled_real_bug": 0,
   "merged_then_main_failed": 9,
   "real_checkpoint": 5
@@ -18,7 +18,7 @@
   "false_positive_cases": 308,
   "false_positive_prs": 24,
   "prs_not_their_fault": 366,
-  "prs_with_failure": 453
+  "prs_with_failure": 454
  },
  "merged_gate": {
   "blocked": 1,
@@ -27,7 +27,7 @@
    "real": 1,
    "to-review": 0
   },
-  "merged": 438,
+  "merged": 417,
   "pending": 0,
   "rows": [
    {
@@ -47,8 +47,8 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-11-30",
-   "2026-12-30"
+   "2026-12-01",
+   "2026-12-31"
   ],
   "with_red": 104
  },
@@ -5594,6 +5594,6 @@
  },
  "window": [
   "2026-10-20",
-  "2026-12-29"
+  "2026-12-31"
  ]
 }
