@@ -2881,6 +2881,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#layoutlmv3#2026-12-05": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#lfm2#2026-12-03": {
   "verdict": "out-of-scope",
   "version": 9
@@ -3385,6 +3389,10 @@
   "version": 9
  },
  "sticky#omniasr_ctc#2026-11-29": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#omniasr_ctc#2026-12-05": {
   "verdict": "not-covered",
   "version": 9
  },

@@ -1681,7 +1681,7 @@
    "checkpoint_source": "failing test",
    "integration": 0,
    "model": "layoutlmv3",
-   "other": 7,
+   "other": 8,
    "shrinkable": true,
    "tests": [
     "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
@@ -2382,6 +2382,18 @@
    ]
   },
   {
+   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "omniasr_ctc",
+   "other": 7,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
+    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
+   ]
+  },
+  {
    "checkpoint": "HuggingFaceM4/idefics-9b",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2392,18 +2404,6 @@
     "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds",
     "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_openvino_export_static",
     "tests/models/idefics/test_modeling_idefics.py::IdeficsModelTest::test_openvino_export_static"
-   ]
-  },
-  {
-   "checkpoint": "hf-audio/omniasr-ctc-300m-v2",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "omniasr_ctc",
-   "other": 6,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic",
-    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_static"
    ]
   },
   {

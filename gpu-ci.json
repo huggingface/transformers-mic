@@ -10144,6 +10144,18 @@
    "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
   ]
  },
+ "sticky#layoutlmv3#2026-12-05": {
+  "date": "2026-12-05",
+  "day": 20792,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "layoutlmv3",
+  "run_id": "53075580931",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/layoutlmv3/test_modeling_layoutlmv3.py::LayoutLMv3ModelTest::test_inputs_embeds_matches_input_ids"
+  ]
+ },
  "sticky#lfm2#2026-12-03": {
   "date": "2026-12-03",
   "day": 20790,
@@ -11605,6 +11617,18 @@
   "mic": "not-covered",
   "model": "omniasr_ctc",
   "run_id": "49700923395",
+  "signal": "AssertionError",
+  "tests": [
+   "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic"
+  ]
+ },
+ "sticky#omniasr_ctc#2026-12-05": {
+  "date": "2026-12-05",
+  "day": 20792,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "omniasr_ctc",
+  "run_id": "53075580931",
   "signal": "AssertionError",
   "tests": [
    "tests/models/omniasr_ctc/test_modeling_omniasr_ctc.py::OmniASRForCTCModelTest::test_openvino_export_dynamic"

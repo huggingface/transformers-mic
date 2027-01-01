@@ -9935,6 +9935,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "50659": {
+  "blocked": [],
+  "head": "bd8ebc4e27001895bad58080fa9ad4079d2a787e",
+  "labels": [],
+  "merge_commit": "e8aa2cfba67972664fe224cf2326ad6f833a7878",
+  "merged_at": "2026-12-31T15:21:37Z",
+  "pr": "50659",
+  "red": [],
+  "run_id": 52983932530,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52983932530",
+  "source": "gate",
+  "title": "[serve] Apply `frequency_penalty` as OpenAI defines it",
+  "verdict": "clear",
+  "version": 1
+ },
  "50662": {
   "blocked": [],
   "head": "f949401f9137847877b1dda6b204dd616b052bd7",
@@ -15308,6 +15323,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51282": {
+  "blocked": [],
+  "head": "f3189a2a460967da8d9c0d586bfd6b3d22602015",
+  "labels": [],
+  "merge_commit": "bca8e2bce57fcb10b418a54c37b8585d35449c16",
+  "merged_at": "2026-12-31T16:40:05Z",
+  "pr": "51282",
+  "red": [],
+  "run_id": 52997244644,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52997244644",
+  "source": "gate",
+  "title": "[serve] Exclude the stop sequence from completions",
+  "verdict": "clear",
+  "version": 1
+ },
  "51285": {
   "blocked": [],
   "head": "0c0bcbbf3d46abb5baf8f8445ced4617b458adad",
@@ -16137,6 +16167,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/46457378882",
   "source": "not-run",
   "title": "Fix a kernel registration leak between tests in tests/kernels",
+  "verdict": "clear",
+  "version": 1
+ },
+ "51417": {
+  "blocked": [],
+  "head": "3c085c0b89edc3cae6b2ae727e541c14eb9cd83b",
+  "labels": [],
+  "merge_commit": "f85df66b88b77e45e4f3771e465a4796b9e6070e",
+  "merged_at": "2026-12-31T15:04:45Z",
+  "pr": "51417",
+  "red": [],
+  "run_id": 52980485156,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52980485156",
+  "source": "gate",
+  "title": "[serve] Fix multi-process startup on Windows",
   "verdict": "clear",
   "version": 1
  },
@@ -19330,6 +19375,21 @@
   "verdict": "clear",
   "version": 1
  },
+ "51872": {
+  "blocked": [],
+  "head": "1fc000e7edbab87542f7dd609742803783303333",
+  "labels": [],
+  "merge_commit": "74a8a17dfcc921d4b2983850b046efc042455d38",
+  "merged_at": "2026-12-31T15:15:57Z",
+  "pr": "51872",
+  "red": [],
+  "run_id": 52980508251,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52980508251",
+  "source": "gate",
+  "title": "[serve] Read cached configs as UTF-8 when listing models",
+  "verdict": "clear",
+  "version": 1
+ },
  "51876": {
   "blocked": [],
   "head": "cdea7027aeb88317fa6b7c6a450795796bb00bf8",
@@ -22129,6 +22189,21 @@
   "run_url": "https://github.com/huggingface/transformers/actions/runs/52714421662",
   "source": "gate",
   "title": "Fix Trainer training past max_steps when resuming a finished run",
+  "verdict": "clear",
+  "version": 1
+ },
+ "52513": {
+  "blocked": [],
+  "head": "3124318dd7065a6ddc0b20296a4248ba3deb78ab",
+  "labels": [],
+  "merge_commit": "f34837841fd49d919c6220bd285628225539c915",
+  "merged_at": "2026-12-31T15:02:11Z",
+  "pr": "52513",
+  "red": [],
+  "run_id": 52798807903,
+  "run_url": "https://github.com/huggingface/transformers/actions/runs/52798807903",
+  "source": "gate",
+  "title": "Do not resume from a checkpoint whose re-save was interrupted",
   "verdict": "clear",
   "version": 1
  }
