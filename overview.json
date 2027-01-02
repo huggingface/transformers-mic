@@ -27,7 +27,7 @@
    "real": 1,
    "to-review": 0
   },
-  "merged": 386,
+  "merged": 363,
   "pending": 0,
   "rows": [
    {
@@ -47,8 +47,8 @@
   ],
   "unmeasured": 0,
   "window": [
-   "2026-12-02",
-   "2027-01-01"
+   "2026-12-03",
+   "2027-01-02"
   ],
   "with_red": 104
  },
@@ -360,6 +360,17 @@
   }
  ],
  "regressions": [
+  {
+   "date": "2026-12-26",
+   "detail": "",
+   "integration": false,
+   "job": "",
+   "model": "idefics2",
+   "pr": null,
+   "run": "",
+   "tests": 1,
+   "verdict": "out-of-scope"
+  },
   {
    "date": "2026-12-24",
    "detail": "",
@@ -5586,9 +5597,9 @@
   "model-added": 4,
   "no-code-change": 9,
   "not-a-regression": 8,
-  "not-covered": 458,
+  "not-covered": 460,
   "not-reproduced": 23,
-  "out-of-scope": 358,
+  "out-of-scope": 359,
   "pending": 0,
   "unrelated-culprit": 16
  },

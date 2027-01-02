@@ -7165,6 +7165,18 @@
    "tests/cli/test_serve.py::TestVLM::test_responses_with_image"
   ]
  },
+ "sticky#cli#2026-12-28": {
+  "date": "2026-12-28",
+  "day": 20815,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "cli",
+  "run_id": "53235437137",
+  "signal": "StopIteration",
+  "tests": [
+   "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_streaming_matches_non_streaming"
+  ]
+ },
  "sticky#clip#2026-11-09": {
   "date": "2026-11-09",
   "day": 20766,
@@ -9664,6 +9676,18 @@
    "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationIntegrationTest::test_flash_attn_2_eager_equivalence"
   ]
  },
+ "sticky#idefics2#2026-12-26": {
+  "date": "2026-12-26",
+  "day": 20813,
+  "integration": false,
+  "mic": "green-on-main",
+  "model": "idefics2",
+  "run_id": "53235437137",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_onnx_export_generate_dynamic"
+  ]
+ },
  "sticky#inkling#2026-12-13": {
   "date": "2026-12-13",
   "day": 20800,
@@ -10214,6 +10238,19 @@
   "mic": "not-covered",
   "model": "lfm3",
   "run_id": "52209401691",
+  "signal": "RuntimeError",
+  "tests": [
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",
+   "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallelism"
+  ]
+ },
+ "sticky#lfm3#2026-12-13": {
+  "date": "2026-12-13",
+  "day": 20800,
+  "integration": false,
+  "mic": "not-covered",
+  "model": "lfm3",
+  "run_id": "53235437137",
   "signal": "RuntimeError",
   "tests": [
    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_model_parallel_beam_search",

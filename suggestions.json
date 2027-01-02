@@ -512,6 +512,12 @@
   ],
   "idefics2": [
    {
+    "date": "2026-12-26",
+    "gpu_only": false,
+    "integration": false,
+    "test": "tests/models/idefics2/test_modeling_idefics2.py::Idefics2ForConditionalGenerationModelTest::test_onnx_export_generate_dynamic"
+   },
+   {
     "date": "2026-12-12",
     "gpu_only": true,
     "integration": true,
@@ -2394,6 +2400,21 @@
    ]
   },
   {
+   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "cli",
+   "other": 6,
+   "shrinkable": false,
+   "tests": [
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
+    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
+    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process",
+    "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
+    "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming"
+   ]
+  },
+  {
    "checkpoint": "HuggingFaceM4/idefics-9b",
    "checkpoint_source": "failing test",
    "integration": 0,
@@ -2404,21 +2425,6 @@
     "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_generate_continue_from_inputs_embeds",
     "tests/models/idefics/test_modeling_idefics.py::IdeficsForVisionText2TextTest::test_openvino_export_static",
     "tests/models/idefics/test_modeling_idefics.py::IdeficsModelTest::test_openvino_export_static"
-   ]
-  },
-  {
-   "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "cli",
-   "other": 5,
-   "shrinkable": false,
-   "tests": [
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_decision_with_text",
-    "tests/cli/test_serve.py::TestSystemOneEndpoint::test_response_format",
-    "tests/cli/test_serve.py::TestProcessLifecycle::test_server_killed_leaves_no_process",
-    "tests/cli/test_serve.py::TestCompletion::test_finish_reason_stop",
-    "tests/cli/test_serve.py::TestToolCallQwen3_5::test_responses_multiple_tool_calls_non_streaming"
    ]
   },
   {
@@ -2434,6 +2440,21 @@
     "tests/models/data2vec/test_modeling_data2vec_text.py::Data2VecTextModelTest::test_eager_padding_matches_padding_free_with_position_ids",
     "tests/models/data2vec/test_modeling_data2vec_text.py::Data2VecTextModelTest::test_sdpa_padding_matches_padding_free_with_position_ids",
     "tests/models/data2vec/test_modeling_data2vec_vision.py::Data2VecVisionModelTest::test_model_parallelism"
+   ]
+  },
+  {
+   "checkpoint": "LiquidAI/LFM3-1.7B",
+   "checkpoint_source": "failing test",
+   "integration": 0,
+   "model": "lfm3",
+   "other": 5,
+   "shrinkable": false,
+   "tests": [
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
+    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
    ]
   },
   {
@@ -2491,21 +2512,6 @@
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_from_inputs_embeds_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_generate_with_static_cache",
     "tests/models/kimi_linear/test_modeling_kimi_linear.py::KimiLinearModelTest::test_model_parallelism"
-   ]
-  },
-  {
-   "checkpoint": "LiquidAI/LFM3-1.7B",
-   "checkpoint_source": "failing test",
-   "integration": 0,
-   "model": "lfm3",
-   "other": 4,
-   "shrinkable": false,
-   "tests": [
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_flash_attn_2_fp32_ln",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compilation_all_outputs",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_compile_model_forward_fullgraph",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_from_inputs_embeds_with_static_cache",
-    "tests/models/lfm3/test_modeling_lfm3.py::Lfm3ModelTest::test_generate_with_static_cache"
    ]
   },
   {

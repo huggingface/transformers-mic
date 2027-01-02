@@ -1901,6 +1901,10 @@
   "verdict": "not-covered",
   "version": 9
  },
+ "sticky#cli#2026-12-28": {
+  "verdict": "not-covered",
+  "version": 9
+ },
  "sticky#clip#2026-11-09": {
   "verdict": "out-of-scope",
   "version": 9
@@ -2721,6 +2725,10 @@
   "verdict": "out-of-scope",
   "version": 9
  },
+ "sticky#idefics2#2026-12-26": {
+  "verdict": "out-of-scope",
+  "version": 9
+ },
  "sticky#inkling#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
@@ -2903,6 +2911,10 @@
   "version": 9
  },
  "sticky#lfm3#2026-12-04": {
+  "verdict": "not-covered",
+  "version": 9
+ },
+ "sticky#lfm3#2026-12-13": {
   "verdict": "not-covered",
   "version": 9
  },
